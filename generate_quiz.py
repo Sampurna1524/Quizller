@@ -7,6 +7,7 @@ from datetime import datetime
 import json
 import os
 from pathlib import Path
+import time
 import urllib.error
 import urllib.request
 from zoneinfo import ZoneInfo
@@ -20,6 +21,7 @@ from build_and_send_quiz import (
 )
 
 DEFAULT_MODEL = "gemini-3.8-flash"
+FALLBACK_MODELS = ("gemini-3.8-flash", "gemini-3.5-flash-lite")
 
 
 def get_timezone() -> str:
@@ -106,7 +108,7 @@ def call_gemini(prompt: str, api_key: str, model: str) -> dict:
         method="POST",
     )
     try:
-        with urllib.request.urlopen(req, timeout=90) as resp:
+        with urllib.request.urlopen(req, timeout=120) as resp:
             body = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         err_text = exc.read().decode("utf-8", errors="replace")
@@ -144,26 +146,36 @@ def main() -> None:
     quiz_date = args.date or datetime.now(tz).strftime("%Y-%m-%d")
     used_words = load_used_words()
 
+    models_to_try = [args.model] + [m for m in FALLBACK_MODELS if m != args.model]
+
     feedback: str | None = None
     last_err: Exception | None = None
     quiz_data: dict | None = None
 
-    for attempt in range(1, 4):
-        prompt = build_prompt(quiz_date, used_words, feedback=feedback)
-        try:
-            candidate = call_gemini(prompt, api_key=api_key, model=args.model)
-            candidate["date"] = quiz_date
-            validate_quiz_data(candidate)
-            check_no_repeats(candidate, used_words)
-            quiz_data = candidate
+    for model_name in models_to_try:
+        for attempt in range(1, 3):
+            prompt = build_prompt(quiz_date, used_words, feedback=feedback)
+            try:
+                print(f"Generating quiz with model '{model_name}' (attempt {attempt})...")
+                candidate = call_gemini(prompt, api_key=api_key, model=model_name)
+                candidate["date"] = quiz_date
+                validate_quiz_data(candidate)
+                check_no_repeats(candidate, used_words)
+                quiz_data = candidate
+                break
+            except (ValueError, json.JSONDecodeError) as exc:
+                last_err = exc
+                feedback = f"Validation failed on previous output: {exc}"
+                print(feedback)
+            except Exception as exc:
+                last_err = exc
+                print(f"Model '{model_name}' attempt {attempt} transient error: {exc}")
+                time.sleep(5 * attempt)
+        if quiz_data is not None:
             break
-        except Exception as exc:
-            last_err = exc
-            feedback = f"Attempt {attempt} failed validation: {exc}"
-            print(feedback)
 
     if quiz_data is None:
-        raise RuntimeError(f"Failed to generate a valid quiz after 3 attempts: {last_err}")
+        raise RuntimeError(f"Failed to generate a valid quiz across models {models_to_try}: {last_err}")
 
     QUIZZES_DIR.mkdir(parents=True, exist_ok=True)
     out_path = QUIZZES_DIR / f"{quiz_date}.json"
