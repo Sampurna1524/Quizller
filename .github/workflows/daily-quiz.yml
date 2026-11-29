@@ -2,7 +2,7 @@ name: Daily Quizller 10-Word Test
 
 on:
   schedule:
-    - cron: "0 17 * * *" # 10:30 PM Asia/Kolkata (17:00 UTC)
+    - cron: "30 11 * * *" # 5:00 PM Asia/Kolkata (11:30 UTC)
   workflow_dispatch:
 
 concurrency:
