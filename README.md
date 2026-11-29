@@ -3,7 +3,7 @@
 Generates a daily 10-word English vocabulary quiz across all 4 difficulty levels (`Beginner`, `Intermediate`, `Advanced`, `Expert`), mixing **MCQs** and **Fill-in-the-Blank** questions, renders a standalone interactive HTML quiz page (with a full scorecard and **all 12 English tenses** in example sentences for every word), and emails it via Gmail SMTP.
 
 ## Files
-- `.github/workflows/daily-quiz.yml`: GitHub Actions workflow that runs daily in the cloud (configured via `schedule_config.json`, currently **10:00 PM IST / 16:30 UTC**) and supports manual runs via `workflow_dispatch`.
+- `.github/workflows/daily-quiz.yml`: GitHub Actions workflow that runs daily in the cloud (configured via `schedule_config.json`, currently **10:30 PM IST / 17:00 UTC**) and supports manual runs via `workflow_dispatch`.
 - `generate_quiz.py`: Calls the Gemini API (`GEMINI_API_KEY`) to generate 10 fresh words not in `used_words.json` and writes `quizzes/YYYY-MM-DD.json`.
 - `build_and_send_quiz.py`: Validates quiz JSON, renders `quizzes/quiz_YYYY-MM-DD.html`, updates `used_words.json`, and emails the HTML file to `developer.prashant172@gmail.com` from `quizller.agent@gmail.com` (reads secrets from env vars in CI or `smtp_config.json` locally).
 - `schedule_config.json`: Stores the configurable daily schedule time (`hour`, `minute`, `timezone`).
