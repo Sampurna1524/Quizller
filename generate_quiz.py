@@ -20,8 +20,8 @@ from build_and_send_quiz import (
     validate_quiz_data,
 )
 
-DEFAULT_MODEL = "gemini-3.8-flash"
-FALLBACK_MODELS = ("gemini-3.8-flash", "gemini-3.5-flash-lite")
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
+FALLBACK_MODELS = ("gemini-3.5-flash-lite", "gemini-3.8-flash")
 
 
 def get_timezone() -> str:
@@ -95,7 +95,7 @@ def call_gemini(prompt: str, api_key: str, model: str) -> dict:
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
             "responseMimeType": "application/json",
-            "temperature": 0.9,
+            "temperature": 0.7,
         },
     }
     req = urllib.request.Request(
@@ -108,7 +108,7 @@ def call_gemini(prompt: str, api_key: str, model: str) -> dict:
         method="POST",
     )
     try:
-        with urllib.request.urlopen(req, timeout=120) as resp:
+        with urllib.request.urlopen(req, timeout=75) as resp:
             body = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         err_text = exc.read().decode("utf-8", errors="replace")
@@ -153,7 +153,8 @@ def main() -> None:
     quiz_data: dict | None = None
 
     for model_name in models_to_try:
-        for attempt in range(1, 3):
+        transient_errors = 0
+        for attempt in range(1, 6):
             prompt = build_prompt(quiz_date, used_words, feedback=feedback)
             try:
                 print(f"Generating quiz with model '{model_name}' (attempt {attempt})...")
@@ -169,8 +170,11 @@ def main() -> None:
                 print(feedback)
             except Exception as exc:
                 last_err = exc
+                transient_errors += 1
                 print(f"Model '{model_name}' attempt {attempt} transient error: {exc}")
-                time.sleep(5 * attempt)
+                if transient_errors >= 2:
+                    break
+                time.sleep(5 * transient_errors)
         if quiz_data is not None:
             break
 

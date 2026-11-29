@@ -20,7 +20,7 @@ Generates a daily 10-word English vocabulary quiz across all 4 difficulty levels
    - `SMTP_EMAIL`: `quizller.agent@gmail.com`
    - `SMTP_PASSWORD`: Your 16-character Gmail App Password.
    - `RECIPIENT_EMAIL`: `developer.prashant172@gmail.com`
-   *(Optional: under the **Variables** tab, you can set `GEMINI_MODEL` to override the default `gemini-3.8-flash`.)*
+   *(Optional: under the **Variables** tab, you can set `GEMINI_MODEL` to override the default `gemini-3.5-flash-lite`.)*
 4. Go to **Actions → Daily Quizller 10-Word Test → Run workflow** to publish your first quiz link and receive the email immediately!
 
 ## Changing the Daily Schedule Time
