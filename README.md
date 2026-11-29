@@ -1,0 +1,49 @@
+# Quizller — Daily 10-Word Vocabulary Agent
+
+Generates a daily 10-word English vocabulary quiz across all 4 difficulty levels (`Beginner`, `Intermediate`, `Advanced`, `Expert`), mixing **MCQs** and **Fill-in-the-Blank** questions, renders a standalone interactive HTML quiz page (with a full scorecard and **all 12 English tenses** in example sentences for every word), and emails it via Gmail SMTP.
+
+## Files
+- `.github/workflows/daily-quiz.yml`: GitHub Actions workflow that runs daily in the cloud (currently **9:00 PM IST / 15:30 UTC**) and supports manual runs via `workflow_dispatch`.
+- `generate_quiz.py`: Calls the Gemini API (`GEMINI_API_KEY`) to generate 10 fresh words not in `used_words.json` and writes `quizzes/YYYY-MM-DD.json`.
+- `build_and_send_quiz.py`: Validates quiz JSON, renders `quizzes/quiz_YYYY-MM-DD.html`, updates `used_words.json`, and emails the HTML file to `developer.prashant172@gmail.com` from `quizller.agent@gmail.com` (reads secrets from env vars in CI or `smtp_config.json` locally).
+- `schedule_config.json`: Stores the configurable daily schedule time (`hour`, `minute`, `timezone`).
+- `update_schedule.py`: Updates `schedule_config.json` and converts the local time to UTC in `.github/workflows/daily-quiz.yml`.
+- `smtp_config.json`: Local-only SMTP configuration (ignored by `.gitignore` — never commit this file).
+- `used_words.json`: Tracks previously tested words so daily quizzes never repeat words.
+- `quizzes/`: Stores daily quiz JSON inputs (`YYYY-MM-DD.json`) and rendered HTML quizzes (`quiz_YYYY-MM-DD.html`).
+
+## GitHub Actions Setup
+1. Initialize git (if not already initialized) and push this repository to GitHub (private or public — `smtp_config.json` is excluded by `.gitignore`).
+2. In your GitHub repository, go to **Settings → Secrets and variables → Actions → New repository secret** and add:
+   - `GEMINI_API_KEY`: Your Google AI Studio / Gemini API key.
+   - `SMTP_EMAIL`: `quizller.agent@gmail.com`
+   - `SMTP_PASSWORD`: Your 16-character Gmail App Password.
+   - `RECIPIENT_EMAIL`: `developer.prashant172@gmail.com`
+   *(Optional: under the **Variables** tab, you can set `GEMINI_MODEL` to override the default `gemini-3.8-flash`.)*
+3. Go to **Actions → Daily Quizller 10-Word Test → Run workflow** to test it immediately and receive your first email!
+
+## Changing the Daily Schedule Time
+Run `update_schedule.py` with any 12-hour or 24-hour time (and optional `--timezone`), then commit and push `.github/workflows/daily-quiz.yml` and `schedule_config.json`:
+```powershell
+python update_schedule.py --time "9:00 PM"
+python update_schedule.py --time "8:30 PM" --timezone "Asia/Kolkata"
+```
+
+## Quiz JSON Schema (`quizzes/YYYY-MM-DD.json`)
+- Top-level keys: `date` (`YYYY-MM-DD`), `title`, `questions` (10 items).
+- Each question requires:
+  - `id` (`1`–`10`)
+  - `word` (unique target word not in `used_words.json`)
+  - `part_of_speech` (`noun`, `verb`, `adjective`, `adverb`, etc.)
+  - `difficulty`: one of `"Beginner"`, `"Intermediate"`, `"Advanced"`, `"Expert"` (all 4 must appear in the 10-question quiz)
+  - `type`: `"mcq"` or `"fill_blank"` (both must appear, e.g., 5 MCQs + 5 Fill in the Blanks)
+  - `prompt`: question text (use `_____` for fill-in-the-blank sentences)
+  - `options`: 4 options (required for `"mcq"`)
+  - `correct_answer`: exact option string for `"mcq"`, or exact target word for `"fill_blank"`
+  - `accepted_answers`: optional array of accepted strings for `"fill_blank"`
+  - `meaning`: concise definition
+  - `explanation`: short usage/answer explanation
+  - `tenses`: object containing all 12 keys:
+    `Simple Present`, `Present Continuous`, `Present Perfect`, `Present Perfect Continuous`,
+    `Simple Past`, `Past Continuous`, `Past Perfect`, `Past Perfect Continuous`,
+    `Simple Future`, `Future Continuous`, `Future Perfect`, `Future Perfect Continuous`

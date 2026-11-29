@@ -1,0 +1,8 @@
+{
+  "sender_email": "your-sender@gmail.com",
+  "app_name": "Quizller",
+  "smtp_password": "your-16-char-gmail-app-password",
+  "recipient_email": "your-recipient@gmail.com",
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 465
+}

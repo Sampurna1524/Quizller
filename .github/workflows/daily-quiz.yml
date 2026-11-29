@@ -1,0 +1,43 @@
+name: Daily Quizller 10-Word Test
+
+on:
+  schedule:
+    - cron: "30 15 * * *" # 9:00 PM Asia/Kolkata (15:30 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  send-daily-quiz:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate today's 10-word quiz JSON
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python generate_quiz.py
+
+      - name: Build HTML quiz and send email
+        env:
+          SMTP_EMAIL: ${{ secrets.SMTP_EMAIL }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          SMTP_APP_NAME: Quizller
+        run: python build_and_send_quiz.py
+
+      - name: Commit updated word history and quiz archive
+        run: |
+          git config user.name "quizller-bot"
+          git config user.email "quizller.agent@gmail.com"
+          git add used_words.json quizzes/
+          git diff --staged --quiet || git commit -m "Add daily quiz and update used words"
+          git push
