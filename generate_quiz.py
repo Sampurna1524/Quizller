@@ -58,24 +58,24 @@ Return ONLY valid JSON matching this exact top-level schema:
 Strict requirements:
 1. Exactly 10 unique English words. Do NOT reuse any of these previously tested words:
    {recent_block}
-2. Difficulty distribution across the 10 questions (exact field values):
-   - 2 questions with "difficulty": "Beginner"
+2. Difficulty distribution across the 10 questions (Intermediate to Difficult only — do NOT use basic/Beginner words):
    - 3 questions with "difficulty": "Intermediate"
-   - 3 questions with "difficulty": "Advanced"
-   - 2 questions with "difficulty": "Expert"
+   - 4 questions with "difficulty": "Advanced"
+   - 3 questions with "difficulty": "Expert"
 3. Question type mix across the 10 questions (exact field values):
    - 5 questions with "type": "mcq"
      - Must include "options": array of exactly 4 distinct answer choices.
      - "correct_answer" must match one of the 4 "options" verbatim.
    - 5 questions with "type": "fill_blank"
      - "prompt" must be a natural sentence containing "_____" where the target word fits cleanly, with enough context so the word is unambiguous.
+     - "meaning" is shown directly to the user as a hint, so write a clear, accurate definition that does NOT contain or reveal the target word itself.
      - "correct_answer" must be the exact target word (matching how it fits in the blank).
      - "accepted_answers" must be an array containing "correct_answer" (and any valid exact-case/inflection variants if applicable).
 4. Each question object must include:
    - "id": integer 1 to 10
    - "word": base target vocabulary word (string)
    - "part_of_speech": e.g. "noun", "verb", "adjective", "adverb"
-   - "difficulty": "Beginner" | "Intermediate" | "Advanced" | "Expert"
+   - "difficulty": "Intermediate" | "Advanced" | "Expert"
    - "type": "mcq" | "fill_blank"
    - "prompt": question text
    - "options": 4 strings (for "mcq") or [] (for "fill_blank")

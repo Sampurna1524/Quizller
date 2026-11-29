@@ -22,7 +22,8 @@ SMTP_CONFIG_PATH = BASE_DIR / "smtp_config.json"
 SCHEDULE_CONFIG_PATH = BASE_DIR / "schedule_config.json"
 USED_WORDS_PATH = BASE_DIR / "used_words.json"
 
-REQUIRED_DIFFICULTIES = ("Beginner", "Intermediate", "Advanced", "Expert")
+ALLOWED_DIFFICULTIES = ("Beginner", "Intermediate", "Advanced", "Expert")
+REQUIRED_DIFFICULTIES = ("Intermediate", "Advanced", "Expert")
 REQUIRED_TYPES = ("mcq", "fill_blank")
 REQUIRED_TENSES = (
     "Simple Present",
@@ -253,6 +254,15 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       display: flex;
       flex-direction: column;
       gap: 10px;
+    }
+
+    .meaning-hint {
+      font-size: 13.5px;
+      color: #bae6fd;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 10px;
+      padding: 8px 12px;
     }
 
     .fill-input {
@@ -579,7 +589,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         <span class="date-pill" id="quiz-date"></span>
       </div>
       <h1 id="quiz-title"></h1>
-      <p class="subtitle">10 words across Beginner, Intermediate, Advanced &amp; Expert levels — mixing MCQs and Fill-in-the-Blanks. Submit to view your full scorecard and all 12 tenses for every word.</p>
+      <p class="subtitle">10 words from Intermediate to Difficult levels (Intermediate, Advanced &amp; Expert) — mixing MCQs and Fill-in-the-Blanks with meaning hints. Submit to view your full scorecard and all 12 tenses for every word.</p>
       <div class="progress-wrap">
         <div class="progress-meta">
           <span id="progress-label">0 of 10 answered</span>
@@ -726,6 +736,15 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           card.appendChild(list);
         } else {
           const fillWrap = el("div", "fill-wrap");
+          if (q.meaning) {
+            const meaningHint = el(
+              "div",
+              "meaning-hint",
+              `Hint (${q.part_of_speech}): ${q.meaning}`
+            );
+            fillWrap.appendChild(meaningHint);
+          }
+
           const input = document.createElement("input");
           input.type = "text";
           input.className = "fill-input";
@@ -740,15 +759,15 @@ HTML_TEMPLATE = """<!DOCTYPE html>
           fillWrap.appendChild(input);
 
           const hintRow = el("div", "hint-row");
-          const hintBtn = el("button", "btn-ghost", "Show Hint");
+          const hintBtn = el("button", "btn-ghost", "Show Letter Hint");
           hintBtn.type = "button";
           const hintText = el("span", "hint-text hidden");
           const cleanWord = String(q.correct_answer || "").trim();
           const firstChar = cleanWord ? cleanWord[0].toUpperCase() : "?";
-          hintText.textContent = `${q.part_of_speech} • Starts with "${firstChar}" • ${cleanWord.length} letters`;
+          hintText.textContent = `Starts with "${firstChar}" • ${cleanWord.length} letters`;
           hintBtn.addEventListener("click", () => {
             const hidden = hintText.classList.toggle("hidden");
-            hintBtn.textContent = hidden ? "Show Hint" : "Hide Hint";
+            hintBtn.textContent = hidden ? "Show Letter Hint" : "Hide Letter Hint";
           });
           hintRow.appendChild(hintBtn);
           hintRow.appendChild(hintText);
@@ -955,8 +974,8 @@ def validate_quiz_data(data: dict[str, Any]) -> None:
         words_seen.add(word_norm)
 
         diff = q["difficulty"]
-        if diff not in REQUIRED_DIFFICULTIES:
-            raise ValueError(f"Question {idx} invalid difficulty '{diff}'. Must be one of {REQUIRED_DIFFICULTIES}.")
+        if diff not in ALLOWED_DIFFICULTIES:
+            raise ValueError(f"Question {idx} invalid difficulty '{diff}'. Must be one of {ALLOWED_DIFFICULTIES}.")
         difficulties_seen.add(diff)
 
         qtype = q["type"]
@@ -1152,7 +1171,7 @@ def build_email_html(
     """Create a clean email body summarizing today's test without spoiling answers."""
     diff_counts = Counter(q["difficulty"] for q in data["questions"])
     type_counts = Counter(q["type"] for q in data["questions"])
-    diff_summary = ", ".join(f"{d}: {diff_counts[d]}" for d in REQUIRED_DIFFICULTIES)
+    diff_summary = ", ".join(f"{d}: {diff_counts[d]}" for d in ALLOWED_DIFFICULTIES if diff_counts[d])
     schedule_label = html.escape(get_schedule_label())
 
     if quiz_url:

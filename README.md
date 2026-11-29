@@ -36,7 +36,7 @@ python update_schedule.py --time "8:30 PM" --timezone "Asia/Kolkata"
   - `id` (`1`–`10`)
   - `word` (unique target word not in `used_words.json`)
   - `part_of_speech` (`noun`, `verb`, `adjective`, `adverb`, etc.)
-  - `difficulty`: one of `"Beginner"`, `"Intermediate"`, `"Advanced"`, `"Expert"` (all 4 must appear in the 10-question quiz)
+  - `difficulty`: one of `"Intermediate"`, `"Advanced"`, `"Expert"` (all 3 must appear in the 10-question quiz; `"Beginner"` is also supported for older quizzes)
   - `type`: `"mcq"` or `"fill_blank"` (both must appear, e.g., 5 MCQs + 5 Fill in the Blanks)
   - `prompt`: question text (use `_____` for fill-in-the-blank sentences)
   - `options`: 4 options (required for `"mcq"`)
