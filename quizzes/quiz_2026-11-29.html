@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quizller • 2026-11-29 • 10-Word Daily Test</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #273449;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-strong: #0284c7;
+      --success: #22c55e;
+      --success-bg: rgba(34, 197, 94, 0.14);
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.14);
+      --warn: #f59e0b;
+      --warn-bg: rgba(245, 158, 11, 0.14);
+      --beginner: #10b981;
+      --intermediate: #3b82f6;
+      --advanced: #a855f7;
+      --expert: #f97316;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: linear-gradient(160deg, #0b1120 0%, #0f172a 55%, #172554 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: rgba(30, 41, 59, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .date-pill {
+      font-size: 13px;
+      color: var(--muted);
+      background: var(--surface-2);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 6px 0 8px;
+      font-size: clamp(22px, 3.2vw, 30px);
+      line-height: 1.25;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .progress-wrap {
+      margin-top: 18px;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .progress-track {
+      height: 10px;
+      background: #0b1220;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      transition: width 0.25s ease;
+    }
+
+    .question-card {
+      background: rgba(30, 41, 59, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+      transition: border-color 0.2s ease;
+    }
+
+    .question-card.answered {
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .q-num {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--accent);
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .badge-Beginner { color: #6ee7b7; background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.35); }
+    .badge-Intermediate { color: #93c5fd; background: rgba(59, 130, 246, 0.14); border-color: rgba(59, 130, 246, 0.35); }
+    .badge-Advanced { color: #d8b4fe; background: rgba(168, 85, 247, 0.14); border-color: rgba(168, 85, 247, 0.35); }
+    .badge-Expert { color: #fdba74; background: rgba(249, 115, 22, 0.14); border-color: rgba(249, 115, 22, 0.35); }
+    .badge-type { color: #cbd5e1; background: var(--surface-2); border-color: var(--border); }
+
+    .q-prompt {
+      font-size: 16.5px;
+      font-weight: 500;
+      margin: 0 0 16px;
+      color: var(--text);
+    }
+
+    .options-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .option-label:hover {
+      border-color: var(--accent);
+      background: #2d3d56;
+    }
+
+    .option-label input[type="radio"] {
+      margin-top: 4px;
+      accent-color: var(--accent);
+      transform: scale(1.15);
+      cursor: pointer;
+    }
+
+    .fill-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fill-input {
+      width: 100%;
+      padding: 12px 14px;
+      font-size: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #0f172a;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .fill-input:focus {
+      border-color: var(--accent);
+    }
+
+    .hint-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(56, 189, 248, 0.12);
+    }
+
+    .hint-text {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .actions-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 22px;
+      padding: 18px 22px;
+      background: rgba(30, 41, 59, 0.95);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      color: #fff;
+      border: none;
+      padding: 13px 26px;
+      border-radius: 12px;
+      font-size: 15.5px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(14, 165, 233, 0.28);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.08);
+    }
+
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .results-section {
+      margin-top: 32px;
+    }
+
+    .score-banner {
+      background: rgba(30, 41, 59, 0.96);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-bottom: 22px;
+    }
+
+    .score-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .score-big {
+      font-size: clamp(30px, 5vw, 44px);
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+    }
+
+    .stat-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .stat-val {
+      font-size: 18px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .section-title {
+      font-size: 21px;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .review-card {
+      background: rgba(30, 41, 59, 0.94);
+      border: 1px solid var(--border);
+      border-left-width: 5px;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+
+    .review-card.status-correct { border-left-color: var(--success); }
+    .review-card.status-incorrect { border-left-color: var(--danger); }
+    .review-card.status-skipped { border-left-color: var(--warn); }
+
+    .status-pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .status-pill.correct { color: #86efac; background: var(--success-bg); }
+    .status-pill.incorrect { color: #fca5a5; background: var(--danger-bg); }
+    .status-pill.skipped { color: #fcd34d; background: var(--warn-bg); }
+
+    .answer-compare {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 12px 0;
+    }
+
+    .compare-box {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .compare-box small {
+      display: block;
+      color: var(--muted);
+      font-size: 11.5px;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .compare-val {
+      font-weight: 600;
+      font-size: 15px;
+      word-break: break-word;
+    }
+
+    .word-meta {
+      font-size: 14px;
+      color: #cbd5e1;
+      background: var(--surface-2);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-top: 8px;
+    }
+
+    .tenses-word-card {
+      background: rgba(30, 41, 59, 0.94);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+    }
+
+    .tenses-word-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+
+    .tenses-word-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 0;
+    }
+
+    .tenses-word-meaning {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tense-groups {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+    }
+
+    .tense-group {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .tense-group h4 {
+      margin: 0 0 10px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .tense-item {
+      margin-bottom: 10px;
+      font-size: 13.5px;
+    }
+
+    .tense-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .tense-name {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .tense-sentence {
+      color: var(--text);
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        color: #000;
+        padding: 0;
+      }
+      .actions-bar, .hint-row, #quiz-form-wrap {
+        display: none !important;
+      }
+      .hero, .score-banner, .review-card, .tenses-word-card, .tense-group, .compare-box, .stat-box, .word-meta {
+        background: #fff !important;
+        color: #000 !important;
+        border-color: #cbd5e1 !important;
+        box-shadow: none !important;
+      }
+      .tenses-word-title, .score-big, .tense-group h4, .brand {
+        color: #0f172a !important;
+      }
+      .subtitle, .tense-name, .stat-label, .compare-box small, .tenses-word-meaning {
+        color: #475569 !important;
+      }
+      .tense-sentence {
+        color: #000 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="brand">Quizller Daily Vocabulary</span>
+        <span class="date-pill" id="quiz-date"></span>
+      </div>
+      <h1 id="quiz-title"></h1>
+      <p class="subtitle">10 words across Beginner, Intermediate, Advanced &amp; Expert levels — mixing MCQs and Fill-in-the-Blanks. Submit to view your full scorecard and all 12 tenses for every word.</p>
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="progress-label">0 of 10 answered</span>
+          <span id="progress-pct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <div id="quiz-form-wrap">
+      <div id="questions-container"></div>
+      <div class="actions-bar">
+        <span id="submit-note" class="subtitle">Ready when you are — unanswered questions are marked as skipped.</span>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="btn-secondary" id="clear-btn">Clear Answers</button>
+          <button type="button" class="btn-primary" id="submit-btn">Submit Test &amp; View Answers</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="results-section" class="results-section hidden">
+      <div class="score-banner">
+        <div class="score-top">
+          <div>
+            <div class="stat-label">Your Scorecard</div>
+            <div class="score-big" id="score-big">0 / 10 (0%)</div>
+            <div class="subtitle" id="score-summary"></div>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="button" class="btn-secondary" id="retake-btn">Retake Quiz</button>
+            <button type="button" class="btn-primary" id="print-btn">Print / Save PDF</button>
+          </div>
+        </div>
+        <div class="breakdown-grid" id="breakdown-grid"></div>
+      </div>
+
+      <h2 class="section-title">Answer Scorecard (Your Answer vs. Correct Answer)</h2>
+      <div id="review-container"></div>
+
+      <h2 class="section-title">All 12 Tenses — Example Sentences for All 10 Words</h2>
+      <div id="tenses-container"></div>
+    </section>
+  </div>
+
+  <script>
+    const QUIZ_DATA = {"date": "2026-11-29", "title": "Daily 10-Word Vocabulary Challenge — 2026-11-29", "questions": [{"id": 1, "word": "happy", "part_of_speech": "adjective", "difficulty": "Beginner", "type": "mcq", "prompt": "Choose the synonym for 'happy'.", "options": ["Joyful", "Angry", "Sorrowful", "Tired"], "correct_answer": "Joyful", "accepted_answers": ["Joyful"], "meaning": "Feeling or showing pleasure or contentment.", "explanation": "'Joyful' means full of joy, which is a direct synonym for 'happy'.", "tenses": {"Simple Present": "She is happy when she reads a good book.", "Present Continuous": "He is being happy today despite the rainy weather.", "Present Perfect": "They have been happy since they moved into their new home.", "Present Perfect Continuous": "We have been feeling happy all morning.", "Simple Past": "I was happy when I received the news.", "Past Continuous": "She was looking happy while opening her presents.", "Past Perfect": "He had been happy before the unexpected news arrived.", "Past Perfect Continuous": "They had been feeling happy all day before the storm.", "Simple Future": "You will be happy with your new car.", "Future Continuous": "She will be feeling happy during her vacation next week.", "Future Perfect": "By tomorrow, he will have been happy for a whole year.", "Future Perfect Continuous": "By next month, we will have been feeling happy about this decision for a year."}}, {"id": 2, "word": "swift", "part_of_speech": "adjective", "difficulty": "Beginner", "type": "fill_blank", "prompt": "The runner made a _____ recovery and won the race.", "correct_answer": "swift", "accepted_answers": ["swift"], "meaning": "Happening quickly or promptly.", "explanation": "In this sentence, 'swift' describes a recovery that happens very quickly.", "tenses": {"Simple Present": "The river's current is swift.", "Present Continuous": "The response is being swift in handling the issue.", "Present Perfect": "The company has made swift progress this quarter.", "Present Perfect Continuous": "The team has been making swift adjustments all week.", "Simple Past": "The cat made a swift escape from the dog.", "Past Continuous": "The river was running swift during the spring thaw.", "Past Perfect": "They had taken swift action before the fire spread.", "Past Perfect Continuous": "The engineers had been executing swift updates prior to the crash.", "Simple Future": "The delivery will be swift.", "Future Continuous": "The courier will be making swift stops all afternoon.", "Future Perfect": "By tonight, the team will have completed swift repairs.", "Future Perfect Continuous": "By next week, they will have been performing swift checks for a month."}}, {"id": 3, "word": "candid", "part_of_speech": "adjective", "difficulty": "Intermediate", "type": "mcq", "prompt": "What is the best definition of 'candid'?", "options": ["Truthful and straightforward", "Secretive and cautious", "Confusing and unclear", "Extremely wealthy"], "correct_answer": "Truthful and straightforward", "accepted_answers": ["Truthful and straightforward"], "meaning": "Truthful and straightforward; frank.", "explanation": "'Candid' describes someone or something that is open, honest, and unreserved in expression.", "tenses": {"Simple Present": "She is always candid during interviews.", "Present Continuous": "He is being candid about his past mistakes.", "Present Perfect": "They have been candid with us from the beginning.", "Present Perfect Continuous": "She has been giving candid feedback all afternoon.", "Simple Past": "The politician was candid about the budget cuts.", "Past Continuous": "He was being candid when the cameras rolled.", "Past Perfect": "She had been candid before the board intervened.", "Past Perfect Continuous": "They had been providing candid assessments all day.", "Simple Future": "I will be candid with you about the project's risks.", "Future Continuous": "He will be offering candid remarks at the conference.", "Future Perfect": "By tomorrow, she will have given candid answers to all questions.", "Future Perfect Continuous": "By next year, he will have been making candid disclosures for a decade."}}, {"id": 4, "word": "mitigate", "part_of_speech": "verb", "difficulty": "Intermediate", "type": "fill_blank", "prompt": "Planting trees helps to _____ the effects of soil erosion.", "correct_answer": "mitigate", "accepted_answers": ["mitigate", "mitigates", "mitigated", "mitigating"], "meaning": "To make less severe, serious, or painful.", "explanation": "To 'mitigate' means to reduce the harmful effects or severity of something.", "tenses": {"Simple Present": "They mitigate the risks by using strong passwords.", "Present Continuous": "The government is mitigating the economic crisis.", "Present Perfect": "We have mitigated the damage caused by the storm.", "Present Perfect Continuous": "Scientists have been mitigating carbon emissions for years.", "Simple Past": "The new policy mitigated the conflict.", "Past Continuous": "She was mitigating the situation when help arrived.", "Past Perfect": "They had mitigated the threat before anyone noticed.", "Past Perfect Continuous": "The team had been mitigating potential failures for hours.", "Simple Future": "This medicine will mitigate your symptoms.", "Future Continuous": "They will be mitigating environmental impacts next month.", "Future Perfect": "By next year, the city will have mitigated the flood risk.", "Future Perfect Continuous": "By then, we will have been mitigating vulnerabilities for a decade."}}, {"id": 5, "word": "pragmatic", "part_of_speech": "adjective", "difficulty": "Intermediate", "type": "mcq", "prompt": "Which of the following describes a 'pragmatic' approach?", "options": ["Dealing with things sensibly and realistically", "Based on wild imagination and fantasy", "Ignoring all rules and regulations", "Focusing purely on emotional impulses"], "correct_answer": "Dealing with things sensibly and realistically", "accepted_answers": ["Dealing with things sensibly and realistically"], "meaning": "Dealing with things sensibly and realistically in a way that is based on practical rather than theoretical considerations.", "explanation": "A pragmatic person focuses on practical solutions that actually work in the real world.", "tenses": {"Simple Present": "She takes a pragmatic approach to problem-solving.", "Present Continuous": "He is being pragmatic about their current financial situation.", "Present Perfect": "They have remained pragmatic throughout the negotiations.", "Present Perfect Continuous": "We have been acting pragmatic in our business choices.", "Simple Past": "The manager was pragmatic when the budget was cut.", "Past Continuous": "She was being pragmatic while others panicked.", "Past Perfect": "He had been pragmatic before making the final decision.", "Past Perfect Continuous": "They had been maintaining a pragmatic stance all week.", "Simple Future": "The team will be pragmatic regarding production timelines.", "Future Continuous": "She will be adopting a pragmatic attitude during the crisis.", "Future Perfect": "By next month, we will have implemented pragmatic solutions.", "Future Perfect Continuous": "By then, they will have been employing pragmatic strategies for years."}}, {"id": 6, "word": "ephemeral", "part_of_speech": "adjective", "difficulty": "Advanced", "type": "fill_blank", "prompt": "Fame in the digital age can be quite _____, fading away in just a few days.", "correct_answer": "ephemeral", "accepted_answers": ["ephemeral"], "meaning": "Lasting for a very short time.", "explanation": "'Ephemeral' describes things that are transient, fleeting, or short-lived.", "tenses": {"Simple Present": "Morning dew is ephemeral.", "Present Continuous": "The beauty of the sunset is being ephemeral before our eyes.", "Present Perfect": "Their success has proven to be ephemeral.", "Present Perfect Continuous": "The excitement has been feeling ephemeral all afternoon.", "Simple Past": "Her career peak was ephemeral.", "Past Continuous": "The joy of winning was being fleetingly ephemeral.", "Past Perfect": "The morning mist had been ephemeral before the sun rose.", "Past Perfect Continuous": "The trends had been proving ephemeral season after season.", "Simple Future": "Such internet fame will be ephemeral.", "Future Continuous": "The autumn blossoms will be looking ephemeral over the next few days.", "Future Perfect": "By winter, the bloom will have been ephemeral.", "Future Perfect Continuous": "By next year, those fleeting moments will have been ephemeral flashes in time."}}, {"id": 7, "word": "obfuscate", "part_of_speech": "verb", "difficulty": "Advanced", "type": "mcq", "prompt": "What does it mean to 'obfuscate' something?", "options": ["To render obscure, unclear, or unintelligible", "To make bright and completely transparent", "To clean and polish a hard surface", "To accelerate a process significantly"], "correct_answer": "To render obscure, unclear, or unintelligible", "accepted_answers": ["To render obscure, unclear, or unintelligible"], "meaning": "To render obscure, unclear, or unintelligible; to confuse.", "explanation": "To 'obfuscate' means to deliberately make something difficult to understand.", "tenses": {"Simple Present": "The politician tries to obfuscate the real issues.", "Present Continuous": "He is obfuscating the facts with unnecessary jargon.", "Present Perfect": "The company has obfuscated its financial statements.", "Present Perfect Continuous": "They have been obfuscating the truth for months.", "Simple Past": "The witness obfuscated his testimony.", "Past Continuous": "She was obfuscating the audit results when questioned.", "Past Perfect": "The hackers had obfuscated the code before detection.", "Past Perfect Continuous": "The lawyers had been obfuscating the documents all week.", "Simple Future": "This complicated language will only obfuscate the message.", "Future Continuous": "They will be obfuscating the data during the investigation.", "Future Perfect": "By tomorrow, he will have obfuscated the trail completely.", "Future Perfect Continuous": "By next year, the firm will have been obfuscating records for a decade."}}, {"id": 8, "word": "ubiquitous", "part_of_speech": "adjective", "difficulty": "Advanced", "type": "fill_blank", "prompt": "Smartphones have become _____ in modern daily life.", "correct_answer": "ubiquitous", "accepted_answers": ["ubiquitous"], "meaning": "Present, appearing, or found everywhere.", "explanation": "Something that is 'ubiquitous' is omnipresent and seen everywhere you look.", "tenses": {"Simple Present": "Coffee shops are ubiquitous in this city.", "Present Continuous": "The new logo is becoming ubiquitous across advertisements.", "Present Perfect": "Plastic pollution has become ubiquitous in the oceans.", "Present Perfect Continuous": "Digital devices have been growing ubiquitous over the decade.", "Simple Past": "Personal computers were ubiquitous by the late 2000s.", "Past Continuous": "Advertisements were becoming ubiquitous on every street corner.", "Past Perfect": "By 2010, mobile phones had become ubiquitous.", "Past Perfect Continuous": "The technology had been spreading to become ubiquitous for years.", "Simple Future": "Electric cars will be ubiquitous in the coming decades.", "Future Continuous": "AI assistants will be growing ubiquitous in households.", "Future Perfect": "By 2050, renewable energy will have become ubiquitous.", "Future Perfect Continuous": "By next decade, the software will have been reigning ubiquitous globally."}}, {"id": 9, "word": "gainsay", "part_of_speech": "verb", "difficulty": "Expert", "type": "mcq", "prompt": "What does the word 'gainsay' mean?", "options": ["To deny or contradict (a fact or statement)", "To increase or make monetary gains", "To praise someone publicly", "To pack luggage for a trip"], "correct_answer": "To deny or contradict (a fact or statement)", "accepted_answers": ["To deny or contradict (a fact or statement)"], "meaning": "To deny or contradict; to speak against or oppose.", "explanation": "To 'gainsay' means to dispute, challenge, or deny something that has been stated.", "tenses": {"Simple Present": "No one can gainsay the evidence presented.", "Present Continuous": "He is gainsaying the committee's final report.", "Present Perfect": "The defense has not been able to gainsay the witness testimony.", "Present Perfect Continuous": "Critics have been gainsaying the policy changes all week.", "Simple Past": "She did not gainsay his accusation.", "Past Continuous": "They were gainsaying the expert's conclusions during the debate.", "Past Perfect": "No one had dared to gainsay the monarch.", "Past Perfect Continuous": "The opposition had been gainsaying the proposal for hours.", "Simple Future": "History will not gainsay these achievements.", "Future Continuous": "Experts will be gainsaying these claims in upcoming journals.", "Future Perfect": "By next week, scientists will have gainsayed the flawed hypothesis.", "Future Perfect Continuous": "By the end of the trial, lawyers will have been gainsaying the testimony."}}, {"id": 10, "word": "recalcitrant", "part_of_speech": "adjective", "difficulty": "Expert", "type": "fill_blank", "prompt": "The teacher struggled to manage the _____ student who refused to follow any classroom rules.", "correct_answer": "recalcitrant", "accepted_answers": ["recalcitrant"], "meaning": "Having an obstinately uncooperative attitude toward authority or discipline.", "explanation": "A 'recalcitrant' person stubbornly resists authority, control, or instructions.", "tenses": {"Simple Present": "The mule is notoriously recalcitrant.", "Present Continuous": "He is being recalcitrant about signing the contract.", "Present Perfect": "The suspect has remained recalcitrant throughout the interrogation.", "Present Perfect Continuous": "They have been acting recalcitrant all afternoon.", "Simple Past": "The recalcitrant employee refused to attend the meeting.", "Past Continuous": "She was being recalcitrant when asked to cooperate.", "Past Perfect": "The group had been recalcitrant before the mediator arrived.", "Past Perfect Continuous": "The debtor had been proving recalcitrant for months.", "Simple Future": "The management will deal with any recalcitrant workers.", "Future Continuous": "He will be acting recalcitrant during the hearing next week.", "Future Perfect": "By tomorrow, the recalcitrant board members will have agreed.", "Future Perfect Continuous": "By next month, they will have been remaining recalcitrant for weeks."}}]};
+
+    const TENSE_GROUPS = [
+      {
+        label: "Present Tenses",
+        keys: ["Simple Present", "Present Continuous", "Present Perfect", "Present Perfect Continuous"]
+      },
+      {
+        label: "Past Tenses",
+        keys: ["Simple Past", "Past Continuous", "Past Perfect", "Past Perfect Continuous"]
+      },
+      {
+        label: "Future Tenses",
+        keys: ["Simple Future", "Future Continuous", "Future Perfect", "Future Perfect Continuous"]
+      }
+    ];
+
+    const state = {
+      answers: {},
+      submitted: false
+    };
+
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined && text !== null) node.textContent = text;
+      return node;
+    }
+
+    function normalizeAnswer(val) {
+      return String(val || "")
+        .trim()
+        .replace(/\s+/g, " ")
+        .toLowerCase();
+    }
+
+    function updateProgress() {
+      const total = QUIZ_DATA.questions.length;
+      let answered = 0;
+      for (const q of QUIZ_DATA.questions) {
+        const val = state.answers[q.id];
+        if (val && String(val).trim() !== "") {
+          answered++;
+        }
+        const card = document.getElementById(`q-card-${q.id}`);
+        if (card) {
+          card.classList.toggle("answered", Boolean(val && String(val).trim() !== ""));
+        }
+      }
+      const pct = total ? Math.round((answered / total) * 100) : 0;
+      document.getElementById("progress-label").textContent = `${answered} of ${total} answered`;
+      document.getElementById("progress-pct").textContent = `${pct}%`;
+      document.getElementById("progress-fill").style.width = `${pct}%`;
+    }
+
+    function renderQuiz() {
+      document.getElementById("quiz-date").textContent = QUIZ_DATA.date;
+      document.getElementById("quiz-title").textContent = QUIZ_DATA.title;
+
+      const container = document.getElementById("questions-container");
+      container.innerHTML = "";
+
+      QUIZ_DATA.questions.forEach((q, idx) => {
+        const card = el("article", "question-card");
+        card.id = `q-card-${q.id}`;
+
+        const header = el("div", "q-header");
+        const num = el("span", "q-num", `Question ${idx + 1} of ${QUIZ_DATA.questions.length}`);
+        const badges = el("div", "badges");
+        badges.appendChild(el("span", `badge badge-${q.difficulty}`, q.difficulty));
+        badges.appendChild(el("span", "badge badge-type", q.type === "mcq" ? "MCQ" : "Fill in the Blank"));
+        header.appendChild(num);
+        header.appendChild(badges);
+        card.appendChild(header);
+
+        card.appendChild(el("p", "q-prompt", q.prompt));
+
+        if (q.type === "mcq") {
+          const list = el("div", "options-list");
+          q.options.forEach((opt, optIdx) => {
+            const label = el("label", "option-label");
+            const radio = document.createElement("input");
+            radio.type = "radio";
+            radio.name = `question_${q.id}`;
+            radio.value = opt;
+            radio.checked = state.answers[q.id] === opt;
+            radio.addEventListener("change", () => {
+              state.answers[q.id] = opt;
+              updateProgress();
+            });
+            const letter = String.fromCharCode(65 + optIdx);
+            const span = el("span", "", `${letter}. ${opt}`);
+            label.appendChild(radio);
+            label.appendChild(span);
+            list.appendChild(label);
+          });
+          card.appendChild(list);
+        } else {
+          const fillWrap = el("div", "fill-wrap");
+          const input = document.createElement("input");
+          input.type = "text";
+          input.className = "fill-input";
+          input.placeholder = "Type the missing word here...";
+          input.autocomplete = "off";
+          input.spellcheck = false;
+          input.value = state.answers[q.id] || "";
+          input.addEventListener("input", (e) => {
+            state.answers[q.id] = e.target.value;
+            updateProgress();
+          });
+          fillWrap.appendChild(input);
+
+          const hintRow = el("div", "hint-row");
+          const hintBtn = el("button", "btn-ghost", "Show Hint");
+          hintBtn.type = "button";
+          const hintText = el("span", "hint-text hidden");
+          const cleanWord = String(q.correct_answer || "").trim();
+          const firstChar = cleanWord ? cleanWord[0].toUpperCase() : "?";
+          hintText.textContent = `${q.part_of_speech} • Starts with "${firstChar}" • ${cleanWord.length} letters`;
+          hintBtn.addEventListener("click", () => {
+            const hidden = hintText.classList.toggle("hidden");
+            hintBtn.textContent = hidden ? "Show Hint" : "Hide Hint";
+          });
+          hintRow.appendChild(hintBtn);
+          hintRow.appendChild(hintText);
+          fillWrap.appendChild(hintRow);
+          card.appendChild(fillWrap);
+        }
+
+        container.appendChild(card);
+      });
+
+      updateProgress();
+    }
+
+    function isQuestionCorrect(q, userAnswer) {
+      const normUser = normalizeAnswer(userAnswer);
+      if (!normUser) return { status: "skipped", correct: false };
+      const accepted = (q.accepted_answers && q.accepted_answers.length ? q.accepted_answers : [q.correct_answer])
+        .map(normalizeAnswer);
+      const isCorrect = accepted.includes(normUser);
+      return { status: isCorrect ? "correct" : "incorrect", correct: isCorrect };
+    }
+
+    function renderResults() {
+      const total = QUIZ_DATA.questions.length;
+      let score = 0;
+      let skipped = 0;
+      const diffStats = {};
+      const typeStats = {};
+
+      const reviewContainer = document.getElementById("review-container");
+      reviewContainer.innerHTML = "";
+
+      QUIZ_DATA.questions.forEach((q, idx) => {
+        const rawUser = state.answers[q.id] || "";
+        const trimmedUser = String(rawUser).trim();
+        const res = isQuestionCorrect(q, trimmedUser);
+
+        if (res.correct) score++;
+        if (res.status === "skipped") skipped++;
+
+        if (!diffStats[q.difficulty]) diffStats[q.difficulty] = { correct: 0, total: 0 };
+        diffStats[q.difficulty].total++;
+        if (res.correct) diffStats[q.difficulty].correct++;
+
+        const typeLabel = q.type === "mcq" ? "MCQs" : "Fill in the Blanks";
+        if (!typeStats[typeLabel]) typeStats[typeLabel] = { correct: 0, total: 0 };
+        typeStats[typeLabel].total++;
+        if (res.correct) typeStats[typeLabel].correct++;
+
+        const rCard = el("article", `review-card status-${res.status}`);
+        const header = el("div", "q-header");
+        const title = el("span", "q-num", `Q${idx + 1} • Word: ${q.word} (${q.part_of_speech})`);
+        const badges = el("div", "badges");
+        badges.appendChild(el("span", `badge badge-${q.difficulty}`, q.difficulty));
+        badges.appendChild(el("span", "badge badge-type", q.type === "mcq" ? "MCQ" : "Fill in the Blank"));
+        const statusLabel = res.status === "correct" ? "Correct" : res.status === "incorrect" ? "Incorrect" : "Skipped";
+        badges.appendChild(el("span", `status-pill ${res.status}`, statusLabel));
+        header.appendChild(title);
+        header.appendChild(badges);
+        rCard.appendChild(header);
+
+        rCard.appendChild(el("p", "q-prompt", q.prompt));
+
+        const compare = el("div", "answer-compare");
+        const userBox = el("div", "compare-box");
+        userBox.appendChild(el("small", "", "What You Marked / Typed"));
+        userBox.appendChild(el("div", "compare-val", trimmedUser || "— (No answer submitted)"));
+
+        const correctBox = el("div", "compare-box");
+        correctBox.appendChild(el("small", "", "Correct Answer"));
+        correctBox.appendChild(el("div", "compare-val", q.correct_answer));
+
+        compare.appendChild(userBox);
+        compare.appendChild(correctBox);
+        rCard.appendChild(compare);
+
+        const meta = el("div", "word-meta");
+        meta.textContent = `Meaning: ${q.meaning} — ${q.explanation}`;
+        rCard.appendChild(meta);
+
+        reviewContainer.appendChild(rCard);
+      });
+
+      const pct = total ? Math.round((score / total) * 100) : 0;
+      document.getElementById("score-big").textContent = `${score} / ${total} (${pct}%)`;
+      document.getElementById("score-summary").textContent =
+        `Correct: ${score} • Incorrect: ${total - score - skipped} • Skipped: ${skipped}`;
+
+      const breakdownGrid = document.getElementById("breakdown-grid");
+      breakdownGrid.innerHTML = "";
+      for (const [label, st] of [...Object.entries(diffStats), ...Object.entries(typeStats)]) {
+        const box = el("div", "stat-box");
+        box.appendChild(el("div", "stat-label", label));
+        box.appendChild(el("div", "stat-val", `${st.correct} / ${st.total}`));
+        breakdownGrid.appendChild(box);
+      }
+
+      const tensesContainer = document.getElementById("tenses-container");
+      tensesContainer.innerHTML = "";
+
+      QUIZ_DATA.questions.forEach((q, idx) => {
+        const wCard = el("article", "tenses-word-card");
+        const wHead = el("div", "tenses-word-head");
+        const left = el("div");
+        left.appendChild(el("h3", "tenses-word-title", `${idx + 1}. ${q.word} (${q.part_of_speech})`));
+        left.appendChild(el("div", "tenses-word-meaning", q.meaning));
+        wHead.appendChild(left);
+        wHead.appendChild(el("span", `badge badge-${q.difficulty}`, q.difficulty));
+        wCard.appendChild(wHead);
+
+        const groupsWrap = el("div", "tense-groups");
+        for (const grp of TENSE_GROUPS) {
+          const gBox = el("div", "tense-group");
+          gBox.appendChild(el("h4", "", grp.label));
+          for (const tenseName of grp.keys) {
+            const item = el("div", "tense-item");
+            item.appendChild(el("span", "tense-name", tenseName));
+            item.appendChild(el("div", "tense-sentence", (q.tenses && q.tenses[tenseName]) || "—"));
+            gBox.appendChild(item);
+          }
+          groupsWrap.appendChild(gBox);
+        }
+        wCard.appendChild(groupsWrap);
+        tensesContainer.appendChild(wCard);
+      });
+
+      document.getElementById("quiz-form-wrap").classList.add("hidden");
+      const resultsEl = document.getElementById("results-section");
+      resultsEl.classList.remove("hidden");
+      resultsEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    document.getElementById("submit-btn").addEventListener("click", () => {
+      const unanswered = QUIZ_DATA.questions.filter((q) => !String(state.answers[q.id] || "").trim()).length;
+      if (unanswered > 0) {
+        const ok = window.confirm(`You still have ${unanswered} unanswered question(s). Submit test anyway?`);
+        if (!ok) return;
+      }
+      state.submitted = true;
+      renderResults();
+    });
+
+    document.getElementById("clear-btn").addEventListener("click", () => {
+      state.answers = {};
+      renderQuiz();
+    });
+
+    document.getElementById("retake-btn").addEventListener("click", () => {
+      state.answers = {};
+      state.submitted = false;
+      document.getElementById("results-section").classList.add("hidden");
+      document.getElementById("quiz-form-wrap").classList.remove("hidden");
+      renderQuiz();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("print-btn").addEventListener("click", () => {
+      window.print();
+    });
+
+    renderQuiz();
+  </script>
+</body>
+</html>

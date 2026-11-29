@@ -1,0 +1,319 @@
+{
+  "date": "2026-11-29",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-11-29",
+  "questions": [
+    {
+      "id": 1,
+      "word": "happy",
+      "part_of_speech": "adjective",
+      "difficulty": "Beginner",
+      "type": "mcq",
+      "prompt": "Choose the synonym for 'happy'.",
+      "options": [
+        "Joyful",
+        "Angry",
+        "Sorrowful",
+        "Tired"
+      ],
+      "correct_answer": "Joyful",
+      "accepted_answers": [
+        "Joyful"
+      ],
+      "meaning": "Feeling or showing pleasure or contentment.",
+      "explanation": "'Joyful' means full of joy, which is a direct synonym for 'happy'.",
+      "tenses": {
+        "Simple Present": "She is happy when she reads a good book.",
+        "Present Continuous": "He is being happy today despite the rainy weather.",
+        "Present Perfect": "They have been happy since they moved into their new home.",
+        "Present Perfect Continuous": "We have been feeling happy all morning.",
+        "Simple Past": "I was happy when I received the news.",
+        "Past Continuous": "She was looking happy while opening her presents.",
+        "Past Perfect": "He had been happy before the unexpected news arrived.",
+        "Past Perfect Continuous": "They had been feeling happy all day before the storm.",
+        "Simple Future": "You will be happy with your new car.",
+        "Future Continuous": "She will be feeling happy during her vacation next week.",
+        "Future Perfect": "By tomorrow, he will have been happy for a whole year.",
+        "Future Perfect Continuous": "By next month, we will have been feeling happy about this decision for a year."
+      }
+    },
+    {
+      "id": 2,
+      "word": "swift",
+      "part_of_speech": "adjective",
+      "difficulty": "Beginner",
+      "type": "fill_blank",
+      "prompt": "The runner made a _____ recovery and won the race.",
+      "correct_answer": "swift",
+      "accepted_answers": [
+        "swift"
+      ],
+      "meaning": "Happening quickly or promptly.",
+      "explanation": "In this sentence, 'swift' describes a recovery that happens very quickly.",
+      "tenses": {
+        "Simple Present": "The river's current is swift.",
+        "Present Continuous": "The response is being swift in handling the issue.",
+        "Present Perfect": "The company has made swift progress this quarter.",
+        "Present Perfect Continuous": "The team has been making swift adjustments all week.",
+        "Simple Past": "The cat made a swift escape from the dog.",
+        "Past Continuous": "The river was running swift during the spring thaw.",
+        "Past Perfect": "They had taken swift action before the fire spread.",
+        "Past Perfect Continuous": "The engineers had been executing swift updates prior to the crash.",
+        "Simple Future": "The delivery will be swift.",
+        "Future Continuous": "The courier will be making swift stops all afternoon.",
+        "Future Perfect": "By tonight, the team will have completed swift repairs.",
+        "Future Perfect Continuous": "By next week, they will have been performing swift checks for a month."
+      }
+    },
+    {
+      "id": 3,
+      "word": "candid",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What is the best definition of 'candid'?",
+      "options": [
+        "Truthful and straightforward",
+        "Secretive and cautious",
+        "Confusing and unclear",
+        "Extremely wealthy"
+      ],
+      "correct_answer": "Truthful and straightforward",
+      "accepted_answers": [
+        "Truthful and straightforward"
+      ],
+      "meaning": "Truthful and straightforward; frank.",
+      "explanation": "'Candid' describes someone or something that is open, honest, and unreserved in expression.",
+      "tenses": {
+        "Simple Present": "She is always candid during interviews.",
+        "Present Continuous": "He is being candid about his past mistakes.",
+        "Present Perfect": "They have been candid with us from the beginning.",
+        "Present Perfect Continuous": "She has been giving candid feedback all afternoon.",
+        "Simple Past": "The politician was candid about the budget cuts.",
+        "Past Continuous": "He was being candid when the cameras rolled.",
+        "Past Perfect": "She had been candid before the board intervened.",
+        "Past Perfect Continuous": "They had been providing candid assessments all day.",
+        "Simple Future": "I will be candid with you about the project's risks.",
+        "Future Continuous": "He will be offering candid remarks at the conference.",
+        "Future Perfect": "By tomorrow, she will have given candid answers to all questions.",
+        "Future Perfect Continuous": "By next year, he will have been making candid disclosures for a decade."
+      }
+    },
+    {
+      "id": 4,
+      "word": "mitigate",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "fill_blank",
+      "prompt": "Planting trees helps to _____ the effects of soil erosion.",
+      "correct_answer": "mitigate",
+      "accepted_answers": [
+        "mitigate",
+        "mitigates",
+        "mitigated",
+        "mitigating"
+      ],
+      "meaning": "To make less severe, serious, or painful.",
+      "explanation": "To 'mitigate' means to reduce the harmful effects or severity of something.",
+      "tenses": {
+        "Simple Present": "They mitigate the risks by using strong passwords.",
+        "Present Continuous": "The government is mitigating the economic crisis.",
+        "Present Perfect": "We have mitigated the damage caused by the storm.",
+        "Present Perfect Continuous": "Scientists have been mitigating carbon emissions for years.",
+        "Simple Past": "The new policy mitigated the conflict.",
+        "Past Continuous": "She was mitigating the situation when help arrived.",
+        "Past Perfect": "They had mitigated the threat before anyone noticed.",
+        "Past Perfect Continuous": "The team had been mitigating potential failures for hours.",
+        "Simple Future": "This medicine will mitigate your symptoms.",
+        "Future Continuous": "They will be mitigating environmental impacts next month.",
+        "Future Perfect": "By next year, the city will have mitigated the flood risk.",
+        "Future Perfect Continuous": "By then, we will have been mitigating vulnerabilities for a decade."
+      }
+    },
+    {
+      "id": 5,
+      "word": "pragmatic",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following describes a 'pragmatic' approach?",
+      "options": [
+        "Dealing with things sensibly and realistically",
+        "Based on wild imagination and fantasy",
+        "Ignoring all rules and regulations",
+        "Focusing purely on emotional impulses"
+      ],
+      "correct_answer": "Dealing with things sensibly and realistically",
+      "accepted_answers": [
+        "Dealing with things sensibly and realistically"
+      ],
+      "meaning": "Dealing with things sensibly and realistically in a way that is based on practical rather than theoretical considerations.",
+      "explanation": "A pragmatic person focuses on practical solutions that actually work in the real world.",
+      "tenses": {
+        "Simple Present": "She takes a pragmatic approach to problem-solving.",
+        "Present Continuous": "He is being pragmatic about their current financial situation.",
+        "Present Perfect": "They have remained pragmatic throughout the negotiations.",
+        "Present Perfect Continuous": "We have been acting pragmatic in our business choices.",
+        "Simple Past": "The manager was pragmatic when the budget was cut.",
+        "Past Continuous": "She was being pragmatic while others panicked.",
+        "Past Perfect": "He had been pragmatic before making the final decision.",
+        "Past Perfect Continuous": "They had been maintaining a pragmatic stance all week.",
+        "Simple Future": "The team will be pragmatic regarding production timelines.",
+        "Future Continuous": "She will be adopting a pragmatic attitude during the crisis.",
+        "Future Perfect": "By next month, we will have implemented pragmatic solutions.",
+        "Future Perfect Continuous": "By then, they will have been employing pragmatic strategies for years."
+      }
+    },
+    {
+      "id": 6,
+      "word": "ephemeral",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "fill_blank",
+      "prompt": "Fame in the digital age can be quite _____, fading away in just a few days.",
+      "correct_answer": "ephemeral",
+      "accepted_answers": [
+        "ephemeral"
+      ],
+      "meaning": "Lasting for a very short time.",
+      "explanation": "'Ephemeral' describes things that are transient, fleeting, or short-lived.",
+      "tenses": {
+        "Simple Present": "Morning dew is ephemeral.",
+        "Present Continuous": "The beauty of the sunset is being ephemeral before our eyes.",
+        "Present Perfect": "Their success has proven to be ephemeral.",
+        "Present Perfect Continuous": "The excitement has been feeling ephemeral all afternoon.",
+        "Simple Past": "Her career peak was ephemeral.",
+        "Past Continuous": "The joy of winning was being fleetingly ephemeral.",
+        "Past Perfect": "The morning mist had been ephemeral before the sun rose.",
+        "Past Perfect Continuous": "The trends had been proving ephemeral season after season.",
+        "Simple Future": "Such internet fame will be ephemeral.",
+        "Future Continuous": "The autumn blossoms will be looking ephemeral over the next few days.",
+        "Future Perfect": "By winter, the bloom will have been ephemeral.",
+        "Future Perfect Continuous": "By next year, those fleeting moments will have been ephemeral flashes in time."
+      }
+    },
+    {
+      "id": 7,
+      "word": "obfuscate",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What does it mean to 'obfuscate' something?",
+      "options": [
+        "To render obscure, unclear, or unintelligible",
+        "To make bright and completely transparent",
+        "To clean and polish a hard surface",
+        "To accelerate a process significantly"
+      ],
+      "correct_answer": "To render obscure, unclear, or unintelligible",
+      "accepted_answers": [
+        "To render obscure, unclear, or unintelligible"
+      ],
+      "meaning": "To render obscure, unclear, or unintelligible; to confuse.",
+      "explanation": "To 'obfuscate' means to deliberately make something difficult to understand.",
+      "tenses": {
+        "Simple Present": "The politician tries to obfuscate the real issues.",
+        "Present Continuous": "He is obfuscating the facts with unnecessary jargon.",
+        "Present Perfect": "The company has obfuscated its financial statements.",
+        "Present Perfect Continuous": "They have been obfuscating the truth for months.",
+        "Simple Past": "The witness obfuscated his testimony.",
+        "Past Continuous": "She was obfuscating the audit results when questioned.",
+        "Past Perfect": "The hackers had obfuscated the code before detection.",
+        "Past Perfect Continuous": "The lawyers had been obfuscating the documents all week.",
+        "Simple Future": "This complicated language will only obfuscate the message.",
+        "Future Continuous": "They will be obfuscating the data during the investigation.",
+        "Future Perfect": "By tomorrow, he will have obfuscated the trail completely.",
+        "Future Perfect Continuous": "By next year, the firm will have been obfuscating records for a decade."
+      }
+    },
+    {
+      "id": 8,
+      "word": "ubiquitous",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "fill_blank",
+      "prompt": "Smartphones have become _____ in modern daily life.",
+      "correct_answer": "ubiquitous",
+      "accepted_answers": [
+        "ubiquitous"
+      ],
+      "meaning": "Present, appearing, or found everywhere.",
+      "explanation": "Something that is 'ubiquitous' is omnipresent and seen everywhere you look.",
+      "tenses": {
+        "Simple Present": "Coffee shops are ubiquitous in this city.",
+        "Present Continuous": "The new logo is becoming ubiquitous across advertisements.",
+        "Present Perfect": "Plastic pollution has become ubiquitous in the oceans.",
+        "Present Perfect Continuous": "Digital devices have been growing ubiquitous over the decade.",
+        "Simple Past": "Personal computers were ubiquitous by the late 2000s.",
+        "Past Continuous": "Advertisements were becoming ubiquitous on every street corner.",
+        "Past Perfect": "By 2010, mobile phones had become ubiquitous.",
+        "Past Perfect Continuous": "The technology had been spreading to become ubiquitous for years.",
+        "Simple Future": "Electric cars will be ubiquitous in the coming decades.",
+        "Future Continuous": "AI assistants will be growing ubiquitous in households.",
+        "Future Perfect": "By 2050, renewable energy will have become ubiquitous.",
+        "Future Perfect Continuous": "By next decade, the software will have been reigning ubiquitous globally."
+      }
+    },
+    {
+      "id": 9,
+      "word": "gainsay",
+      "part_of_speech": "verb",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the word 'gainsay' mean?",
+      "options": [
+        "To deny or contradict (a fact or statement)",
+        "To increase or make monetary gains",
+        "To praise someone publicly",
+        "To pack luggage for a trip"
+      ],
+      "correct_answer": "To deny or contradict (a fact or statement)",
+      "accepted_answers": [
+        "To deny or contradict (a fact or statement)"
+      ],
+      "meaning": "To deny or contradict; to speak against or oppose.",
+      "explanation": "To 'gainsay' means to dispute, challenge, or deny something that has been stated.",
+      "tenses": {
+        "Simple Present": "No one can gainsay the evidence presented.",
+        "Present Continuous": "He is gainsaying the committee's final report.",
+        "Present Perfect": "The defense has not been able to gainsay the witness testimony.",
+        "Present Perfect Continuous": "Critics have been gainsaying the policy changes all week.",
+        "Simple Past": "She did not gainsay his accusation.",
+        "Past Continuous": "They were gainsaying the expert's conclusions during the debate.",
+        "Past Perfect": "No one had dared to gainsay the monarch.",
+        "Past Perfect Continuous": "The opposition had been gainsaying the proposal for hours.",
+        "Simple Future": "History will not gainsay these achievements.",
+        "Future Continuous": "Experts will be gainsaying these claims in upcoming journals.",
+        "Future Perfect": "By next week, scientists will have gainsayed the flawed hypothesis.",
+        "Future Perfect Continuous": "By the end of the trial, lawyers will have been gainsaying the testimony."
+      }
+    },
+    {
+      "id": 10,
+      "word": "recalcitrant",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "fill_blank",
+      "prompt": "The teacher struggled to manage the _____ student who refused to follow any classroom rules.",
+      "correct_answer": "recalcitrant",
+      "accepted_answers": [
+        "recalcitrant"
+      ],
+      "meaning": "Having an obstinately uncooperative attitude toward authority or discipline.",
+      "explanation": "A 'recalcitrant' person stubbornly resists authority, control, or instructions.",
+      "tenses": {
+        "Simple Present": "The mule is notoriously recalcitrant.",
+        "Present Continuous": "He is being recalcitrant about signing the contract.",
+        "Present Perfect": "The suspect has remained recalcitrant throughout the interrogation.",
+        "Present Perfect Continuous": "They have been acting recalcitrant all afternoon.",
+        "Simple Past": "The recalcitrant employee refused to attend the meeting.",
+        "Past Continuous": "She was being recalcitrant when asked to cooperate.",
+        "Past Perfect": "The group had been recalcitrant before the mediator arrived.",
+        "Past Perfect Continuous": "The debtor had been proving recalcitrant for months.",
+        "Simple Future": "The management will deal with any recalcitrant workers.",
+        "Future Continuous": "He will be acting recalcitrant during the hearing next week.",
+        "Future Perfect": "By tomorrow, the recalcitrant board members will have agreed.",
+        "Future Perfect Continuous": "By next month, they will have been remaining recalcitrant for weeks."
+      }
+    }
+  ]
+}
