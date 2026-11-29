@@ -8,6 +8,9 @@ smtp_config.json
 *.pem
 *.key
 
+# Generated static site staging directory
+_site/
+
 # Python artifacts and virtual environments
 __pycache__/
 *.py[cod]

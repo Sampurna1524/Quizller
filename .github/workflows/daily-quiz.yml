@@ -2,15 +2,20 @@ name: Daily Quizller 10-Word Test
 
 on:
   schedule:
-    - cron: "30 16 * * *" # 10:00 PM Asia/Kolkata (16:30 UTC)
+    - cron: "50 15 * * *" # 9:20 PM Asia/Kolkata (15:50 UTC)
   workflow_dispatch:
 
-permissions:
-  contents: write
+concurrency:
+  group: "quizller-pages"
+  cancel-in-progress: false
 
 jobs:
-  send-daily-quiz:
+  build_and_publish:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -26,18 +31,52 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python generate_quiz.py
 
-      - name: Build HTML quiz and send email
-        env:
-          SMTP_EMAIL: ${{ secrets.SMTP_EMAIL }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
-          SMTP_APP_NAME: Quizller
-        run: python build_and_send_quiz.py
+      - name: Render HTML quiz, archive index, and stage Pages site
+        run: python build_and_send_quiz.py --no-send --site-dir _site
 
       - name: Commit updated word history and quiz archive
         run: |
           git config user.name "quizller-bot"
           git config user.email "quizller.agent@gmail.com"
-          git add used_words.json quizzes/
+          git add used_words.json quizzes/ index.html
           git diff --staged --quiet || git commit -m "Add daily quiz and update used words"
           git push
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy_and_email:
+    needs: build_and_publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Deploy quiz to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Send email with clickable quiz link
+        env:
+          SMTP_EMAIL: ${{ secrets.SMTP_EMAIL }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          SMTP_APP_NAME: Quizller
+        run: python build_and_send_quiz.py --send-only --base-url "${{ steps.deployment.outputs.page_url }}"

@@ -10,6 +10,7 @@ import html
 import json
 import os
 from pathlib import Path
+import shutil
 import smtplib
 import ssl
 from typing import Any
@@ -1024,12 +1025,157 @@ def get_schedule_label() -> str:
     return f"{formatted} {tz}"
 
 
-def build_email_html(data: dict[str, Any], attachment_name: str) -> str:
+def render_archive_index() -> str:
+    """Render a clean archive index.html listing all available daily quizzes."""
+    entries: list[tuple[str, str]] = []
+    if QUIZZES_DIR.exists():
+        for html_file in sorted(QUIZZES_DIR.glob("quiz_*.html"), reverse=True):
+            date_str = html_file.stem.removeprefix("quiz_")
+            json_file = QUIZZES_DIR / f"{date_str}.json"
+            title = f"Daily 10-Word Vocabulary Challenge — {date_str}"
+            if json_file.exists():
+                try:
+                    meta = json.loads(json_file.read_text(encoding="utf-8"))
+                    title = str(meta.get("title") or title)
+                except Exception:
+                    pass
+            entries.append((date_str, title))
+
+    items_html = "\n".join(
+        f'''      <a class="quiz-link" href="quizzes/quiz_{html.escape(d)}.html">
+        <span class="quiz-date">{html.escape(d)}</span>
+        <span class="quiz-title">{html.escape(t)}</span>
+        <span class="quiz-cta">Start Quiz →</span>
+      </a>'''
+        for d, t in entries
+    )
+    if not items_html:
+        items_html = '<p class="empty">No quizzes published yet.</p>'
+
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quizller — Daily 10-Word Vocabulary Archive</title>
+  <style>
+    body {{
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: linear-gradient(160deg, #0b1120 0%, #0f172a 55%, #172554 100%);
+      color: #f1f5f9;
+      min-height: 100vh;
+      padding: 32px 16px 64px;
+    }}
+    .wrap {{ max-width: 780px; margin: 0 auto; }}
+    .header {{
+      background: rgba(30, 41, 59, 0.92);
+      border: 1px solid #334155;
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-bottom: 20px;
+    }}
+    .brand {{
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }}
+    h1 {{ margin: 10px 0 6px; font-size: 28px; }}
+    p {{ margin: 0; color: #94a3b8; }}
+    .list {{ display: grid; gap: 12px; }}
+    .quiz-link {{
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-decoration: none;
+      color: #f1f5f9;
+      background: rgba(30, 41, 59, 0.92);
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 16px 20px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }}
+    .quiz-link:hover {{ border-color: #38bdf8; transform: translateY(-1px); }}
+    .quiz-date {{ font-size: 13px; font-weight: 700; color: #38bdf8; min-width: 96px; }}
+    .quiz-title {{ flex: 1; font-weight: 600; }}
+    .quiz-cta {{ font-size: 14px; font-weight: 700; color: #38bdf8; }}
+    .empty {{ color: #94a3b8; text-align: center; padding: 24px; }}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <span class="brand">Quizller Daily Vocabulary</span>
+      <h1>Daily 10-Word Tests</h1>
+      <p>Select any quiz below to solve 10 MCQs &amp; Fill-in-the-Blanks and review your scorecard + all 12 tenses.</p>
+    </header>
+    <main class="list">
+{items_html}
+    </main>
+  </div>
+</body>
+</html>
+"""
+
+
+def export_static_site(site_dir: Path) -> None:
+    """Build index.html and copy only public HTML quiz files into site_dir."""
+    index_path = BASE_DIR / "index.html"
+    index_html = render_archive_index()
+    index_path.write_text(index_html, encoding="utf-8")
+
+    if site_dir.exists():
+        shutil.rmtree(site_dir)
+    site_quizzes_dir = site_dir / "quizzes"
+    site_quizzes_dir.mkdir(parents=True, exist_ok=True)
+    (site_dir / "index.html").write_text(index_html, encoding="utf-8")
+    if QUIZZES_DIR.exists():
+        for html_file in QUIZZES_DIR.glob("quiz_*.html"):
+            shutil.copy2(html_file, site_quizzes_dir / html_file.name)
+
+
+def build_email_html(
+    data: dict[str, Any],
+    attachment_name: str,
+    quiz_url: str | None = None,
+    archive_url: str | None = None,
+) -> str:
     """Create a clean email body summarizing today's test without spoiling answers."""
     diff_counts = Counter(q["difficulty"] for q in data["questions"])
     type_counts = Counter(q["type"] for q in data["questions"])
     diff_summary = ", ".join(f"{d}: {diff_counts[d]}" for d in REQUIRED_DIFFICULTIES)
     schedule_label = html.escape(get_schedule_label())
+
+    if quiz_url:
+        safe_url = html.escape(quiz_url, quote=True)
+        archive_block = ""
+        if archive_url:
+            safe_archive = html.escape(archive_url, quote=True)
+            archive_block = f'<p style="margin: 12px 0 0; font-size: 13px;"><a href="{safe_archive}" style="color: #0284c7; text-decoration: none;">Browse all past Quizller tests →</a></p>'
+        action_block = f"""
+        <div style="margin: 22px 0; text-align: center;">
+          <a href="{safe_url}" style="display: inline-block; background: #0284c7; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 14px 26px; border-radius: 10px;">Take Today's 10-Word Quiz →</a>
+          <p style="margin: 10px 0 0; font-size: 12.5px; color: #64748b;">Direct link: <a href="{safe_url}" style="color: #0284c7;">{safe_url}</a></p>
+          {archive_block}
+        </div>
+        """
+    else:
+        action_block = f"""
+        <div style="background: #f1f5f9; border-left: 4px solid #0284c7; padding: 12px 14px; border-radius: 6px; margin: 16px 0;">
+          <strong>How to take the test:</strong><br/>
+          Download and open the attached <code>{html.escape(attachment_name)}</code> file in any browser, solve the 10 questions, and click <strong>Submit Test &amp; View Answers</strong>.
+        </div>
+        """
+
     return f"""
     <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; color: #1e293b; line-height: 1.6;">
       <div style="background: #0f172a; color: #f8fafc; padding: 22px 24px; border-radius: 14px 14px 0 0;">
@@ -1044,10 +1190,7 @@ def build_email_html(data: dict[str, Any], attachment_name: str) -> str:
           <li><strong>Difficulty Mix:</strong> {html.escape(diff_summary)}</li>
           <li><strong>After Submitting:</strong> Instant scorecard (your marked answer vs. correct answer), explanations, and <strong>all 12 tenses</strong> in example sentences for every word.</li>
         </ul>
-        <div style="background: #f1f5f9; border-left: 4px solid #0284c7; padding: 12px 14px; border-radius: 6px; margin: 16px 0;">
-          <strong>How to take the test:</strong><br/>
-          Download and open the attached <code>{html.escape(attachment_name)}</code> file in any browser (Chrome, Edge, Safari, etc.), solve the 10 questions, and click <strong>Submit Test &amp; View Answers</strong>.
-        </div>
+        {action_block}
         <p style="color: #64748b; font-size: 13px; margin-bottom: 0;">Sent automatically by Quizller at {schedule_label}.</p>
       </div>
     </div>
@@ -1076,8 +1219,12 @@ def load_smtp_config() -> dict[str, Any]:
     return json.loads(SMTP_CONFIG_PATH.read_text(encoding="utf-8"))
 
 
-def send_quiz_email(data: dict[str, Any], html_path: Path) -> None:
-    """Send the generated HTML quiz file via Gmail SMTP."""
+def send_quiz_email(
+    data: dict[str, Any],
+    html_path: Path,
+    base_url: str | None = None,
+) -> None:
+    """Send the daily quiz email (with clickable link when base_url is provided, or HTML attachment)."""
     cfg = load_smtp_config()
     sender = cfg["sender_email"]
     recipient = cfg["recipient_email"]
@@ -1085,21 +1232,41 @@ def send_quiz_email(data: dict[str, Any], html_path: Path) -> None:
     server_host = cfg.get("smtp_server", "smtp.gmail.com")
     port = int(cfg.get("smtp_port", 465))
 
+    quiz_url: str | None = None
+    archive_url: str | None = None
+    if base_url and base_url.strip():
+        clean_base = base_url.strip().rstrip("/")
+        quiz_url = f"{clean_base}/quizzes/{html_path.name}"
+        archive_url = f"{clean_base}/"
+
     msg = EmailMessage()
     msg["Subject"] = f"Quizller Daily 10-Word Test — {data['date']}"
     msg["From"] = f"{cfg.get('app_name', 'Quizller')} <{sender}>"
     msg["To"] = recipient
 
-    plain_text = (
-        f"Your Quizller Daily 10-Word Test ({data['date']}) is attached as {html_path.name}.\n"
-        "Open the attached HTML file in any browser, complete the 10 questions (MCQs + Fill in the Blanks),\n"
-        "and click 'Submit Test & View Answers' to see your scorecard and all 12 tenses for each word.\n"
-    )
+    if quiz_url:
+        plain_text = (
+            f"Your Quizller Daily 10-Word Test ({data['date']}) is ready!\n\n"
+            f"Open your quiz here: {quiz_url}\n"
+            f"Browse all quizzes: {archive_url}\n\n"
+            "Complete the 10 questions (MCQs + Fill in the Blanks) and click "
+            "'Submit Test & View Answers' to see your scorecard and all 12 tenses for each word.\n"
+        )
+    else:
+        plain_text = (
+            f"Your Quizller Daily 10-Word Test ({data['date']}) is attached as {html_path.name}.\n"
+            "Open the attached HTML file in any browser, complete the 10 questions (MCQs + Fill in the Blanks),\n"
+            "and click 'Submit Test & View Answers' to see your scorecard and all 12 tenses for each word.\n"
+        )
     msg.set_content(plain_text)
-    msg.add_alternative(build_email_html(data, html_path.name), subtype="html")
+    msg.add_alternative(
+        build_email_html(data, html_path.name, quiz_url=quiz_url, archive_url=archive_url),
+        subtype="html",
+    )
 
-    html_bytes = html_path.read_bytes()
-    msg.add_attachment(html_bytes, maintype="text", subtype="html", filename=html_path.name)
+    if not quiz_url:
+        html_bytes = html_path.read_bytes()
+        msg.add_attachment(html_bytes, maintype="text", subtype="html", filename=html_path.name)
 
     context = ssl.create_default_context()
     if port == 465:
@@ -1117,8 +1284,11 @@ def send_quiz_email(data: dict[str, Any], html_path: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build and email the daily Quizller HTML test.")
-    parser.add_argument("--quiz", type=Path, help="Path to the quiz JSON file. Defaults to quizzes/<today-IST>.json.")
+    parser.add_argument("--quiz", type=Path, help="Path to the quiz JSON file. Defaults to quizzes/<today>.json.")
     parser.add_argument("--no-send", action="store_true", help="Render HTML and update used_words.json without emailing.")
+    parser.add_argument("--send-only", action="store_true", help="Send email for an already-rendered quiz without rewriting files.")
+    parser.add_argument("--base-url", help="Hosted GitHub Pages base URL so the email sends a direct quiz link instead of an attachment.")
+    parser.add_argument("--site-dir", type=Path, help="Optional output directory to stage static GitHub Pages files (index.html + quizzes/*.html).")
     args = parser.parse_args()
 
     tz_name = "Asia/Kolkata"
@@ -1137,14 +1307,22 @@ def main() -> None:
 
     QUIZZES_DIR.mkdir(parents=True, exist_ok=True)
     html_out_path = QUIZZES_DIR / f"quiz_{data['date']}.html"
-    html_out_path.write_text(render_quiz_html(data), encoding="utf-8")
 
-    update_used_words(data)
-    print(f"Rendered interactive quiz HTML: {html_out_path}")
+    if not args.send_only:
+        html_out_path.write_text(render_quiz_html(data), encoding="utf-8")
+        update_used_words(data)
+        print(f"Rendered interactive quiz HTML: {html_out_path}")
+        if args.site_dir:
+            export_static_site(args.site_dir)
+            print(f"Staged static site in: {args.site_dir}")
+        else:
+            (BASE_DIR / "index.html").write_text(render_archive_index(), encoding="utf-8")
+    elif not html_out_path.exists():
+        raise FileNotFoundError(f"Rendered HTML file not found for --send-only: {html_out_path}")
 
     if not args.no_send:
-        send_quiz_email(data, html_out_path)
-        print(f"Emailed {html_out_path.name} successfully.")
+        send_quiz_email(data, html_out_path, base_url=args.base_url)
+        print(f"Emailed quiz notification for {html_out_path.name} successfully.")
     else:
         print("Skipped sending email (--no-send specified).")
 

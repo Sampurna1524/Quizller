@@ -3,7 +3,7 @@
 Generates a daily 10-word English vocabulary quiz across all 4 difficulty levels (`Beginner`, `Intermediate`, `Advanced`, `Expert`), mixing **MCQs** and **Fill-in-the-Blank** questions, renders a standalone interactive HTML quiz page (with a full scorecard and **all 12 English tenses** in example sentences for every word), and emails it via Gmail SMTP.
 
 ## Files
-- `.github/workflows/daily-quiz.yml`: GitHub Actions workflow that runs daily in the cloud (configured via `schedule_config.json`, currently **10:00 PM IST / 16:30 UTC**) and supports manual runs via `workflow_dispatch`.
+- `.github/workflows/daily-quiz.yml`: GitHub Actions workflow that runs daily in the cloud (configured via `schedule_config.json`, currently **9:20 PM IST / 15:50 UTC**) and supports manual runs via `workflow_dispatch`.
 - `generate_quiz.py`: Calls the Gemini API (`GEMINI_API_KEY`) to generate 10 fresh words not in `used_words.json` and writes `quizzes/YYYY-MM-DD.json`.
 - `build_and_send_quiz.py`: Validates quiz JSON, renders `quizzes/quiz_YYYY-MM-DD.html`, updates `used_words.json`, and emails the HTML file to `developer.prashant172@gmail.com` from `quizller.agent@gmail.com` (reads secrets from env vars in CI or `smtp_config.json` locally).
 - `schedule_config.json`: Stores the configurable daily schedule time (`hour`, `minute`, `timezone`).
@@ -12,15 +12,16 @@ Generates a daily 10-word English vocabulary quiz across all 4 difficulty levels
 - `used_words.json`: Tracks previously tested words so daily quizzes never repeat words.
 - `quizzes/`: Stores daily quiz JSON inputs (`YYYY-MM-DD.json`) and rendered HTML quizzes (`quiz_YYYY-MM-DD.html`).
 
-## GitHub Actions Setup
-1. Initialize git (if not already initialized) and push this repository to GitHub (private or public — `smtp_config.json` is excluded by `.gitignore`).
-2. In your GitHub repository, go to **Settings → Secrets and variables → Actions → New repository secret** and add:
+## GitHub Actions & GitHub Pages Setup
+1. Initialize git (if not already initialized) and push this repository to GitHub (make the repo **Public** if on a free GitHub plan so GitHub Pages can host the quiz links; `smtp_config.json` is excluded by `.gitignore`).
+2. Enable GitHub Pages in **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
+3. In your GitHub repository, go to **Settings → Secrets and variables → Actions → New repository secret** and add:
    - `GEMINI_API_KEY`: Your Google AI Studio / Gemini API key.
    - `SMTP_EMAIL`: `quizller.agent@gmail.com`
    - `SMTP_PASSWORD`: Your 16-character Gmail App Password.
    - `RECIPIENT_EMAIL`: `developer.prashant172@gmail.com`
    *(Optional: under the **Variables** tab, you can set `GEMINI_MODEL` to override the default `gemini-3.8-flash`.)*
-3. Go to **Actions → Daily Quizller 10-Word Test → Run workflow** to test it immediately and receive your first email!
+4. Go to **Actions → Daily Quizller 10-Word Test → Run workflow** to publish your first quiz link and receive the email immediately!
 
 ## Changing the Daily Schedule Time
 Run `update_schedule.py` with any 12-hour or 24-hour time (and optional `--timezone`), then commit and push `.github/workflows/daily-quiz.yml` and `schedule_config.json`:
