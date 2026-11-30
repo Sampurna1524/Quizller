@@ -24,7 +24,8 @@ USED_WORDS_PATH = BASE_DIR / "used_words.json"
 
 ALLOWED_DIFFICULTIES = ("Beginner", "Intermediate", "Advanced", "Expert")
 REQUIRED_DIFFICULTIES = ("Intermediate", "Advanced", "Expert")
-REQUIRED_TYPES = ("mcq", "fill_blank")
+ALLOWED_TYPES = ("mcq", "fill_blank")
+REQUIRED_TYPES = ("mcq",)
 REQUIRED_TENSES = (
     "Simple Present",
     "Present Continuous",
@@ -589,7 +590,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         <span class="date-pill" id="quiz-date"></span>
       </div>
       <h1 id="quiz-title"></h1>
-      <p class="subtitle">10 words from Intermediate to Difficult levels (Intermediate, Advanced &amp; Expert) — mixing MCQs and Fill-in-the-Blanks with meaning hints. Submit to view your full scorecard and all 12 tenses for every word.</p>
+      <p class="subtitle">10 Intermediate to Difficult MCQ vocabulary questions (Intermediate, Advanced &amp; Expert). Submit to view your full scorecard and all 12 tenses for every word.</p>
       <div class="progress-wrap">
         <div class="progress-meta">
           <span id="progress-label">0 of 10 answered</span>
@@ -935,6 +936,50 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 """
 
 
+def validate_question(q: dict[str, Any], idx: int) -> None:
+    """Validate a single question object's required fields, options, and all 12 tenses."""
+    if not isinstance(q, dict):
+        raise ValueError(f"Question {idx} must be an object.")
+
+    required_keys = (
+        "id",
+        "word",
+        "part_of_speech",
+        "difficulty",
+        "type",
+        "prompt",
+        "correct_answer",
+        "meaning",
+        "explanation",
+        "tenses",
+    )
+    for key in required_keys:
+        if key not in q or q[key] in (None, ""):
+            raise ValueError(f"Question {idx} missing required field '{key}'.")
+
+    diff = q["difficulty"]
+    if diff not in ALLOWED_DIFFICULTIES:
+        raise ValueError(f"Question {idx} invalid difficulty '{diff}'. Must be one of {ALLOWED_DIFFICULTIES}.")
+
+    qtype = q["type"]
+    if qtype not in ALLOWED_TYPES:
+        raise ValueError(f"Question {idx} invalid type '{qtype}'. Must be one of {ALLOWED_TYPES}.")
+
+    if qtype == "mcq":
+        options = q.get("options")
+        if not isinstance(options, list) or len(options) != 4:
+            raise ValueError(f"Question {idx} (mcq) must have exactly 4 options.")
+        if q["correct_answer"] not in options:
+            raise ValueError(f"Question {idx} (mcq) correct_answer must exactly match one of options.")
+
+    tenses = q["tenses"]
+    if not isinstance(tenses, dict):
+        raise ValueError(f"Question {idx} 'tenses' must be an object.")
+    missing_tenses = [t for t in REQUIRED_TENSES if not str(tenses.get(t, "")).strip()]
+    if missing_tenses:
+        raise ValueError(f"Question {idx} ('{q['word']}') missing tenses: {missing_tenses}")
+
+
 def validate_quiz_data(data: dict[str, Any]) -> None:
     """Ensure the quiz JSON contains 10 valid questions across all difficulties, types, and 12 tenses."""
     if not isinstance(data, dict):
@@ -952,50 +997,13 @@ def validate_quiz_data(data: dict[str, Any]) -> None:
     words_seen = set()
 
     for idx, q in enumerate(questions, start=1):
-        required_keys = (
-            "id",
-            "word",
-            "part_of_speech",
-            "difficulty",
-            "type",
-            "prompt",
-            "correct_answer",
-            "meaning",
-            "explanation",
-            "tenses",
-        )
-        for key in required_keys:
-            if key not in q or q[key] in (None, ""):
-                raise ValueError(f"Question {idx} missing required field '{key}'.")
-
+        validate_question(q, idx)
         word_norm = str(q["word"]).strip().lower()
         if word_norm in words_seen:
             raise ValueError(f"Duplicate word in quiz: {q['word']}")
         words_seen.add(word_norm)
-
-        diff = q["difficulty"]
-        if diff not in ALLOWED_DIFFICULTIES:
-            raise ValueError(f"Question {idx} invalid difficulty '{diff}'. Must be one of {ALLOWED_DIFFICULTIES}.")
-        difficulties_seen.add(diff)
-
-        qtype = q["type"]
-        if qtype not in REQUIRED_TYPES:
-            raise ValueError(f"Question {idx} invalid type '{qtype}'. Must be one of {REQUIRED_TYPES}.")
-        types_seen.add(qtype)
-
-        if qtype == "mcq":
-            options = q.get("options")
-            if not isinstance(options, list) or len(options) != 4:
-                raise ValueError(f"Question {idx} (mcq) must have exactly 4 options.")
-            if q["correct_answer"] not in options:
-                raise ValueError(f"Question {idx} (mcq) correct_answer must exactly match one of options.")
-
-        tenses = q["tenses"]
-        if not isinstance(tenses, dict):
-            raise ValueError(f"Question {idx} 'tenses' must be an object.")
-        missing_tenses = [t for t in REQUIRED_TENSES if not str(tenses.get(t, "")).strip()]
-        if missing_tenses:
-            raise ValueError(f"Question {idx} ('{q['word']}') missing tenses: {missing_tenses}")
+        difficulties_seen.add(q["difficulty"])
+        types_seen.add(q["type"])
 
     missing_diffs = [d for d in REQUIRED_DIFFICULTIES if d not in difficulties_seen]
     if missing_diffs:
@@ -1003,7 +1011,7 @@ def validate_quiz_data(data: dict[str, Any]) -> None:
 
     missing_types = [t for t in REQUIRED_TYPES if t not in types_seen]
     if missing_types:
-        raise ValueError(f"Quiz must include both MCQ and fill-in-the-blank questions; missing: {missing_types}")
+        raise ValueError(f"Quiz must include required question types; missing: {missing_types}")
 
 
 def render_quiz_html(data: dict[str, Any]) -> str:
@@ -1135,7 +1143,7 @@ def render_archive_index() -> str:
     <header class="header">
       <span class="brand">Quizller Daily Vocabulary</span>
       <h1>Daily 10-Word Tests</h1>
-      <p>Select any quiz below to solve 10 MCQs &amp; Fill-in-the-Blanks and review your scorecard + all 12 tenses.</p>
+      <p>Select any quiz below to solve 10 Intermediate–Difficult MCQs and review your scorecard + all 12 tenses.</p>
     </header>
     <main class="list">
 {items_html}
@@ -1172,6 +1180,12 @@ def build_email_html(
     diff_counts = Counter(q["difficulty"] for q in data["questions"])
     type_counts = Counter(q["type"] for q in data["questions"])
     diff_summary = ", ".join(f"{d}: {diff_counts[d]}" for d in ALLOWED_DIFFICULTIES if diff_counts[d])
+    type_parts = []
+    if type_counts.get("mcq"):
+        type_parts.append(f"{type_counts['mcq']} MCQs")
+    if type_counts.get("fill_blank"):
+        type_parts.append(f"{type_counts['fill_blank']} Fill in the Blanks")
+    type_summary = " + ".join(type_parts) or "10 questions"
     schedule_label = html.escape(get_schedule_label())
 
     if quiz_url:
@@ -1205,7 +1219,7 @@ def build_email_html(
       <div style="border: 1px solid #cbd5e1; border-top: none; border-radius: 0 0 14px 14px; padding: 22px 24px; background: #ffffff;">
         <p style="margin-top: 0;">Your daily <strong>10-word English vocabulary test</strong> is ready!</p>
         <ul style="padding-left: 20px; margin: 12px 0;">
-          <li><strong>Questions:</strong> 10 total ({type_counts.get('mcq', 0)} MCQs + {type_counts.get('fill_blank', 0)} Fill in the Blanks)</li>
+          <li><strong>Questions:</strong> 10 total ({html.escape(type_summary)})</li>
           <li><strong>Difficulty Mix:</strong> {html.escape(diff_summary)}</li>
           <li><strong>After Submitting:</strong> Instant scorecard (your marked answer vs. correct answer), explanations, and <strong>all 12 tenses</strong> in example sentences for every word.</li>
         </ul>

@@ -104,8 +104,8 @@ def sync_schedule(hour: int, minute: int, timezone: str) -> None:
             if isinstance(sidecar.get("args"), list) and sidecar["args"]:
                 sidecar["args"][0] = cron_expr
             sidecar["description"] = (
-                f"Every day at {human_time} ({timezone}), generates a 10-word English vocabulary test "
-                "across all difficulty levels (MCQs + Fill in the Blanks) with a full answer scorecard "
+                f"Every day at {human_time} ({timezone}), generates a 10-word English vocabulary MCQ test "
+                "across Intermediate to Difficult levels with a full answer scorecard "
                 "and all-12-tenses example sentences, renders the interactive HTML quiz, and emails it "
                 "to developer.prashant172@gmail.com."
             )

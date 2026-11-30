@@ -1,6 +1,6 @@
 # Quizller — Daily 10-Word Vocabulary Agent
 
-Generates a daily 10-word English vocabulary quiz across all 4 difficulty levels (`Beginner`, `Intermediate`, `Advanced`, `Expert`), mixing **MCQs** and **Fill-in-the-Blank** questions, renders a standalone interactive HTML quiz page (with a full scorecard and **all 12 English tenses** in example sentences for every word), and emails it via Gmail SMTP.
+Generates a daily 10-word English vocabulary **MCQ** quiz across Intermediate to Difficult levels (`Intermediate`, `Advanced`, `Expert`), renders a standalone interactive HTML quiz page (with a full scorecard and **all 12 English tenses** in example sentences for every word), and emails the live quiz link via Gmail SMTP.
 
 ## Files
 - `.github/workflows/daily-quiz.yml`: GitHub Actions workflow that runs daily in the cloud (configured via `schedule_config.json`, currently **4:17 PM IST / 10:47 UTC** primary with **4:37 PM IST / 11:07 UTC** backup) and supports manual runs via `workflow_dispatch`.
@@ -37,10 +37,10 @@ python update_schedule.py --time "8:30 PM" --timezone "Asia/Kolkata"
   - `word` (unique target word not in `used_words.json`)
   - `part_of_speech` (`noun`, `verb`, `adjective`, `adverb`, etc.)
   - `difficulty`: one of `"Intermediate"`, `"Advanced"`, `"Expert"` (all 3 must appear in the 10-question quiz; `"Beginner"` is also supported for older quizzes)
-  - `type`: `"mcq"` or `"fill_blank"` (both must appear, e.g., 5 MCQs + 5 Fill in the Blanks)
-  - `prompt`: question text (use `_____` for fill-in-the-blank sentences)
+  - `type`: `"mcq"` (10 MCQ questions; `"fill_blank"` remains supported for older archived quizzes)
+  - `prompt`: MCQ question text
   - `options`: 4 options (required for `"mcq"`)
-  - `correct_answer`: exact option string for `"mcq"`, or exact target word for `"fill_blank"`
+  - `correct_answer`: exact option string from `options`
   - `accepted_answers`: optional array of accepted strings for `"fill_blank"`
   - `meaning`: concise definition
   - `explanation`: short usage/answer explanation
