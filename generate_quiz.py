@@ -132,18 +132,38 @@ def check_no_repeats(data: dict, used_words: list[str]) -> None:
         raise ValueError(f"Generated words already in used_words.json: {repeated}")
 
 
+def write_github_output(key: str, value: str) -> None:
+    """Write a key=value pair to GITHUB_OUTPUT when running inside GitHub Actions."""
+    output_file = os.environ.get("GITHUB_OUTPUT", "").strip()
+    if output_file:
+        with open(output_file, "a", encoding="utf-8") as fh:
+            fh.write(f"{key}={value}\n")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate daily Quizller quiz JSON via Gemini API.")
     parser.add_argument("--date", help="Override quiz date (YYYY-MM-DD). Defaults to today in configured timezone.")
     parser.add_argument("--model", default=os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL, help="Gemini model name.")
+    parser.add_argument(
+        "--skip-if-exists",
+        action="store_true",
+        help="Exit cleanly without calling Gemini if today's quiz JSON already exists.",
+    )
     args = parser.parse_args()
+
+    tz = ZoneInfo(get_timezone())
+    quiz_date = args.date or datetime.now(tz).strftime("%Y-%m-%d")
+    out_path = QUIZZES_DIR / f"{quiz_date}.json"
+
+    if args.skip_if_exists and out_path.exists():
+        print(f"Quiz for {quiz_date} already exists ({out_path}); skipping duplicate scheduled run.")
+        write_github_output("skipped", "true")
+        return
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise EnvironmentError("GEMINI_API_KEY environment variable is required.")
 
-    tz = ZoneInfo(get_timezone())
-    quiz_date = args.date or datetime.now(tz).strftime("%Y-%m-%d")
     used_words = load_used_words()
 
     models_to_try = [args.model] + [m for m in FALLBACK_MODELS if m != args.model]
@@ -182,8 +202,8 @@ def main() -> None:
         raise RuntimeError(f"Failed to generate a valid quiz across models {models_to_try}: {last_err}")
 
     QUIZZES_DIR.mkdir(parents=True, exist_ok=True)
-    out_path = QUIZZES_DIR / f"{quiz_date}.json"
     out_path.write_text(json.dumps(quiz_data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    write_github_output("skipped", "false")
     print(f"Generated valid quiz JSON: {out_path}")
 
 

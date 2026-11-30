@@ -2,7 +2,10 @@ name: Daily Quizller 10-Word Test
 
 on:
   schedule:
-    - cron: "30 11 * * *" # 5:00 PM Asia/Kolkata (11:30 UTC)
+    # BEGIN_SCHEDULE
+    - cron: "47 10 * * *" # 4:17 PM Asia/Kolkata (10:47 UTC, primary off-peak)
+    - cron: "7 11 * * *" # 4:37 PM Asia/Kolkata (11:07 UTC, backup catch-up)
+    # END_SCHEDULE
   workflow_dispatch:
 
 concurrency:
@@ -12,6 +15,8 @@ concurrency:
 jobs:
   build_and_publish:
     runs-on: ubuntu-latest
+    outputs:
+      skipped: ${{ steps.gen.outputs.skipped }}
     permissions:
       contents: write
       pages: write
@@ -26,15 +31,23 @@ jobs:
           python-version: "3.11"
 
       - name: Generate today's 10-word quiz JSON
+        id: gen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: python generate_quiz.py
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python generate_quiz.py --skip-if-exists
+          else
+            python generate_quiz.py
+          fi
 
       - name: Render HTML quiz, archive index, and stage Pages site
+        if: steps.gen.outputs.skipped != 'true'
         run: python build_and_send_quiz.py --no-send --site-dir _site
 
       - name: Commit updated word history and quiz archive
+        if: steps.gen.outputs.skipped != 'true'
         run: |
           git config user.name "quizller-bot"
           git config user.email "quizller.agent@gmail.com"
@@ -43,15 +56,18 @@ jobs:
           git push
 
       - name: Configure GitHub Pages
+        if: steps.gen.outputs.skipped != 'true'
         uses: actions/configure-pages@v5
 
       - name: Upload GitHub Pages artifact
+        if: steps.gen.outputs.skipped != 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   deploy_and_email:
     needs: build_and_publish
+    if: needs.build_and_publish.outputs.skipped != 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read

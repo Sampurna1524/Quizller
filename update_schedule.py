@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import argparse
-from datetime import datetime
+from datetime import datetime, timedelta
 import json
 from pathlib import Path
 import re
@@ -15,9 +15,8 @@ WORKFLOW_PATH = BASE_DIR / ".github" / "workflows" / "daily-quiz.yml"
 SIDECAR_PATH = Path.home() / ".gemini" / "config" / "sidecars" / "daily-quizller-vocab-test" / "sidecar.json"
 
 
-def format_12h(hour: int, minute: int) -> str:
-    """Format 24-hour time into human-readable 12-hour format (e.g., 9:00 PM)."""
-    dt = datetime(2026, 1, 1, hour, minute)
+def format_12h(dt: datetime) -> str:
+    """Format a datetime's time into human-readable 12-hour format (e.g., 5:00 PM)."""
     return dt.strftime("%I:%M %p").lstrip("0")
 
 
@@ -44,15 +43,30 @@ def parse_time_str(time_str: str) -> tuple[int, int]:
             hour = 12 if hour == 12 else hour + 12
         return hour, minute
 
-    raise ValueError(f"Could not parse time '{time_str}'. Use '21:00' or '9:00 PM'.")
+    raise ValueError(f"Could not parse time '{time_str}'. Use '17:00' or '5:00 PM'.")
 
 
-def to_utc_cron(hour: int, minute: int, timezone: str) -> tuple[str, str]:
-    """Convert local (hour, minute, timezone) into a UTC 5-field cron expression and HH:MM label."""
+def avoid_peak_minute(dt_utc: datetime) -> datetime:
+    """Nudge away from :00 and :30 UTC where GitHub Actions cron queues frequently drop runs."""
+    if dt_utc.minute in (0, 30):
+        return dt_utc - timedelta(minutes=1)
+    return dt_utc
+
+
+def build_offpeak_crons(hour: int, minute: int, timezone: str) -> list[tuple[str, str, str]]:
+    """Build primary (-7m) and backup (+13m) off-peak UTC crons around the target local time."""
     local_now = datetime.now(ZoneInfo(timezone))
-    local_dt = local_now.replace(hour=hour, minute=minute, second=0, microsecond=0)
-    utc_dt = local_dt.astimezone(ZoneInfo("UTC"))
-    return f"{utc_dt.minute} {utc_dt.hour} * * *", utc_dt.strftime("%H:%M")
+    target_local = local_now.replace(hour=hour, minute=minute, second=0, microsecond=0)
+
+    results = []
+    for label, offset in (("primary off-peak", -7), ("backup catch-up", 13)):
+        dt_local = target_local + timedelta(minutes=offset)
+        dt_utc = avoid_peak_minute(dt_local.astimezone(ZoneInfo("UTC")))
+        dt_local_adj = dt_utc.astimezone(ZoneInfo(timezone))
+        cron = f"{dt_utc.minute} {dt_utc.hour} * * *"
+        comment = f"{format_12h(dt_local_adj)} {timezone} ({dt_utc.strftime('%H:%M')} UTC, {label})"
+        results.append((cron, comment, dt_utc.strftime("%H:%M")))
+    return results
 
 
 def sync_schedule(hour: int, minute: int, timezone: str) -> None:
@@ -63,23 +77,25 @@ def sync_schedule(hour: int, minute: int, timezone: str) -> None:
     cfg = {"hour": hour, "minute": minute, "timezone": timezone}
     SCHEDULE_CONFIG_PATH.write_text(json.dumps(cfg, indent=2) + "\n", encoding="utf-8")
 
-    human_time = format_12h(hour, minute)
-    utc_cron, utc_hhmm = to_utc_cron(hour, minute, timezone)
+    target_dt = datetime(2026, 1, 1, hour, minute)
+    human_time = format_12h(target_dt)
+    crons = build_offpeak_crons(hour, minute, timezone)
 
     if WORKFLOW_PATH.exists():
         wf_text = WORKFLOW_PATH.read_text(encoding="utf-8")
-        new_line = f'    - cron: "{utc_cron}" # {human_time} {timezone} ({utc_hhmm} UTC)'
+        cron_lines = "\n".join(f'    - cron: "{cron}" # {comment}' for cron, comment, _ in crons)
+        replacement_block = f"    # BEGIN_SCHEDULE\n{cron_lines}\n    # END_SCHEDULE"
         updated_text, count = re.subn(
-            r'^\s*-\s*cron:.*$',
-            new_line,
+            r"^\s*# BEGIN_SCHEDULE.*?# END_SCHEDULE",
+            replacement_block,
             wf_text,
             count=1,
-            flags=re.MULTILINE,
+            flags=re.MULTILINE | re.DOTALL,
         )
         if count == 0:
-            raise ValueError(f"Could not find cron line in {WORKFLOW_PATH}")
+            raise ValueError(f"Could not find # BEGIN_SCHEDULE / # END_SCHEDULE block in {WORKFLOW_PATH}")
         WORKFLOW_PATH.write_text(updated_text, encoding="utf-8")
-        print(f"Updated GitHub Actions cron: {utc_cron} ({human_time} {timezone} / {utc_hhmm} UTC)")
+        print(f"Updated GitHub Actions crons for {human_time} {timezone}: {[c[0] for c in crons]}")
 
     cron_expr = f"CRON_TZ={timezone} {minute} {hour} * * *"
     if SIDECAR_PATH.exists():
@@ -103,7 +119,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Configure the daily Quizller schedule time.")
     parser.add_argument(
         "--time",
-        help="Daily run time, e.g. '21:00' or '9:00 PM'. If omitted, syncs from schedule_config.json.",
+        help="Daily run time, e.g. '17:00' or '5:00 PM'. If omitted, syncs from schedule_config.json.",
     )
     parser.add_argument("--timezone", help="IANA timezone name (defaults to value in schedule_config.json).")
     args = parser.parse_args()
@@ -111,13 +127,13 @@ def main() -> None:
     if SCHEDULE_CONFIG_PATH.exists():
         current = json.loads(SCHEDULE_CONFIG_PATH.read_text(encoding="utf-8"))
     else:
-        current = {"hour": 21, "minute": 0, "timezone": "Asia/Kolkata"}
+        current = {"hour": 17, "minute": 0, "timezone": "Asia/Kolkata"}
 
     timezone = args.timezone or current.get("timezone", "Asia/Kolkata")
     if args.time:
         hour, minute = parse_time_str(args.time)
     else:
-        hour = int(current.get("hour", 21))
+        hour = int(current.get("hour", 17))
         minute = int(current.get("minute", 0))
 
     sync_schedule(hour, minute, timezone)
