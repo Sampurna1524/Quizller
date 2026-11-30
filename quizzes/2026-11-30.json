@@ -1,0 +1,346 @@
+{
+  "date": "2026-11-30",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-11-30",
+  "questions": [
+    {
+      "id": 1,
+      "word": "iconoclast",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What is the best definition of 'iconoclast' in the context of history, culture, and society?",
+      "options": [
+        "Someone who attacks cherished beliefs or traditional institutions",
+        "A historian who specializes in ancient religious artifacts",
+        "An artist who creates traditional portraits and landscapes",
+        "A political leader who preserves ancient cultural monuments"
+      ],
+      "correct_answer": "Someone who attacks cherished beliefs or traditional institutions",
+      "accepted_answers": [
+        "Someone who attacks cherished beliefs or traditional institutions"
+      ],
+      "meaning": "A person who attacks or criticizes cherished beliefs, traditions, or institutions.",
+      "explanation": "An iconoclast historically refers to someone who destroys religious images, but in modern social contexts, it describes anyone who challenges established norms.",
+      "tenses": {
+        "Simple Present": "An iconoclast often challenges traditional cultural norms.",
+        "Present Continuous": "The young historian is acting as an iconoclast by questioning established societal myths.",
+        "Present Perfect": "Several notable iconoclasts have reshaped our understanding of history.",
+        "Present Perfect Continuous": "Cultural critics have been playing the role of the iconoclast for decades.",
+        "Simple Past": "The radical writer proved to be an iconoclast during the conservative era.",
+        "Past Continuous": "He was being an iconoclast when he criticized the city's founding traditions.",
+        "Past Perfect": "She had already established herself as an iconoclast before joining the academy.",
+        "Past Perfect Continuous": "They had been acting as cultural iconoclasts for years prior to the revolution.",
+        "Simple Future": "The provocative author will likely prove to be an iconoclast in modern literature.",
+        "Future Continuous": "Next year, researchers will be studying how iconoclasts influence societal shifts.",
+        "Future Perfect": "By the end of the century, society will have embraced many ideas once championed by iconoclasts.",
+        "Future Perfect Continuous": "For decades, historians will have been analyzing the impact of such iconoclasts."
+      }
+    },
+    {
+      "id": 2,
+      "word": "unflappable",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following is a synonym for 'unflappable'?",
+      "options": [
+        "Imperturbable",
+        "Unreliable",
+        "Anxious",
+        "Impulsive"
+      ],
+      "correct_answer": "Imperturbable",
+      "accepted_answers": [
+        "Imperturbable"
+      ],
+      "meaning": "Having or showing calmness in a crisis.",
+      "explanation": "An unflappable person remains completely calm and composed even when facing severe pressure or unexpected difficulties.",
+      "tenses": {
+        "Simple Present": "She remains unflappable under intense pressure.",
+        "Present Continuous": "The diplomat is being remarkably unflappable during the crisis negotiations.",
+        "Present Perfect": "He has proven unflappable throughout his long career.",
+        "Present Perfect Continuous": "They have been remaining unflappable despite continuous setbacks.",
+        "Simple Past": "The manager remained unflappable when the system crashed.",
+        "Past Continuous": "She was staying unflappable while everyone else panicked.",
+        "Past Perfect": "He had proved unflappable before the rescue operation began.",
+        "Past Perfect Continuous": "The team had been remaining unflappable throughout the emergency.",
+        "Simple Future": "She will remain unflappable during tomorrow's high-stakes audit.",
+        "Future Continuous": "He will be acting unflappable while handling the difficult clients.",
+        "Future Perfect": "By next week, she will have proven unflappable through every trial.",
+        "Future Perfect Continuous": "They will have been remaining unflappable for hours by the time help arrives."
+      }
+    },
+    {
+      "id": 3,
+      "word": "dichotomy",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Choose the sentence that uses 'dichotomy' correctly.",
+      "options": [
+        "The literary essay explored the sharp dichotomy between the novel's utopian ideals and its dystopian reality.",
+        "The author used a heavy brush to create a bright dichotomy of colors on the canvas.",
+        "She wrote a dichotomy about her childhood memories in the poetry collection.",
+        "The literary critic delivered a long dichotomy praising the structure of the play."
+      ],
+      "correct_answer": "The literary essay explored the sharp dichotomy between the novel's utopian ideals and its dystopian reality.",
+      "accepted_answers": [
+        "The literary essay explored the sharp dichotomy between the novel's utopian ideals and its dystopian reality."
+      ],
+      "meaning": "A division or contrast between two things that are or are represented as being opposed or entirely different.",
+      "explanation": "A dichotomy represents a fundamental split or dualism, frequently analyzed in literary criticism regarding themes, characters, or settings.",
+      "tenses": {
+        "Simple Present": "The novel presents a clear dichotomy between good and evil.",
+        "Present Continuous": "The critic is examining the dichotomy running through the author's works.",
+        "Present Perfect": "Scholars have noted a distinct dichotomy in modern poetry.",
+        "Present Perfect Continuous": "Critics have been discussing this dichotomy for many years.",
+        "Simple Past": "The essay highlighted a striking dichotomy in the narrative structure.",
+        "Past Continuous": "The lecturer was emphasizing the dichotomy between prose and poetry.",
+        "Past Perfect": "The professor had already identified the dichotomy before the seminar started.",
+        "Past Perfect Continuous": "Researchers had been analyzing the textual dichotomy prior to publication.",
+        "Simple Future": "The upcoming lecture will explore the dichotomy in postmodern literature.",
+        "Future Continuous": "Next semester, students will be examining the dichotomy within Victorian novels.",
+        "Future Perfect": "By graduation, the class will have debated every major literary dichotomy.",
+        "Future Perfect Continuous": "Academics will have been studying this thematic dichotomy for decades."
+      }
+    },
+    {
+      "id": 4,
+      "word": "fluoresce",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What does it mean when a mineral or biological sample is observed to 'fluoresce'?",
+      "options": [
+        "It emits visible light when exposed to ultraviolet radiation or another light source.",
+        "It undergoes rapid oxidation when exposed to atmospheric moisture.",
+        "It changes its chemical state entirely into a gas.",
+        "It absorbs all surrounding sound waves in a vacuum."
+      ],
+      "correct_answer": "It emits visible light when exposed to ultraviolet radiation or another light source.",
+      "accepted_answers": [
+        "It emits visible light when exposed to ultraviolet radiation or another light source."
+      ],
+      "meaning": "To emit radiation as visible light as a result of absorbing radiation from another source.",
+      "explanation": "Fluorescence is a well-known natural phenomenon where certain substances glow brightly under specific wavelengths of light, such as UV light.",
+      "tenses": {
+        "Simple Present": "Certain deep-sea corals fluoresce under blue light.",
+        "Present Continuous": "The mineral sample is fluorescing brightly under the ultraviolet lamp.",
+        "Present Perfect": "The researchers have discovered that several fungi fluoresce in the dark.",
+        "Present Perfect Continuous": "The specimen has been fluorescing continuously for over an hour.",
+        "Simple Past": "The rock fluoresced a brilliant green when the beam hit it.",
+        "Past Continuous": "The jellyfish was fluorescing as it drifted through the current.",
+        "Past Perfect": "The chemical had fluoresced before the sensor malfunctioned.",
+        "Past Perfect Continuous": "The compound had been fluorescing steadily prior to cooling.",
+        "Simple Future": "The modified protein will fluoresce when exposed to the enzyme.",
+        "Future Continuous": "The coral will be fluorescing throughout the night cycle.",
+        "Future Perfect": "By tomorrow, the solution will have fluoresced completely.",
+        "Future Perfect Continuous": "The organism will have been fluorescing for hours by the time tests finish."
+      }
+    },
+    {
+      "id": 5,
+      "word": "kolossal",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Identify the primary rhetorical or stylistic domain associated with the spelling variant 'kolossal' or 'colossal' in public discourse.",
+      "options": [
+        "Hyperbolic amplification used in public speeches, advertisements, or rhetoric to emphasize sheer scale",
+        "Technical jargon used exclusively in molecular biology papers",
+        "Legal terminology restricted to courtroom cross-examinations",
+        "Archaic grammar rules applied to medieval poetry"
+      ],
+      "correct_answer": "Hyperbolic amplification used in public speeches, advertisements, or rhetoric to emphasize sheer scale",
+      "accepted_answers": [
+        "Hyperbolic amplification used in public speeches, advertisements, or rhetoric to emphasize sheer scale"
+      ],
+      "meaning": "Very great in size, extent, or degree; massive.",
+      "explanation": "While 'colossal' is the standard spelling, rhetoric utilizing words of immense scale employs exaggeration to sway audiences and capture attention.",
+      "tenses": {
+        "Simple Present": "His speech employs colossal exaggeration to win over the audience.",
+        "Present Continuous": "The orator is making a colossal claim about economic growth.",
+        "Present Perfect": "She has achieved colossal success in her political career.",
+        "Present Perfect Continuous": "He has been building a colossal argument for policy reform.",
+        "Simple Past": "The politician delivered a colossal address last night.",
+        "Past Continuous": "The campaign was experiencing colossal growth during the peak season.",
+        "Past Perfect": "They had made colossal promises before taking office.",
+        "Past Perfect Continuous": "The speaker had been building colossal momentum prior to the debate.",
+        "Simple Future": "The upcoming manifesto will present colossal challenges to the opposition.",
+        "Future Continuous": "Analysts will be evaluating the colossal impact of the new strategy.",
+        "Future Perfect": "By next year, the firm will have secured colossal funding.",
+        "Future Perfect Continuous": "The leader will have been projecting colossal ambitions for decades."
+      }
+    },
+    {
+      "id": 6,
+      "word": "enmity",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What is the antonym of 'enmity' in the context of conflict and diplomacy?",
+      "options": [
+        "Amiability",
+        "Hostility",
+        "Animus",
+        "Rivalry"
+      ],
+      "correct_answer": "Amiability",
+      "accepted_answers": [
+        "Amiability"
+      ],
+      "meaning": "The state or feeling of being actively opposed or hostile to someone or something.",
+      "explanation": "Enmity denotes deep-seated, often mutual hatred or ill will, making amiability (friendliness) its direct opposite.",
+      "tenses": {
+        "Simple Present": "Deep enmity often hinders diplomatic negotiations.",
+        "Present Continuous": "The two nations are actively reducing historical enmity.",
+        "Present Perfect": "Decades of war have fostered bitter enmity between the factions.",
+        "Present Perfect Continuous": "Diplomats have been working to resolve this enmity for years.",
+        "Simple Past": "The treaty ended centuries of fierce enmity.",
+        "Past Continuous": "The rival leaders were fueling mutual enmity during the summit.",
+        "Past Perfect": "Long-standing enmity had poisoned relations before the peace talks began.",
+        "Past Perfect Continuous": "The tribes had been harboring enmity for generations.",
+        "Simple Future": "Future agreements will eliminate residual enmity.",
+        "Future Continuous": "Negotiators will be addressing deep-seated enmity next week.",
+        "Future Perfect": "By next year, the summit will have dissolved years of enmity.",
+        "Future Perfect Continuous": "The diplomats will have been combating regional enmity for a decade."
+      }
+    },
+    {
+      "id": 7,
+      "word": "hydrofoil",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In architecture, craft, and technology, what is a 'hydrofoil'?",
+      "options": [
+        "A boat with wing-like structures mounted on struts below the hull that lift the boat out of the water at speed",
+        "A specialized waterproof membrane used in modern bridge foundations",
+        "An underwater turbine designed to generate tidal electricity",
+        "A type of hydraulic crane used in heavy maritime construction"
+      ],
+      "correct_answer": "A boat with wing-like structures mounted on struts below the hull that lift the boat out of the water at speed",
+      "accepted_answers": [
+        "A boat with wing-like structures mounted on struts below the hull that lift the boat out of the water at speed"
+      ],
+      "meaning": "A boat equipped with wing-like foils that lift its hull out of the water at high speeds to reduce drag.",
+      "explanation": "Hydrofoils represent an advanced marriage of marine engineering and aerodynamics, utilizing lift principles similar to aircraft wings.",
+      "tenses": {
+        "Simple Present": "A modern hydrofoil skims across the water with minimal resistance.",
+        "Present Continuous": "The engineer is designing a faster hydrofoil for commercial transit.",
+        "Present Perfect": "Naval architects have revolutionized watercraft design using hydrofoil technology.",
+        "Present Perfect Continuous": "Shipbuilders have been testing new hydrofoil models in the basin.",
+        "Simple Past": "The inventor tested the first experimental hydrofoil on the lake.",
+        "Past Continuous": "The vessel was operating as a hydrofoil during the trial run.",
+        "Past Perfect": "Engineers had refined the hydrofoil design before mass production started.",
+        "Past Perfect Continuous": "The shipyard had been developing hydrofoil prototypes for months.",
+        "Simple Future": "Commuters will ride a high-speed hydrofoil across the bay next year.",
+        "Future Continuous": "The test team will be monitoring the hydrofoil during the speed trials.",
+        "Future Perfect": "By next month, the engineers will have completed the hydrofoil prototype.",
+        "Future Perfect Continuous": "Technicians will have been upgrading the hydrofoil systems for weeks."
+      }
+    },
+    {
+      "id": 8,
+      "word": "anaphylaxis",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which medical definition accurately describes 'anaphylaxis'?",
+      "options": [
+        "A severe, potentially life-threatening systemic allergic reaction that requires immediate medical intervention",
+        "A chronic autoimmune disorder characterized by joint degeneration",
+        "A localized bacterial infection affecting deep skin tissues",
+        "A gradual loss of neurological function in elderly patients"
+      ],
+      "correct_answer": "A severe, potentially life-threatening systemic allergic reaction that requires immediate medical intervention",
+      "accepted_answers": [
+        "A severe, potentially life-threatening systemic allergic reaction that requires immediate medical intervention"
+      ],
+      "meaning": "An acute allergic reaction to an antigen to which the body has become hypersensitive.",
+      "explanation": "Anaphylaxis is an emergency medical condition involving rapid airway constriction and vascular collapse caused by extreme immune response.",
+      "tenses": {
+        "Simple Present": "Severe peanut allergies can trigger sudden anaphylaxis.",
+        "Present Continuous": "The patient is experiencing anaphylaxis and needs an epinephrine injection.",
+        "Present Perfect": "The clinic has treated several cases of severe anaphylaxis this month.",
+        "Present Perfect Continuous": "Medical staff have been monitoring the patient for delayed anaphylaxis.",
+        "Simple Past": "The bee sting caused acute anaphylaxis during the hike.",
+        "Past Continuous": "The paramedics were treating him while he was suffering from anaphylaxis.",
+        "Past Perfect": "She had experienced anaphylaxis before carrying an auto-injector.",
+        "Past Perfect Continuous": "The victim had been showing signs of anaphylaxis prior to arriving at the ER.",
+        "Simple Future": "Prompt treatment will prevent fatal anaphylaxis in sensitive patients.",
+        "Future Continuous": "Physicians will be studying how immunotherapy prevents anaphylaxis.",
+        "Future Perfect": "By next year, researchers will have tested new preventative therapies for anaphylaxis.",
+        "Future Perfect Continuous": "Allergists will have been tracking anaphylaxis rates across the region."
+      }
+    },
+    {
+      "id": 9,
+      "word": "malfeasance",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In law, ethics, and governance, what does 'malfeasance' refer to?",
+      "options": [
+        "Wrongdoing, especially by a public official or corporate executive",
+        "A minor paperwork error resulting from negligence rather than intent",
+        "The lawful delegation of authority to a subordinate agency",
+        "A formal agreement resolving a civil dispute out of court"
+      ],
+      "correct_answer": "Wrongdoing, especially by a public official or corporate executive",
+      "accepted_answers": [
+        "Wrongdoing, especially by a public official or corporate executive"
+      ],
+      "meaning": "Wrongdoing, especially public or corporate corruption or illegal activity.",
+      "explanation": "Malfeasance is an intentional act of wrongdoing or abuse of power, distinct from simple incompetence or negligence.",
+      "tenses": {
+        "Simple Present": "Corporate malfeasance undermines public trust in financial markets.",
+        "Present Continuous": "Investigators are uncovering widespread malfeasance within the department.",
+        "Present Perfect": "The audit has revealed severe administrative malfeasance.",
+        "Present Perfect Continuous": "Regulators have been investigating corporate malfeasance for months.",
+        "Simple Past": "The mayor was convicted of official malfeasance.",
+        "Past Continuous": "The executive was engaging in financial malfeasance before being caught.",
+        "Past Perfect": "The board had covered up prior malfeasance before the scandal broke.",
+        "Past Perfect Continuous": "Authorities had been suspecting malfeasance for a long time.",
+        "Simple Future": "Stricter laws will punish future government malfeasance.",
+        "Future Continuous": "Prosecutors will be examining records for corporate malfeasance.",
+        "Future Perfect": "By the end of the trial, the court will have proven the malfeasance.",
+        "Future Perfect Continuous": "Investigators will have been probing the malfeasance for over a year."
+      }
+    },
+    {
+      "id": 10,
+      "word": "concession",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which context best fits the economic and strategic use of the word 'concession'?",
+      "options": [
+        "A grant of rights, land, or property by a government or corporation for commercial exploitation",
+        "A complimentary ticket given to theater patrons during a holiday event",
+        "A formal apology issued after a minor contractual disagreement",
+        "A reduction in standard working hours negotiated by a labor union"
+      ],
+      "correct_answer": "A grant of rights, land, or property by a government or corporation for commercial exploitation",
+      "accepted_answers": [
+        "A grant of rights, land, or property by a government or corporation for commercial exploitation"
+      ],
+      "meaning": "A thing that is granted, especially in response to demands, or a government grant for a specific business operation.",
+      "explanation": "In economics and trade strategy, a concession often means securing exclusive rights to operate a business or extract resources in a territory.",
+      "tenses": {
+        "Simple Present": "The government grants a mining concession to the foreign corporation.",
+        "Present Continuous": "The negotiators are finalizing a major trade concession.",
+        "Present Perfect": "The company has secured a lucrative oil concession abroad.",
+        "Present Perfect Continuous": "The trade delegates have been debating tariff concessions for weeks.",
+        "Simple Past": "The state awarded a railway concession to the consortium.",
+        "Past Continuous": "The firms were bidding for the commercial concession during the auction.",
+        "Past Perfect": "The ministry had revoked the mining concession before the lawsuit started.",
+        "Past Perfect Continuous": "They had been negotiating the business concession for months.",
+        "Simple Future": "The board will approve the commercial concession tomorrow.",
+        "Future Continuous": "Investors will be reviewing the concession terms throughout the week.",
+        "Future Perfect": "By next month, the government will have granted the trade concession.",
+        "Future Perfect Continuous": "The partners will have been operating under the concession agreement for a decade."
+      }
+    }
+  ]
+}
