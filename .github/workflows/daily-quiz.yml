@@ -3,14 +3,14 @@ name: Daily Quizller 10-Word Test
 on:
   schedule:
     # BEGIN_SCHEDULE
-    # 4:17 PM Asia/Kolkata (10:47 UTC, primary off-peak)
-    - cron: "47 10 * * *"
-    # 4:27 PM Asia/Kolkata (10:57 UTC, catch-up 1)
-    - cron: "57 10 * * *"
-    # 4:42 PM Asia/Kolkata (11:12 UTC, catch-up 2)
-    - cron: "12 11 * * *"
-    # 5:02 PM Asia/Kolkata (11:32 UTC, catch-up 3)
-    - cron: "32 11 * * *"
+    # 5:23 PM Asia/Kolkata (11:53 UTC, primary off-peak)
+    - cron: "53 11 * * *"
+    # 5:33 PM Asia/Kolkata (12:03 UTC, catch-up 1)
+    - cron: "3 12 * * *"
+    # 5:48 PM Asia/Kolkata (12:18 UTC, catch-up 2)
+    - cron: "18 12 * * *"
+    # 6:08 PM Asia/Kolkata (12:38 UTC, catch-up 3)
+    - cron: "38 12 * * *"
     # END_SCHEDULE
   workflow_dispatch:
     inputs:
