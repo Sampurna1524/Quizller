@@ -47,19 +47,25 @@ def parse_time_str(time_str: str) -> tuple[int, int]:
 
 
 def avoid_peak_minute(dt_utc: datetime) -> datetime:
-    """Nudge away from :00 and :30 UTC where GitHub Actions cron queues frequently drop runs."""
-    if dt_utc.minute in (0, 30):
+    """Nudge away from :00, :15, :30, and :45 UTC where GitHub Actions cron queues frequently drop runs."""
+    if dt_utc.minute in (0, 15, 30, 45):
         return dt_utc - timedelta(minutes=1)
     return dt_utc
 
 
 def build_offpeak_crons(hour: int, minute: int, timezone: str) -> list[tuple[str, str, str]]:
-    """Build primary (-7m) and backup (+13m) off-peak UTC crons around the target local time."""
+    """Build primary (-7m) and staggered catch-up (+3m, +18m, +38m) off-peak UTC crons."""
     local_now = datetime.now(ZoneInfo(timezone))
     target_local = local_now.replace(hour=hour, minute=minute, second=0, microsecond=0)
 
+    offsets = (
+        ("primary off-peak", -7),
+        ("catch-up 1", 3),
+        ("catch-up 2", 18),
+        ("catch-up 3", 38),
+    )
     results = []
-    for label, offset in (("primary off-peak", -7), ("backup catch-up", 13)):
+    for label, offset in offsets:
         dt_local = target_local + timedelta(minutes=offset)
         dt_utc = avoid_peak_minute(dt_local.astimezone(ZoneInfo("UTC")))
         dt_local_adj = dt_utc.astimezone(ZoneInfo(timezone))
@@ -83,7 +89,7 @@ def sync_schedule(hour: int, minute: int, timezone: str) -> None:
 
     if WORKFLOW_PATH.exists():
         wf_text = WORKFLOW_PATH.read_text(encoding="utf-8")
-        cron_lines = "\n".join(f'    - cron: "{cron}" # {comment}' for cron, comment, _ in crons)
+        cron_lines = "\n".join(f'    # {comment}\n    - cron: "{cron}"' for cron, comment, _ in crons)
         replacement_block = f"    # BEGIN_SCHEDULE\n{cron_lines}\n    # END_SCHEDULE"
         updated_text, count = re.subn(
             r"^\s*# BEGIN_SCHEDULE.*?# END_SCHEDULE",

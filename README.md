@@ -3,7 +3,8 @@
 Generates a daily 10-word English vocabulary **MCQ** quiz across Intermediate to Difficult levels (`Intermediate`, `Advanced`, `Expert`), renders a standalone interactive HTML quiz page (with a full scorecard and **all 12 English tenses** in example sentences for every word), and emails the live quiz link via Gmail SMTP.
 
 ## Files
-- `.github/workflows/daily-quiz.yml`: GitHub Actions workflow that runs daily in the cloud (configured via `schedule_config.json`, currently **4:17 PM IST / 10:47 UTC** primary with **4:37 PM IST / 11:07 UTC** backup) and supports manual runs via `workflow_dispatch`.
+- `.github/workflows/daily-quiz.yml`: GitHub Actions workflow that runs daily in the cloud (configured via `schedule_config.json`, currently **4:24 PM IST** target with 4 staggered off-peak crons: **4:17 PM, 4:27 PM, 4:42 PM, 5:02 PM IST**) and supports manual/API runs via `workflow_dispatch`.
+- `cloud_trigger/google_apps_script.gs`: Free, zero-limit Google Apps Script cloud trigger that reliably fires `workflow_dispatch` every day even when your PC is off (bypasses GitHub's best-effort cron delays/drops).
 - `generate_quiz.py`: Calls the Gemini API (`GEMINI_API_KEY`) to generate 10 fresh words not in `used_words.json` and writes `quizzes/YYYY-MM-DD.json`.
 - `build_and_send_quiz.py`: Validates quiz JSON, renders `quizzes/quiz_YYYY-MM-DD.html`, updates `used_words.json`, and emails the HTML file to `developer.prashant172@gmail.com` from `quizller.agent@gmail.com` (reads secrets from env vars in CI or `smtp_config.json` locally).
 - `schedule_config.json`: Stores the configurable daily schedule time (`hour`, `minute`, `timezone`).
@@ -22,6 +23,13 @@ Generates a daily 10-word English vocabulary **MCQ** quiz across Intermediate to
    - `RECIPIENT_EMAIL`: `developer.prashant172@gmail.com`
    *(Optional: under the **Variables** tab, you can set `GEMINI_MODEL` to override the default `gemini-3.5-flash-lite`.)*
 4. Go to **Actions → Daily Quizller 10-Word Test → Run workflow** to publish your first quiz link and receive the email immediately!
+
+## Bulletproof Free Cloud Trigger (Recommended)
+GitHub Actions `on: schedule` runs on a best-effort shared queue and can be delayed or dropped even at off-peak times. To guarantee exact-window daily delivery for **$0 with no limits** (even when your PC is off), use `cloud_trigger/google_apps_script.gs`:
+1. Create a fine-grained GitHub PAT for `Sampurna1524/Quizller` with **Actions: Read and write** and **Contents: Read-only**.
+2. Open [script.google.com](https://script.google.com), create a new project, and paste `cloud_trigger/google_apps_script.gs`.
+3. In **Project Settings → Script properties**, add `GITHUB_PAT` with your token.
+4. Run `setupTrigger` once from the editor toolbar to install the 15-minute cloud check (uses ~5 fetches/day out of Google's 20,000/day free quota).
 
 ## Changing the Daily Schedule Time
 Run `update_schedule.py` with any 12-hour or 24-hour time (and optional `--timezone`), then commit and push `.github/workflows/daily-quiz.yml` and `schedule_config.json`:

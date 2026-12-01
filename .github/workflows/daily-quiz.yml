@@ -3,10 +3,22 @@ name: Daily Quizller 10-Word Test
 on:
   schedule:
     # BEGIN_SCHEDULE
-    - cron: "47 10 * * *" # 4:17 PM Asia/Kolkata (10:47 UTC, primary off-peak)
-    - cron: "7 11 * * *" # 4:37 PM Asia/Kolkata (11:07 UTC, backup catch-up)
+    # 4:17 PM Asia/Kolkata (10:47 UTC, primary off-peak)
+    - cron: "47 10 * * *"
+    # 4:27 PM Asia/Kolkata (10:57 UTC, catch-up 1)
+    - cron: "57 10 * * *"
+    # 4:42 PM Asia/Kolkata (11:12 UTC, catch-up 2)
+    - cron: "12 11 * * *"
+    # 5:02 PM Asia/Kolkata (11:32 UTC, catch-up 3)
+    - cron: "32 11 * * *"
     # END_SCHEDULE
   workflow_dispatch:
+    inputs:
+      force_regenerate:
+        description: "Regenerate and resend even if today's quiz already exists"
+        required: false
+        type: boolean
+        default: false
 
 concurrency:
   group: "quizller-pages"
@@ -36,7 +48,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.force_regenerate }}" != "true" ]; then
             python generate_quiz.py --skip-if-exists
           else
             python generate_quiz.py
