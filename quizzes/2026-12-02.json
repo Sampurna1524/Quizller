@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-02",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-12-02",
+  "questions": [
+    {
+      "id": 1,
+      "word": "hegemony",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the word 'hegemony' mean in the context of history and society?",
+      "options": [
+        "Leadership or dominance of one group over others",
+        "A sudden and violent revolution by the working class",
+        "The complete isolation of a culture from foreign influence",
+        "An economic system based entirely on barter"
+      ],
+      "correct_answer": "Leadership or dominance of one group over others",
+      "accepted_answers": [
+        "Leadership or dominance of one group over others"
+      ],
+      "meaning": "Leadership or dominance, especially by one state or social group over others.",
+      "explanation": "Hegemony refers to political, economic, or cultural predominance or control exercised by one power over weaker groups.",
+      "tenses": {
+        "Simple Present": "Cultural hegemony often shapes modern media and societal norms.",
+        "Present Continuous": "Historians are examining how regional hegemony is shifting in the new century.",
+        "Present Perfect": "The empire has maintained its hegemony over the territory for decades.",
+        "Present Perfect Continuous": "Researchers have been studying how political hegemony has been evolving recently.",
+        "Simple Past": "Rome established strong hegemony across the Mediterranean basin.",
+        "Past Continuous": "The superpower was losing its economic hegemony during the global crisis.",
+        "Past Perfect": "By 1900, the nation had secured its hegemony across the region.",
+        "Past Perfect Continuous": "The dominant coalition had been exercising hegemony for over a century before the revolt.",
+        "Simple Future": "New economic powers will challenge traditional hegemony in the coming years.",
+        "Future Continuous": "Analysts will be monitoring how regional hegemony is shifting next year.",
+        "Future Perfect": "By next decade, the alliance will have established complete hegemony over trade.",
+        "Future Perfect Continuous": "By 2030, the coalition will have been projecting hegemony across the sea for fifty years."
+      }
+    },
+    {
+      "id": 2,
+      "word": "wainscot",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In architecture and interior craft, what is a 'wainscot'?",
+      "options": [
+        "A wooden paneling applied to the lower part of an interior wall",
+        "A structural beam supporting the roof frame",
+        "A decorative glass window placed above a doorway",
+        "A stone foundation designed to prevent rising dampness"
+      ],
+      "correct_answer": "A wooden paneling applied to the lower part of an interior wall",
+      "accepted_answers": [
+        "A wooden paneling applied to the lower part of an interior wall"
+      ],
+      "meaning": "Wooden paneling lining the lower part of the walls of a room.",
+      "explanation": "Wainscot traditionally provides both decorative charm and protection against scuffs on interior walls.",
+      "tenses": {
+        "Simple Present": "The carpenter installs a traditional wainscot in the dining room.",
+        "Present Continuous": "The craftsman is fitting the wainscot along the hallway walls.",
+        "Present Perfect": "They have painted the wooden wainscot a deep forest green.",
+        "Present Perfect Continuous": "The artisan has been restoring the antique wainscot all morning.",
+        "Simple Past": "The builder added oak wainscot to the library last winter.",
+        "Past Continuous": "He was sanding the wainscot when the lights went out.",
+        "Past Perfect": "The owner had finished the wainscot before the guests arrived.",
+        "Past Perfect Continuous": "They had been installing the wainscot for days before completing the parlor.",
+        "Simple Future": "The designer will select a dark finish for the wainscot tomorrow.",
+        "Future Continuous": "The carpenters will be repairing the wainscot throughout the afternoon.",
+        "Future Perfect": "By Friday, the contractor will have installed the wainscot in every room.",
+        "Future Perfect Continuous": "By next week, the team will have been crafting custom wainscot for a full month."
+      }
+    },
+    {
+      "id": 3,
+      "word": "recusant",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best describes a 'recusant' in historical legal and ethical contexts?",
+      "options": [
+        "A person who refuses to submit to authority or comply with an established regulation",
+        "A judge who presides over high-profile corruption trials",
+        "A lawyer who specializes in corporate contract disputes",
+        "A citizen who actively volunteers for community governance boards"
+      ],
+      "correct_answer": "A person who refuses to submit to authority or comply with an established regulation",
+      "accepted_answers": [
+        "A person who refuses to submit to authority or comply with an established regulation"
+      ],
+      "meaning": "A person who refuses to submit to authority or comply with a regulation, especially a religious or legal one.",
+      "explanation": "Historically, recusants were individuals who refused to attend services of the Church of England, facing legal penalties.",
+      "tenses": {
+        "Simple Present": "A recusant often challenges unfair institutional rules on moral grounds.",
+        "Present Continuous": "The government is cracking down on any known recusant within the administration.",
+        "Present Perfect": "The court has penalized every recusant who defied the mandate.",
+        "Present Perfect Continuous": "Authorities have been tracking the recusant leader for several weeks.",
+        "Simple Past": "The defiant recusant refused to take the oath of loyalty.",
+        "Past Continuous": "The recusant was speaking out against the new statute during the assembly.",
+        "Past Perfect": "The magistrate had imprisoned the recusant before the appeal could be filed.",
+        "Past Perfect Continuous": "The religious group had been producing recusant literature for years.",
+        "Simple Future": "The tribunal will summon any potential recusant for questioning next week.",
+        "Future Continuous": "Legal experts will be debating the rights of the recusant during the trial.",
+        "Future Perfect": "By the end of the year, the state will have exiled every major recusant.",
+        "Future Perfect Continuous": "By next month, the authorities will have been pursuing the recusant for an entire year."
+      }
+    },
+    {
+      "id": 4,
+      "word": "phenomenology",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In philosophy and abstract reasoning, what does 'phenomenology' primarily study?",
+      "options": [
+        "The structures of consciousness and subjective experience",
+        "The physical evolution of stellar bodies in astrophysics",
+        "The mathematical proof of objective physical laws",
+        "The economic distribution of goods in society"
+      ],
+      "correct_answer": "The structures of consciousness and subjective experience",
+      "accepted_answers": [
+        "The structures of consciousness and subjective experience"
+      ],
+      "meaning": "The philosophical study of the structures of experience and consciousness.",
+      "explanation": "Phenomenology focuses on exploring how things seem to us through direct, lived experience, avoiding abstract metaphysical theories.",
+      "tenses": {
+        "Simple Present": "Phenomenology explores the direct nature of human perception.",
+        "Present Continuous": "The professor is teaching a seminar on modern phenomenology this semester.",
+        "Present Perfect": "Philosophers have expanded phenomenology to include various social sciences.",
+        "Present Perfect Continuous": "Scholars have been debating the core tenets of phenomenology for decades.",
+        "Simple Past": "Husserl founded modern phenomenology in the early twentieth century.",
+        "Past Continuous": "The researcher was applying phenomenology to study sensory awareness.",
+        "Past Perfect": "Continental philosophy had embraced phenomenology before existentialism gained fame.",
+        "Past Perfect Continuous": "Thinkers had been developing phenomenology long before its formal codification.",
+        "Simple Future": "Future researchers will integrate phenomenology into cognitive science studies.",
+        "Future Continuous": "Academics will be discussing phenomenology at the upcoming philosophy conference.",
+        "Future Perfect": "By next year, the university will have published a comprehensive guide to phenomenology.",
+        "Future Perfect Continuous": "By the time the symposium ends, experts will have been analyzing phenomenology for three days."
+      }
+    },
+    {
+      "id": 5,
+      "word": "jocularity",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Choose the option that best captures the meaning of 'jocularity'.",
+      "options": [
+        "A disposition marked by joking, cheerfulness, and lightheartedness",
+        "A state of extreme anger and intense agitation",
+        "A profound sense of sorrow and melancholic reflection",
+        "An attitude of cold indifference and detachment"
+      ],
+      "correct_answer": "A disposition marked by joking, cheerfulness, and lightheartedness",
+      "accepted_answers": [
+        "A disposition marked by joking, cheerfulness, and lightheartedness"
+      ],
+      "meaning": "The tendency to be humorous, playful, or given to joking.",
+      "explanation": "Jocularity describes a cheerful, joking manner that helps lighten tense or serious social situations.",
+      "tenses": {
+        "Simple Present": "His natural jocularity eases tension in the boardroom.",
+        "Present Continuous": "She is displaying unusual jocularity during this solemn occasion.",
+        "Present Perfect": "The host has maintained an atmosphere of jocularity all evening.",
+        "Present Perfect Continuous": "They have been sharing stories with great jocularity since dinner started.",
+        "Simple Past": "His unexpected jocularity surprised everyone at the funeral.",
+        "Past Continuous": "The speaker was injecting subtle jocularity into his keynote address.",
+        "Past Perfect": "Their brief jocularity had vanished before the serious negotiations began.",
+        "Past Perfect Continuous": "The group had been exuding jocularity for hours before the crisis hit.",
+        "Simple Future": "His friendly jocularity will charm the new clients tomorrow.",
+        "Future Continuous": "The comedians will be bringing lively jocularity to the stage tonight.",
+        "Future Perfect": "By the end of the party, his jocularity will have won over the skeptics.",
+        "Future Perfect Continuous": "By midnight, the guests will have been enjoying his jocularity for hours."
+      }
+    },
+    {
+      "id": 6,
+      "word": "oligopsony",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In economics and market strategy, what defines an 'oligopsony'?",
+      "options": [
+        "A market form in which the number of buyers is small, while the number of sellers in the market may be large",
+        "A market dominated by a single powerful corporate seller",
+        "An economy controlled completely by central government planning",
+        "A trade network featuring thousands of independent vendors and buyers"
+      ],
+      "correct_answer": "A market form in which the number of buyers is small, while the number of sellers in the market may be large",
+      "accepted_answers": [
+        "A market form in which the number of buyers is small, while the number of sellers in the market may be large"
+      ],
+      "meaning": "A market situation in which each of a few buyers exerts disproportionate control over the sellers.",
+      "explanation": "In an oligopsony, suppliers have very few purchasing options, giving the few buyers immense bargaining power over prices.",
+      "tenses": {
+        "Simple Present": "An oligopsony often depresses the prices paid to agricultural producers.",
+        "Present Continuous": "Economists are analyzing how the new corporate merger creates an oligopsony.",
+        "Present Perfect": "The industry has developed a tight oligopsony over raw material suppliers.",
+        "Present Perfect Continuous": "Regulators have been investigating the emerging oligopsony for months.",
+        "Simple Past": "The supermarket chains formed an oligopsony that squeezed local farmers.",
+        "Past Continuous": "The market was sliding into an oligopsony during the agricultural downturn.",
+        "Past Perfect": "Before antitrust laws were enacted, the buyers had established a ruthless oligopsony.",
+        "Past Perfect Continuous": "Corporations had been operating an oligopsony in that sector for years.",
+        "Simple Future": "Unchecked deregulation will create an oligopsony in the tech hardware supply chain.",
+        "Future Continuous": "Policy makers will be monitoring whether the market is turning into an oligopsony.",
+        "Future Perfect": "By next year, the corporate giants will have consolidated into an absolute oligopsony.",
+        "Future Perfect Continuous": "By the decade's end, the conglomerates will have been running an oligopsony for ten years."
+      }
+    },
+    {
+      "id": 7,
+      "word": "viscosity",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which scientific concept refers to a fluid's natural resistance to gradual deformation by shear stress?",
+      "options": [
+        "Viscosity",
+        "Velocity",
+        "Volatility",
+        "Vaporization"
+      ],
+      "correct_answer": "Viscosity",
+      "accepted_answers": [
+        "Viscosity"
+      ],
+      "meaning": "The state of being thick, sticky, and semifluid in consistency, due to internal friction.",
+      "explanation": "Viscosity describes how 'thick' or sluggishly flowing a fluid is, such as honey compared to water.",
+      "tenses": {
+        "Simple Present": "Honey has a much higher viscosity than water.",
+        "Present Continuous": "The lab technician is measuring the viscosity of the motor oil.",
+        "Present Perfect": "Temperature changes have altered the viscosity of the polymer solution.",
+        "Present Perfect Continuous": "Researchers have been testing the fluid's viscosity under extreme pressure.",
+        "Simple Past": "The engineer calculated the exact viscosity of the syrup.",
+        "Past Continuous": "The liquid was losing its viscosity as it heated up on the stove.",
+        "Past Perfect": "The mixture had reached the desired viscosity before it cooled.",
+        "Past Perfect Continuous": "The engineers had been monitoring the oil's viscosity for hours before the engine test.",
+        "Simple Future": "Adding more solvent will reduce the viscosity of the paint.",
+        "Future Continuous": "The sensors will be tracking the fluid's viscosity during the chemical reaction.",
+        "Future Perfect": "By tomorrow, the fluid will have achieved optimal viscosity for the machinery.",
+        "Future Perfect Continuous": "By the end of the test, the equipment will have been measuring viscosity continuously."
+      }
+    },
+    {
+      "id": 8,
+      "word": "non-aggression",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In diplomacy, conflict, and international leadership, what does a 'non-aggression' pact or principle represent?",
+      "options": [
+        "A treaty between nations promising not to engage in military conflict against each other",
+        "An immediate disarmament agreement requiring complete nuclear destruction",
+        "A formal declaration of economic sanctions against rogue states",
+        "A military alliance providing mutual defense against external invaders"
+      ],
+      "correct_answer": "A treaty between nations promising not to engage in military conflict against each other",
+      "accepted_answers": [
+        "A treaty between nations promising not to engage in military conflict against each other"
+      ],
+      "meaning": "A treaty or commitment by nations or parties agreeing not to attack or wage war against one another.",
+      "explanation": "Non-aggression pacts are diplomatic tools designed to prevent immediate armed conflict between rival powers.",
+      "tenses": {
+        "Simple Present": "A non-aggression pact fosters temporary peace between rival nations.",
+        "Present Continuous": "Diplomats are negotiating a new non-aggression treaty in Geneva today.",
+        "Present Perfect": "Both countries have honored their non-aggression agreement for over a decade.",
+        "Present Perfect Continuous": "The neighboring states have been maintaining a fragile non-aggression stance all year.",
+        "Simple Past": "The two empires signed a historic non-aggression treaty in 1939.",
+        "Past Continuous": "The ambassadors were drafting the non-aggression accord when talks stalled.",
+        "Past Perfect": "The aggressor nation had violated the non-aggression pact by dawn.",
+        "Past Perfect Continuous": "The signatories had been respecting the non-aggression protocol for five peaceful years.",
+        "Simple Future": "The rival powers will sign a formal non-aggression pact next month.",
+        "Future Continuous": "World leaders will be discussing non-aggression frameworks at the summit.",
+        "Future Perfect": "By next year, the bilateral non-aggression accord will have lasted a full decade.",
+        "Future Perfect Continuous": "By the time the treaty expires, the nations will have been practicing non-aggression for twenty years."
+      }
+    },
+    {
+      "id": 9,
+      "word": "invective",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the rhetorical term 'invective' signify in communication?",
+      "options": [
+        "Insulting, abusive, or highly critical language",
+        "A subtle compliment wrapped in diplomatic irony",
+        "A formal and structured logical argument",
+        "An enthusiastic public endorsement of a proposal"
+      ],
+      "correct_answer": "Insulting, abusive, or highly critical language",
+      "accepted_answers": [
+        "Insulting, abusive, or highly critical language"
+      ],
+      "meaning": "Insulting, abusive, or highly critical language used to condemn or blame.",
+      "explanation": "Invective is harsh, vitriolic speech or writing intended to disparage or attack an opponent.",
+      "tenses": {
+        "Simple Present": "Political debates often degenerate into bitter invective.",
+        "Present Continuous": "The commentator is hurling invective at his opponents on live television.",
+        "Present Perfect": "The politician has resorted to angry invective after losing the debate.",
+        "Present Perfect Continuous": "The opposition party has been launching relentless invective against the administration.",
+        "Simple Past": "The editorial was filled with bitter invective against the mayor.",
+        "Past Continuous": "The critic was shouting invective when security escorted him out.",
+        "Past Perfect": "He had unleashed a torrent of invective before anyone could interrupt him.",
+        "Past Perfect Continuous": "The tabloid had been publishing harsh invective for weeks before facing a lawsuit.",
+        "Simple Future": "Opponents will likely use fierce invective during the upcoming campaign trail.",
+        "Future Continuous": "Talk show hosts will be broadcasting heated invective throughout the election season.",
+        "Future Perfect": "By the end of the campaign, the candidate will have endured endless invective.",
+        "Future Perfect Continuous": "By next week, critics will have been slinging invective for an entire month."
+      }
+    },
+    {
+      "id": 10,
+      "word": "unconscious",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In psychological theory (such as psychoanalysis), what does 'unconscious' describe regarding human behavior?",
+      "options": [
+        "Mental processes and desires operating outside of conscious awareness",
+        "A physical state of complete coma resulting from bodily injury",
+        "Deliberate and calculated strategic decision-making",
+        "Rational thoughts that are openly articulated during therapy"
+      ],
+      "correct_answer": "Mental processes and desires operating outside of conscious awareness",
+      "accepted_answers": [
+        "Mental processes and desires operating outside of conscious awareness"
+      ],
+      "meaning": "Relating to the part of the mind which is inaccessible to the conscious mind but which influences behavior and emotions.",
+      "explanation": "In psychology, the unconscious houses repressed memories, hidden drives, and automatic responses that shape daily actions.",
+      "tenses": {
+        "Simple Present": "Unconscious biases often influence everyday human decision-making.",
+        "Present Continuous": "The therapist is helping the patient explore his unconscious motivations.",
+        "Present Perfect": "Freud has shown how unconscious desires drive human behavior.",
+        "Present Perfect Continuous": "Psychologists have been studying unconscious cognitive processes for over a century.",
+        "Simple Past": "The patient revealed deep unconscious fears during the hypnotherapy session.",
+        "Past Continuous": "The mind was processing hidden anxieties through unconscious symbolism.",
+        "Past Perfect": "The trauma had remained buried in her unconscious mind for decades.",
+        "Past Perfect Continuous": "The analyst had been uncovering unconscious patterns throughout the long therapy.",
+        "Simple Future": "Future research will reveal more about unconscious memory consolidation.",
+        "Future Continuous": "Researchers will be mapping unconscious neural responses during sleep studies.",
+        "Future Perfect": "By next year, scientists will have mapped several key unconscious pathways.",
+        "Future Perfect Continuous": "By the conclusion of the study, experts will have been examining unconscious reactions for months."
+      }
+    }
+  ]
+}
