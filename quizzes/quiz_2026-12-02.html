@@ -518,7 +518,7 @@
         color: #000;
         padding: 0;
       }
-      .actions-bar, .hint-row, #quiz-form-wrap {
+      .actions-bar, .hint-row, #quiz-form-wrap, .score-actions {
         display: none !important;
       }
       .hero, .score-banner, .review-card, .tenses-word-card, .tense-group, .compare-box, .stat-box, .word-meta {
@@ -578,7 +578,10 @@
             <div class="score-big" id="score-big">0 / 10 (0%)</div>
             <div class="subtitle" id="score-summary"></div>
           </div>
-          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <div class="score-actions" style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn-secondary" id="whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:inline-flex; align-items:center;">Share on WhatsApp</a>
+            <button type="button" class="btn-secondary" id="copy-score-btn">Copy Score</button>
+            <button type="button" class="btn-secondary hidden" id="share-btn">Share…</button>
             <button type="button" class="btn-secondary" id="retake-btn">Retake Quiz</button>
             <button type="button" class="btn-primary" id="print-btn">Print / Save PDF</button>
           </div>
@@ -614,7 +617,8 @@
 
     const state = {
       answers: {},
-      submitted: false
+      submitted: false,
+      shareText: ""
     };
 
     function el(tag, className, text) {
@@ -748,12 +752,43 @@
       return { status: isCorrect ? "correct" : "incorrect", correct: isCorrect };
     }
 
+    function buildShareSummary(score, total, pct, skipped, diffStats, resultsList) {
+      const diffLine = Object.entries(diffStats)
+        .map(([k, v]) => `${k}: ${v.correct}/${v.total}`)
+        .join(" | ");
+      const missed = resultsList.filter((r) => r.status !== "correct");
+      const missedLines = missed.length
+        ? [
+            "",
+            "Missed / Skipped:",
+            ...missed.map((r) =>
+              r.status === "skipped"
+                ? `• Q${r.num} (${r.word}): Skipped (Ans: ${r.correct})`
+                : `• Q${r.num} (${r.word}): Marked "${r.user}" (Ans: ${r.correct})`
+            ),
+          ]
+        : ["", "Perfect score! All 10 words correct!"];
+
+      const lines = [
+        `Quizller Score — ${QUIZ_DATA.date}`,
+        `Score: ${score}/${total} (${pct}%)`,
+        `Correct: ${score} | Incorrect: ${total - score - skipped} | Skipped: ${skipped}`,
+        `Breakdown: ${diffLine}`,
+        ...missedLines,
+      ];
+      if (window.location.protocol.startsWith("http")) {
+        lines.push("", window.location.href);
+      }
+      return lines.join("\n");
+    }
+
     function renderResults() {
       const total = QUIZ_DATA.questions.length;
       let score = 0;
       let skipped = 0;
       const diffStats = {};
       const typeStats = {};
+      const resultsList = [];
 
       const reviewContainer = document.getElementById("review-container");
       reviewContainer.innerHTML = "";
@@ -765,6 +800,13 @@
 
         if (res.correct) score++;
         if (res.status === "skipped") skipped++;
+        resultsList.push({
+          num: idx + 1,
+          word: q.word,
+          status: res.status,
+          user: trimmedUser,
+          correct: q.correct_answer
+        });
 
         if (!diffStats[q.difficulty]) diffStats[q.difficulty] = { correct: 0, total: 0 };
         diffStats[q.difficulty].total++;
@@ -852,6 +894,12 @@
         tensesContainer.appendChild(wCard);
       });
 
+      state.shareText = buildShareSummary(score, total, pct, skipped, diffStats, resultsList);
+      const waBtn = document.getElementById("whatsapp-btn");
+      if (waBtn) {
+        waBtn.href = `https://wa.me/?text=${encodeURIComponent(state.shareText)}`;
+      }
+
       document.getElementById("quiz-form-wrap").classList.add("hidden");
       const resultsEl = document.getElementById("results-section");
       resultsEl.classList.remove("hidden");
@@ -885,6 +933,41 @@
     document.getElementById("print-btn").addEventListener("click", () => {
       window.print();
     });
+
+    const copyScoreBtn = document.getElementById("copy-score-btn");
+    copyScoreBtn.addEventListener("click", async () => {
+      if (!state.shareText) return;
+      try {
+        await navigator.clipboard.writeText(state.shareText);
+      } catch (_) {
+        const ta = document.createElement("textarea");
+        ta.value = state.shareText;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+      }
+      copyScoreBtn.textContent = "Copied!";
+      setTimeout(() => {
+        copyScoreBtn.textContent = "Copy Score";
+      }, 2000);
+    });
+
+    const shareBtn = document.getElementById("share-btn");
+    if (typeof navigator.share === "function") {
+      shareBtn.classList.remove("hidden");
+      shareBtn.addEventListener("click", async () => {
+        if (!state.shareText) return;
+        try {
+          await navigator.share({
+            title: `Quizller Score — ${QUIZ_DATA.date}`,
+            text: state.shareText
+          });
+        } catch (_) {}
+      });
+    }
 
     renderQuiz();
   </script>
