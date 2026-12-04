@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-05",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-12-05",
+  "questions": [
+    {
+      "id": 1,
+      "word": "Gangrene",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the term 'gangrene' mean in a medical context?",
+      "options": [
+        "The death of body tissue due to a lack of blood supply or a bacterial infection",
+        "A sudden swelling of the lymph nodes caused by an allergic reaction",
+        "The inflammation of the protective membranes covering the brain",
+        "A chronic degenerative disorder affecting the central nervous system"
+      ],
+      "correct_answer": "The death of body tissue due to a lack of blood supply or a bacterial infection",
+      "accepted_answers": [
+        "The death of body tissue due to a lack of blood supply or a bacterial infection"
+      ],
+      "meaning": "Localized death and decomposition of body tissue, resulting from either obstructed circulation or bacterial infection.",
+      "explanation": "Gangrene occurs when a significant mass of body tissue loses its blood supply, often requiring surgical intervention.",
+      "tenses": {
+        "Simple Present": "Gangrene develops when blood flow to a tissue is severely compromised.",
+        "Present Continuous": "The medical team is monitoring the wound to ensure gangrene is not spreading.",
+        "Present Perfect": "Untreated frostbite has caused gangrene in the patient's toes.",
+        "Present Perfect Continuous": "Doctors have been fighting the onset of gangrene in the patient's foot for days.",
+        "Simple Past": "Severe trauma caused gangrene to set in rapidly.",
+        "Past Continuous": "The infection was causing gangrene while the patient awaited surgery.",
+        "Past Perfect": "By the time he reached the hospital, gangrene had already affected the limb.",
+        "Past Perfect Continuous": "The compromised circulation had been producing tissue damage before gangrene fully developed.",
+        "Simple Future": "Immediate surgery will prevent gangrene from forming.",
+        "Future Continuous": "The surgical staff will be assessing the risk of gangrene during the procedure.",
+        "Future Perfect": "By tomorrow, antibiotics will have halted the process that could lead to gangrene.",
+        "Future Perfect Continuous": "By next week, the medical staff will have been managing the risk of gangrene for ten days."
+      }
+    },
+    {
+      "id": 2,
+      "word": "Wordiness",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best describes 'wordiness' in communication and rhetoric?",
+      "options": [
+        "Using more words than necessary to express an idea, obscuring the core message",
+        "Employing complex technical jargon that alienates general audiences",
+        "Relying excessively on metaphors and allegories in persuasive writing",
+        "Speaking or writing with an overly aggressive or confrontational tone"
+      ],
+      "correct_answer": "Using more words than necessary to express an idea, obscuring the core message",
+      "accepted_answers": [
+        "Using more words than necessary to express an idea, obscuring the core message"
+      ],
+      "meaning": "The use of too many words; prolixity or verbosity.",
+      "explanation": "Wordiness weakens rhetorical impact by cluttering prose with unnecessary elements.",
+      "tenses": {
+        "Simple Present": "Wordiness plagues many first drafts of academic papers.",
+        "Present Continuous": "The editor is reducing wordiness throughout the manuscript.",
+        "Present Perfect": "The professor has highlighted instances of wordiness in the student's essay.",
+        "Present Perfect Continuous": "She has been eliminating wordiness from her reports all morning.",
+        "Simple Past": "The critic noted the excessive wordiness of the speech.",
+        "Past Continuous": "He was criticizing the report's wordiness when the author interrupted.",
+        "Past Perfect": "The writer had removed much of the wordiness before submitting the chapter.",
+        "Past Perfect Continuous": "The revision team had been addressing the document's wordiness for hours.",
+        "Simple Future": "Clearer guidelines will reduce wordiness in future publications.",
+        "Future Continuous": "The editorial board will be reviewing the text for wordiness tomorrow.",
+        "Future Perfect": "By noon, the proofreader will have eliminated all major wordiness.",
+        "Future Perfect Continuous": "By the end of the project, they will have been refining sentences to remove wordiness for a month."
+      }
+    },
+    {
+      "id": 3,
+      "word": "Biosphere",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the term 'biosphere' refer to in science and natural phenomena?",
+      "options": [
+        "The global sum of all ecosystems and living organisms on Earth",
+        "The outermost layer of gaseous atmosphere surrounding a planet",
+        "The solid outer shell of the Earth comprising rocks and minerals",
+        "The magnetic field that protects a planet from solar radiation"
+      ],
+      "correct_answer": "The global sum of all ecosystems and living organisms on Earth",
+      "accepted_answers": [
+        "The global sum of all ecosystems and living organisms on Earth"
+      ],
+      "meaning": "The regions of the surface, atmosphere, and hydrosphere of the earth occupied by living organisms.",
+      "explanation": "The biosphere integrates all living beings and their relationships with the lithosphere, hydrosphere, and atmosphere.",
+      "tenses": {
+        "Simple Present": "The biosphere sustains an immense variety of life forms.",
+        "Present Continuous": "Human activity is altering the biosphere in profound ways.",
+        "Present Perfect": "Scientists have studied how climate change affects the biosphere.",
+        "Present Perfect Continuous": "Researchers have been monitoring changes in the biosphere for decades.",
+        "Simple Past": "Ancient geological events reshaped the early biosphere.",
+        "Past Continuous": "Ecologists were analyzing the health of the biosphere when the anomaly occurred.",
+        "Past Perfect": "Pollution had damaged parts of the biosphere before regulations were enacted.",
+        "Past Perfect Continuous": "Industrial processes had been degrading the biosphere for over a century.",
+        "Simple Future": "Conservation efforts will protect the biosphere for future generations.",
+        "Future Continuous": "Satellites will be observing the biosphere continuously next year.",
+        "Future Perfect": "By 2050, global policies will have transformed our impact on the biosphere.",
+        "Future Perfect Continuous": "Scientists will have been tracking biosphere recovery metrics for many years by then."
+      }
+    },
+    {
+      "id": 4,
+      "word": "Cantankerous",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "If an individual is described as 'cantankerous', what are they typically like?",
+      "options": [
+        "Bad-tempered, argumentative, and uncooperative",
+        "Excessively cheerful and optimistic in every situation",
+        "Extremely cautious and hesitant to take risks",
+        "Deeply reflective and prone to philosophical moods"
+      ],
+      "correct_answer": "Bad-tempered, argumentative, and uncooperative",
+      "accepted_answers": [
+        "Bad-tempered, argumentative, and uncooperative"
+      ],
+      "meaning": "Given to arguing and being disagreeable; bad-tempered.",
+      "explanation": "A cantankerous person is notoriously difficult to get along with and often complains or starts disputes.",
+      "tenses": {
+        "Simple Present": "The old shopkeeper is famously cantankerous with neighborhood children.",
+        "Present Continuous": "He is being unusually cantankerous today.",
+        "Present Perfect": "She has grown increasingly cantankerous over the years.",
+        "Present Perfect Continuous": "The neighbor has been acting cantankerous all morning.",
+        "Simple Past": "The cantankerous customer argued with the manager for an hour.",
+        "Past Continuous": "He was being cantankerous whenever anyone offered help.",
+        "Past Perfect": "Before he drank his morning coffee, he had always been cantankerous.",
+        "Past Perfect Continuous": "She had been displaying cantankerous behavior all week.",
+        "Simple Future": "He will likely become cantankerous if his routine is interrupted.",
+        "Future Continuous": "The elderly man will be grumbling in his cantankerous way if we wake him.",
+        "Future Perfect": "By evening, he will have proven his cantankerous reputation to the guests.",
+        "Future Perfect Continuous": "By the end of the trip, he will have been acting cantankerous for days."
+      }
+    },
+    {
+      "id": 5,
+      "word": "Underbid",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In an economic or commercial context, what does it mean to 'underbid' a competitor?",
+      "options": [
+        "To offer to do a job or supply goods for a lower price than a competitor",
+        "To fail to meet the minimum financial requirements of an auction",
+        "To overestimate the costs of production in a business proposal",
+        "To purchase assets below their actual market valuation"
+      ],
+      "correct_answer": "To offer to do a job or supply goods for a lower price than a competitor",
+      "accepted_answers": [
+        "To offer to do a job or supply goods for a lower price than a competitor"
+      ],
+      "meaning": "To submit a lower offer or bid than someone else, typically to win a contract.",
+      "explanation": "Companies often underbid rivals in competitive markets to secure profitable projects.",
+      "tenses": {
+        "Simple Present": "Smaller firms often underbid larger corporations to win municipal contracts.",
+        "Present Continuous": "Our company is trying to underbid the market leader on this project.",
+        "Present Perfect": "They have successfully underbid three rivals this quarter.",
+        "Present Perfect Continuous": "We have been trying to underbid them on every major tender.",
+        "Simple Past": "A local contractor underbid the national firm last week.",
+        "Past Continuous": "They were trying to underbid us when negotiations broke down.",
+        "Past Perfect": "We had underbid our competitors before the deadline closed.",
+        "Past Perfect Continuous": "The agency had been attempting to underbid the incumbent for months.",
+        "Simple Future": "We will underbid our rivals to secure the construction contract.",
+        "Future Continuous": "Our bidding team will be working to underbid competitors tomorrow.",
+        "Future Perfect": "By Friday, we will have underbid every rival firm.",
+        "Future Perfect Continuous": "By next month, our firm will have been trying to underbid industry giants for a full year."
+      }
+    },
+    {
+      "id": 6,
+      "word": "Logos",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In classical philosophy and rhetoric, what does 'logos' refer to?",
+      "options": [
+        "An appeal to reason, logic, and rational argumentation",
+        "The emotional connection established between a speaker and audience",
+        "The moral credibility and authority of the speaker",
+        "The physical universe governed by immutable laws"
+      ],
+      "correct_answer": "An appeal to reason, logic, and rational argumentation",
+      "accepted_answers": [
+        "An appeal to reason, logic, and rational argumentation"
+      ],
+      "meaning": "The principle of reason and judgment used in argument, as distinct from emotion (pathos) or authority (ethos).",
+      "explanation": "Logos relies on facts, statistics, and logical progression to persuade an audience.",
+      "tenses": {
+        "Simple Present": "Good philosophical arguments rely heavily on logos.",
+        "Present Continuous": "The speaker is employing logos to convince the skeptical audience.",
+        "Present Perfect": "The debater has used logos effectively throughout the match.",
+        "Present Perfect Continuous": "Scholars have been analyzing the role of logos in ancient texts for centuries.",
+        "Simple Past": "The philosopher grounded his entire treatise in strict logos.",
+        "Past Continuous": "She was appealing to logos while the crowd grew emotional.",
+        "Past Perfect": "The essayist had established clear logos before introducing emotional appeals.",
+        "Past Perfect Continuous": "The author had been developing the concept of logos over several chapters.",
+        "Simple Future": "His upcoming lecture will demonstrate the power of logos in debate.",
+        "Future Continuous": "The panel will be discussing logos during the ethics symposium.",
+        "Future Perfect": "By the end of the course, students will have mastered logos and rhetoric.",
+        "Future Perfect Continuous": "Researchers will have been studying the application of logos in modern media for decades."
+      }
+    },
+    {
+      "id": 7,
+      "word": "Jurisprudence",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What is the primary focus of 'jurisprudence' in the context of law and governance?",
+      "options": [
+        "The theory, philosophy, and study of law",
+        "The administrative procedure for appointing federal judges",
+        "The collection of penal codes enforced in municipal courts",
+        "The enforcement tactics utilized by law enforcement agencies"
+      ],
+      "correct_answer": "The theory, philosophy, and study of law",
+      "accepted_answers": [
+        "The theory, philosophy, and study of law"
+      ],
+      "meaning": "The theory or philosophy of law; a legal system or body of laws.",
+      "explanation": "Jurisprudence examines the foundational principles and ethical underpinnings of legal systems.",
+      "tenses": {
+        "Simple Present": "Modern jurisprudence explores the relationship between law and morality.",
+        "Present Continuous": "Legal scholars are debating changes in constitutional jurisprudence.",
+        "Present Perfect": "The Supreme Court has influenced American jurisprudence significantly.",
+        "Present Perfect Continuous": "Academics have been analyzing this branch of jurisprudence for decades.",
+        "Simple Past": "The landmark ruling reshaped local jurisprudence.",
+        "Past Continuous": "Legal experts were discussing comparative jurisprudence during the conference.",
+        "Past Perfect": "The philosopher had published influential works on jurisprudence before the revolution.",
+        "Past Perfect Continuous": "Jurists had been debating the merits of natural law jurisprudence for years.",
+        "Simple Future": "Future courts will apply this jurisprudence to digital privacy cases.",
+        "Future Continuous": "Legal scholars will be examining international jurisprudence at the upcoming summit.",
+        "Future Perfect": "By next year, the faculty will have updated the entire jurisprudence curriculum.",
+        "Future Perfect Continuous": "By the end of the decade, legal theorists will have been studying these digital frameworks for ten years."
+      }
+    },
+    {
+      "id": 8,
+      "word": "Hubris",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which scenario best illustrates the psychological and behavioral trait of 'hubris'?",
+      "options": [
+        "An executive ignoring expert risk assessments because they believe they are infallible",
+        "A student feeling intense anxiety before an important examination",
+        "An individual meticulously planning every detail of a community project",
+        "A person constantly doubting their own decisions and seeking external validation"
+      ],
+      "correct_answer": "An executive ignoring expert risk assessments because they believe they are infallible",
+      "accepted_answers": [
+        "An executive ignoring expert risk assessments because they believe they are infallible"
+      ],
+      "meaning": "Excessive pride or self-confidence, often leading to a person's downfall.",
+      "explanation": "Hubris blinds individuals to their limitations and warnings from others, frequently resulting in catastrophic failure.",
+      "tenses": {
+        "Simple Present": "Hubris often leads to the downfall of ambitious leaders.",
+        "Present Continuous": "The CEO is displaying dangerous hubris in ignoring market trends.",
+        "Present Perfect": "His tragic hubris has ruined his career.",
+        "Present Perfect Continuous": "Critics have been warning about the billionaire's hubris for months.",
+        "Simple Past": "Ancient Greek tragedies frequently centered on the protagonist's hubris.",
+        "Past Continuous": "The politician was exhibiting severe hubris during the press conference.",
+        "Past Perfect": "Unchecked hubris had blinded the company directors before the crash.",
+        "Past Perfect Continuous": "The dictator had been displaying extreme hubris for decades prior to the revolt.",
+        "Simple Future": "Such unchecked hubris will eventually cause their collapse.",
+        "Future Continuous": "Analysts will be studying his hubris as a cautionary tale.",
+        "Future Perfect": "By the time he realizes his mistakes, his hubris will have destroyed the enterprise.",
+        "Future Perfect Continuous": "Observers will have been critiquing his corporate hubris for years by the time reforms occur."
+      }
+    },
+    {
+      "id": 9,
+      "word": "Entablature",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In classical architecture, what is an 'entablature'?",
+      "options": [
+        "The upper section of a classical building supported by columns, comprising architrave, frieze, and cornice",
+        "The decorative triangular gable above the entrance of a Greek temple",
+        "The circular foundation upon which stone pillars are erected",
+        "The vaulted ceiling spanning an interior nave or cathedral hall"
+      ],
+      "correct_answer": "The upper section of a classical building supported by columns, comprising architrave, frieze, and cornice",
+      "accepted_answers": [
+        "The upper section of a classical building supported by columns, comprising architrave, frieze, and cornice"
+      ],
+      "meaning": "A horizontal sequence of beamwork (architrave, frieze, and cornice) that rests on the columns in classical architecture.",
+      "explanation": "The entablature is a defining feature of classical orders, sitting directly atop the column capitals.",
+      "tenses": {
+        "Simple Present": "The entablature rests securely upon the stone columns.",
+        "Present Continuous": "Restorers are carefully cleaning the carved entablature of the temple.",
+        "Present Perfect": "Weathering has damaged the decorative frieze within the entablature.",
+        "Present Perfect Continuous": "Masons have been repairing the ancient entablature all summer.",
+        "Simple Past": "Earthquake tremors cracked the heavy marble entablature.",
+        "Past Continuous": "Architects were measuring the entablature when the storm began.",
+        "Past Perfect": "Workers had installed the entablature before finishing the roof.",
+        "Past Perfect Continuous": "The craftspeople had been carving the entablature details for months.",
+        "Simple Future": "The new museum design will feature a modern classical entablature.",
+        "Future Continuous": "Engineers will be inspecting the stone entablature tomorrow morning.",
+        "Future Perfect": "By next week, the team will have restored the entire entablature.",
+        "Future Perfect Continuous": "By the end of the year, preservationists will have been studying the entablature for six months."
+      }
+    },
+    {
+      "id": 10,
+      "word": "Iconoclasm",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does 'iconoclasm' mean in the realm of art, literature, and cultural criticism?",
+      "options": [
+        "The rejection or destruction of established religious images, traditional beliefs, and cherished institutions",
+        "The meticulous preservation of classical artistic techniques across generations",
+        "The blind imitation of avant-garde movements without critical reflection",
+        "The commercialization of sacred artifacts for mass consumer markets"
+      ],
+      "correct_answer": "The rejection or destruction of established religious images, traditional beliefs, and cherished institutions",
+      "accepted_answers": [
+        "The rejection or destruction of established religious images, traditional beliefs, and cherished institutions"
+      ],
+      "meaning": "The action of attacking or rejecting cherished beliefs and institutions or established values and practices.",
+      "explanation": "Iconoclasm challenges dogmas, whether by physically destroying sacred icons or metaphorically dismantling orthodox ideas in art and criticism.",
+      "tenses": {
+        "Simple Present": "Artistic iconoclasm challenges conventional aesthetic standards.",
+        "Present Continuous": "The modernist movement is demonstrating a radical iconoclasm.",
+        "Present Perfect": "His literary iconoclasm has unsettled traditional critics.",
+        "Present Perfect Continuous": "Cultural historians have been debating the impact of medieval iconoclasm for decades.",
+        "Simple Past": "The political revolution sparked widespread cultural iconoclasm.",
+        "Past Continuous": "The playwright was embracing iconoclasm in his provocative dramas.",
+        "Past Perfect": "The movement had sparked intense iconoclasm before authorities intervened.",
+        "Past Perfect Continuous": "Intellectuals had been fueling academic iconoclasm for years prior to the reform.",
+        "Simple Future": "Future art historians will study this wave of digital iconoclasm.",
+        "Future Continuous": "Critics will be analyzing her iconoclasm in upcoming literary reviews.",
+        "Future Perfect": "By next year, the exhibit will have showcased various forms of modern iconoclasm.",
+        "Future Perfect Continuous": "By the end of the seminar, participants will have been discussing artistic iconoclasm for hours."
+      }
+    }
+  ]
+}
