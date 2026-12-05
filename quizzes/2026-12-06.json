@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-06",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-12-06",
+  "questions": [
+    {
+      "id": 1,
+      "word": "harangue",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the word 'harangue' in the context of communication and rhetoric?",
+      "options": [
+        "A lengthy and aggressive speech delivered to a public audience",
+        "A brief, polite compliment offered before a formal meeting",
+        "A private written message expressing deep gratitude",
+        "A casual, humorous conversation among close friends"
+      ],
+      "correct_answer": "A lengthy and aggressive speech delivered to a public audience",
+      "accepted_answers": [
+        "A lengthy and aggressive speech delivered to a public audience"
+      ],
+      "meaning": "A forceful, long, and often angry or scolding speech intended to persuade or berate listeners.",
+      "explanation": "A harangue is a rhetorical device characterized by passionate, forceful, and aggressive language aimed at motivating or criticizing an audience.",
+      "tenses": {
+        "Simple Present": "The politician delivers a sharp harangue against municipal corruption.",
+        "Present Continuous": "The activist is delivering an intense harangue outside city hall right now.",
+        "Present Perfect": "The leader has delivered a fierce harangue condemning the new regulations.",
+        "Present Perfect Continuous": "The critic has been delivering a passionate harangue for nearly an hour.",
+        "Simple Past": "The manager delivered an unexpected harangue to the underperforming team.",
+        "Past Continuous": "The director was delivering a loud harangue when the phone suddenly rang.",
+        "Past Perfect": "The coach had delivered a strict harangue before the players took the field.",
+        "Past Perfect Continuous": "He had been delivering his daily harangue for twenty minutes before anyone interrupted.",
+        "Simple Future": "The union president will deliver a public harangue tomorrow morning.",
+        "Future Continuous": "The spokesperson will be delivering a pointed harangue at the press conference.",
+        "Future Perfect": "By noon, the chairman will have delivered his annual harangue.",
+        "Future Perfect Continuous": "By the end of the summit, she will have been delivering warnings and harangues for three hours."
+      }
+    },
+    {
+      "id": 2,
+      "word": "bourgeoisie",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In sociological and historical analysis, what does the term 'bourgeoisie' primarily refer to?",
+      "options": [
+        "The middle class, typically characterized by their ownership of property and business",
+        "The agricultural working class bound to feudal lords",
+        "The traditional royal family and hereditary aristocracy",
+        "A nomadic group of traveling merchants and artisans"
+      ],
+      "correct_answer": "The middle class, typically characterized by their ownership of property and business",
+      "accepted_answers": [
+        "The middle class, typically characterized by their ownership of property and business"
+      ],
+      "meaning": "The capitalist middle class, contrasted with the proletariat or working class.",
+      "explanation": "Historically, the bourgeoisie emerged as a powerful social stratum in urban centers, driving commercial and industrial development.",
+      "tenses": {
+        "Simple Present": "The rising bourgeoisie influences modern consumer markets and urban culture.",
+        "Present Continuous": "Historians are reevaluating how the bourgeoisie is shaping nineteenth-century politics.",
+        "Present Perfect": "Industrialization has transformed the bourgeoisie into a dominant economic force.",
+        "Present Perfect Continuous": "Sociologists have been studying the shifting values of the bourgeoisie for decades.",
+        "Simple Past": "The nineteenth-century bourgeoisie challenged the political monopoly of the nobility.",
+        "Past Continuous": "During the revolution, the bourgeoisie was redefining property rights.",
+        "Past Perfect": "By the late 1800s, the bourgeoisie had accumulated significant financial capital.",
+        "Past Perfect Continuous": "Scholars noted that the urban bourgeoisie had been expanding its influence for generations.",
+        "Simple Future": "Future historians will examine how the modern bourgeoisie adapts to global economies.",
+        "Future Continuous": "Economists will be tracking how the bourgeoisie consumes luxury goods next year.",
+        "Future Perfect": "By 2030, digital technology will have altered the structure of the professional bourgeoisie.",
+        "Future Perfect Continuous": "For years, analysts will have been charting the evolution of the global bourgeoisie."
+      }
+    },
+    {
+      "id": 3,
+      "word": "latchkey",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following contexts best illustrates the traditional meaning associated with the architectural and technological term 'latchkey'?",
+      "options": [
+        "An outer door key symbolizing independence, historically kept by children returning to an empty home",
+        "A heavy iron bolt used exclusively to secure medieval fortress gates",
+        "A specialized tool designed to measure the thickness of timber beams",
+        "A digital device used to program automated home security systems"
+      ],
+      "correct_answer": "An outer door key symbolizing independence, historically kept by children returning to an empty home",
+      "accepted_answers": [
+        "An outer door key symbolizing independence, historically kept by children returning to an empty home"
+      ],
+      "meaning": "A key of a front door, historically used by family members to let themselves into a house when no adults were home.",
+      "explanation": "The term relates to residential architecture and domestic independence, famously giving rise to the phrase 'latchkey children'.",
+      "tenses": {
+        "Simple Present": "Every working parent gives a latchkey to their older child.",
+        "Present Continuous": "The young student is clutching his first latchkey nervously.",
+        "Present Perfect": "The family has misplaced the brass latchkey for the front door.",
+        "Present Perfect Continuous": "The boy has been carrying his latchkey in his backpack all semester.",
+        "Simple Past": "She forgot her latchkey and waited on the porch.",
+        "Past Continuous": "He was nervously twisting his latchkey as he walked home from school.",
+        "Past Perfect": "They had lost their latchkey before their parents returned from work.",
+        "Past Perfect Continuous": "She had been holding onto that heavy latchkey for years before upgrading the lock.",
+        "Simple Future": "The teenager will use his new latchkey tomorrow afternoon.",
+        "Future Continuous": "He will be carrying his latchkey on a lanyard when school starts.",
+        "Future Perfect": "By next week, the siblings will have learned how to manage their latchkeys responsibly.",
+        "Future Perfect Continuous": "For months, the children will have been using their latchkeys every single school day."
+      }
+    },
+    {
+      "id": 4,
+      "word": "solipsism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In philosophical discourse regarding epistemology and metaphysics, what does 'solipsism' mean?",
+      "options": [
+        "The view or theory that only the self can be known to exist",
+        "The belief that the universe operates according to rigid mathematical laws",
+        "The philosophical rejection of all forms of political authority",
+        "The doctrine that human free will is an illusion created by nature"
+      ],
+      "correct_answer": "The view or theory that only the self can be known to exist",
+      "accepted_answers": [
+        "The view or theory that only the self can be known to exist"
+      ],
+      "meaning": "The philosophical idea that external reality is unverifiable and that one's own mind is the only thing that sure exists.",
+      "explanation": "Solipsism challenges the possibility of objective knowledge by suggesting that other minds and the outside world cannot be proven.",
+      "tenses": {
+        "Simple Present": "Epistemological solipsism challenges the certainty of external reality.",
+        "Present Continuous": "The professor is explaining how solipsism affects modern philosophy.",
+        "Present Perfect": "Philosophers have debated the logical flaws of solipsism for centuries.",
+        "Present Perfect Continuous": "Thinkers have been questioning the validity of solipsism throughout modern history.",
+        "Simple Past": "The student explored solipsism in her final metaphysics essay.",
+        "Past Continuous": "He was examining various forms of solipsism during the seminar.",
+        "Past Perfect": "Scholars had dismissed extreme solipsism before developing new theories of perception.",
+        "Past Perfect Continuous": "Philosophers had been critiquing solipsism long before the advent of cognitive science.",
+        "Simple Future": "The upcoming textbook will analyze solipsism in detail.",
+        "Future Continuous": "Researchers will be discussing solipsism at the upcoming philosophical congress.",
+        "Future Perfect": "By the end of the course, students will have mastered the nuances of solipsism.",
+        "Future Perfect Continuous": "Academics will have been debating solipsism for generations by then."
+      }
+    },
+    {
+      "id": 5,
+      "word": "granuloma",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In medical pathology, what is a 'granuloma'?",
+      "options": [
+        "A small, organized collection of immune cells formed during chronic inflammation",
+        "A malignant tumor originating in the superficial layers of skin tissue",
+        "A fluid-filled sac resulting from an acute bacterial infection in joints",
+        "A specialized blood vessel that supplies oxygen directly to bone marrow"
+      ],
+      "correct_answer": "A small, organized collection of immune cells formed during chronic inflammation",
+      "accepted_answers": [
+        "A small, organized collection of immune cells formed during chronic inflammation"
+      ],
+      "meaning": "A mass of granulated tissue typically produced in response to infection, inflammation, or the presence of foreign substances.",
+      "explanation": "Granulomas represent the immune system's attempt to isolate substances that it is unable to eliminate, such as certain bacteria or fungi.",
+      "tenses": {
+        "Simple Present": "A chronic infection often triggers the formation of a granuloma in lung tissue.",
+        "Present Continuous": "The pathologist is examining a tiny granuloma under the high-powered microscope.",
+        "Present Perfect": "The biopsy has revealed a distinct granuloma on the liver lining.",
+        "Present Perfect Continuous": "Medical researchers have been studying how a granuloma develops over time.",
+        "Simple Past": "The surgeon excised a benign granuloma from the patient's arm.",
+        "Past Continuous": "The physician was analyzing why a granuloma was forming in the affected area.",
+        "Past Perfect": "The inflammation had produced a small granuloma before treatment began.",
+        "Past Perfect Continuous": "The tissue had been forming a chronic granuloma for months before detection.",
+        "Simple Future": "The upcoming scan will show whether the granuloma has shrunk.",
+        "Future Continuous": "Specialists will be monitoring the granuloma during the patient's recovery.",
+        "Future Perfect": "By next month, the medication will have resolved the pulmonary granuloma.",
+        "Future Perfect Continuous": "Doctors will have been tracking the granuloma's regression for half a year."
+      }
+    },
+    {
+      "id": 6,
+      "word": "pachinko",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the context of global economics, entertainment industries, and commercial trade, what is 'pachinko'?",
+      "options": [
+        "A Japanese mechanical game resembling vertical pinball that generates massive commercial revenue",
+        "A traditional hand-woven textile traded extensively across Southeast Asian markets",
+        "An automated logistics system used for sorting heavy cargo at international ports",
+        "A specialized futures contract traded on agricultural commodity exchanges"
+      ],
+      "correct_answer": "A Japanese mechanical game resembling vertical pinball that generates massive commercial revenue",
+      "accepted_answers": [
+        "A Japanese mechanical game resembling vertical pinball that generates massive commercial revenue"
+      ],
+      "meaning": "A popular Japanese gambling and recreation device where small metal balls bounce through a maze of pins.",
+      "explanation": "Pachinko is not only a cultural pastime in Japan but also a massive commercial entertainment industry involving specialized manufacturing and supply chains.",
+      "tenses": {
+        "Simple Present": "The pachinko industry generates billions of dollars in annual revenue.",
+        "Present Continuous": "Manufacturers are currently redesigning digital pachinko machines for modern arcades.",
+        "Present Perfect": "Commercial interest in pachinko has transformed urban entertainment districts.",
+        "Present Perfect Continuous": "Economists have been analyzing the pachinko market for decades.",
+        "Simple Past": "Investors funded several new pachinko parlors across Tokyo last year.",
+        "Past Continuous": "Players were crowding around the pachinko machines during the evening rush.",
+        "Past Perfect": "The company had manufactured thousands of pachinko units before pivoting to video games.",
+        "Past Perfect Continuous": "Technicians had been servicing the mechanical pachinko cabinets all morning.",
+        "Simple Future": "Entrepreneurs will introduce advanced electronic pachinko games next season.",
+        "Future Continuous": "Analysts will be evaluating the pachinko sector's financial performance tomorrow.",
+        "Future Perfect": "By next year, the enterprise will have exported numerous pachinko components abroad.",
+        "Future Perfect Continuous": "Firms will have been manufacturing specialized pachinko hardware for over fifty years by then."
+      }
+    },
+    {
+      "id": 7,
+      "word": "ostracism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the study of conflict, diplomacy, and political leadership, what does 'ostracism' mean?",
+      "options": [
+        "The exclusion or banishment of an individual from a society or group by general consent",
+        "A formal diplomatic treaty establishing permanent neutrality between warring nations",
+        "The sudden surrender of military forces during an international border dispute",
+        "A secret financial penalty levied against corrupt government officials"
+      ],
+      "correct_answer": "The exclusion or banishment of an individual from a society or group by general consent",
+      "accepted_answers": [
+        "The exclusion or banishment of an individual from a society or group by general consent"
+      ],
+      "meaning": "Temporary banishment from a city or society by popular vote, or general social rejection and exclusion.",
+      "explanation": "Historically practiced in ancient Athens to curb political ambition, ostracism serves as a severe form of social and political sanction.",
+      "tenses": {
+        "Simple Present": "Political ostracism silences dissenting voices within authoritarian regimes.",
+        "Present Continuous": "The community is experiencing social ostracism due to a diplomatic scandal.",
+        "Present Perfect": "The dissident has suffered years of political ostracism.",
+        "Present Perfect Continuous": "Historians have been examining ancient Athenian ostracism for centuries.",
+        "Simple Past": "Ancient citizens voted for the ostracism of their ambitious general.",
+        "Past Continuous": "The assembly was debating the ostracism of the magistrate when the messenger arrived.",
+        "Past Perfect": "The leader had faced total ostracism before he fled the city-state.",
+        "Past Perfect Continuous": "The senator had been enduring quiet ostracism from his peers for months.",
+        "Simple Future": "Such controversial policies will invite diplomatic ostracism.",
+        "Future Continuous": "Nations will be condemning the regime and threatening economic ostracism.",
+        "Future Perfect": "By next month, the rogue diplomat will have completed his political ostracism.",
+        "Future Perfect Continuous": "For years, the disgraced official will have been facing social ostracism."
+      }
+    },
+    {
+      "id": 8,
+      "word": "verisimilitude",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In literature, art, and critical theory, what is 'verisimilitude'?",
+      "options": [
+        "The appearance of being true or real in a work of art or literature",
+        "The deliberate use of abstract symbols to obscure the central narrative",
+        "The complete absence of emotion in minimalist poetic composition",
+        "The exaggerated distortion of perspective in modern painting"
+      ],
+      "correct_answer": "The appearance of being true or real in a work of art or literature",
+      "accepted_answers": [
+        "The appearance of being true or real in a work of art or literature"
+      ],
+      "meaning": "The quality of seeming true, authentic, or plausible, even in a fictional context.",
+      "explanation": "Verisimilitude is crucial for storytelling, as it allows audiences to suspend disbelief by making fictional worlds feel convincing and internally consistent.",
+      "tenses": {
+        "Simple Present": "Detailed historical descriptions lend verisimilitude to historical fiction.",
+        "Present Continuous": "The director is enhancing the film's verisimilitude through authentic set designs.",
+        "Present Perfect": "The author has achieved remarkable verisimilitude in her latest novel.",
+        "Present Perfect Continuous": "Critics have been praising the play's psychological verisimilitude all season.",
+        "Simple Past": "The filmmaker maintained strict verisimilitude throughout the gritty crime drama.",
+        "Past Continuous": "The writer was striving for greater verisimilitude in the dialogue.",
+        "Past Perfect": "The novel had established immense verisimilitude before the fantasy elements appeared.",
+        "Past Perfect Continuous": "The actors had been working on the verisimilitude of their accents for months.",
+        "Simple Future": "Special effects will increase the verisimilitude of the futuristic epic.",
+        "Future Continuous": "Reviewers will be analyzing the novel's verisimilitude in upcoming literary journals.",
+        "Future Perfect": "By the final chapter, the author will have secured total verisimilitude.",
+        "Future Perfect Continuous": "The studio will have been perfecting the cinematic verisimilitude for over two years."
+      }
+    },
+    {
+      "id": 9,
+      "word": "diaphanous",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which of the following best describes something that is 'diaphanous' in natural science or material description?",
+      "options": [
+        "Light, delicate, and translucent, allowing light to pass through easily",
+        "Extremely dense and impermeable to electromagnetic radiation",
+        "Rough, porous, and abrasive in texture",
+        "Viscous and opaque with a metallic sheen"
+      ],
+      "correct_answer": "Light, delicate, and translucent, allowing light to pass through easily",
+      "accepted_answers": [
+        "Light, delicate, and translucent, allowing light to pass through easily"
+      ],
+      "meaning": "Light, thin, and translucent, often describing fabrics, wings of insects, or delicate natural structures.",
+      "explanation": "A diaphanous material is sheer enough to be seen through clearly, combining delicacy with ethereal visual quality.",
+      "tenses": {
+        "Simple Present": "The butterfly sports diaphanous wings that shimmer in the sunlight.",
+        "Present Continuous": "The morning mist is forming diaphanous veils across the valley floor.",
+        "Present Perfect": "The weaver has produced a remarkably diaphanous silk fabric.",
+        "Present Perfect Continuous": "The clouds have been casting diaphanous shadows over the landscape all afternoon.",
+        "Simple Past": "She wore a diaphanous gown to the evening gala.",
+        "Past Continuous": "Sunlight was filtering through the diaphanous curtains of the study.",
+        "Past Perfect": "The delicate insect had displayed diaphanous wings before landing on the flower.",
+        "Past Perfect Continuous": "The weaver had been crafting diaphanous textiles for decades.",
+        "Simple Future": "The new lightweight material will create diaphanous drapery for modern homes.",
+        "Future Continuous": "The morning fog will be hanging in diaphanous layers over the hills.",
+        "Future Perfect": "By sunrise, the mist will have formed diaphanous patterns across the meadow.",
+        "Future Perfect Continuous": "The autumn breeze will have been rustling the diaphanous leaves for hours."
+      }
+    },
+    {
+      "id": 10,
+      "word": "egregious",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the context of psychology and human behavior, what does 'egregious' describe?",
+      "options": [
+        "Outstandingly bad, shocking, or flagrant in character or conduct",
+        "Subtly charming and persuasive in social interactions",
+        "Excessively timid and hesitant when facing minor obstacles",
+        "Deeply introspective and emotionally detached from others"
+      ],
+      "correct_answer": "Outstandingly bad, shocking, or flagrant in character or conduct",
+      "accepted_answers": [
+        "Outstandingly bad, shocking, or flagrant in character or conduct"
+      ],
+      "meaning": "Extremely bad in a way that stands out; flagrant and glaringly noticeable.",
+      "explanation": "Egregious describes behavior or errors that are so egregious (remarkably bad) that they immediately draw severe criticism or disbelief.",
+      "tenses": {
+        "Simple Present": "An egregious lapse in judgment often leads to professional failure.",
+        "Present Continuous": "The psychologist is analyzing an egregious breach of ethical conduct.",
+        "Present Perfect": "The CEO has committed several egregious errors in corporate governance.",
+        "Present Perfect Continuous": "Critics have been highlighting his egregious mistakes for weeks.",
+        "Simple Past": "The student made an egregious mistake on the final psychological evaluation.",
+        "Past Continuous": "The committee was reviewing an egregious violation of research protocols.",
+        "Past Perfect": "He had committed an egregious oversight before submitting the report.",
+        "Past Perfect Continuous": "The organization had been ignoring egregious misconduct for years.",
+        "Simple Future": "Such careless actions will incur egregious consequences.",
+        "Future Continuous": "Ethics boards will be penalizing egregious offenders next month.",
+        "Future Perfect": "By tomorrow, the agency will have exposed the egregious fraud.",
+        "Future Perfect Continuous": "Investigators will have been uncovering egregious violations for months by the trial."
+      }
+    }
+  ]
+}
