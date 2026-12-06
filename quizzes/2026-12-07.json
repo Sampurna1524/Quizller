@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-07",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-12-07",
+  "questions": [
+    {
+      "id": 1,
+      "word": "instigate",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the word 'instigate' in a diplomatic or leadership context?",
+      "options": [
+        "To bring about or initiate an action or event",
+        "To surrender during a tense negotiation",
+        "To conceal important policy details from allies",
+        "To evaluate the economic cost of a treaty"
+      ],
+      "correct_answer": "To bring about or initiate an action or event",
+      "accepted_answers": [
+        "To bring about or initiate an action or event"
+      ],
+      "meaning": "To urge, provoke, or bring about an action or event, often official or strategic.",
+      "explanation": "In leadership and diplomacy, to instigate means to officially or actively launch a process, reform, or movement.",
+      "tenses": {
+        "Simple Present": "Leaders instigate diplomatic talks to resolve border disputes.",
+        "Present Continuous": "The ambassador is instigating a new round of peace negotiations.",
+        "Present Perfect": "The council has instigated vital reforms in foreign policy.",
+        "Present Perfect Continuous": "Diplomats have been instigating cooperative agreements for months.",
+        "Simple Past": "The president instigated the peace treaty last winter.",
+        "Past Continuous": "The envoys were instigating a truce when the crisis worsened.",
+        "Past Perfect": "They had instigated the discussion before the summit began.",
+        "Past Perfect Continuous": "The ministers had been instigating policy changes prior to the election.",
+        "Simple Future": "The envoy will instigate bilateral talks tomorrow.",
+        "Future Continuous": "Delegates will be instigating new protocols during the summit next week.",
+        "Future Perfect": "By next year, the committee will have instigated major legislative shifts.",
+        "Future Perfect Continuous": "By then, the administration will have been instigating reforms for over a decade."
+      }
+    },
+    {
+      "id": 2,
+      "word": "stilted",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Choose the synonym that best matches 'stilted' in a rhetorical or communicative context.",
+      "options": [
+        "Stiff and self-conscious",
+        "Fluent and persuasive",
+        "Aggressive and loud",
+        "Melodic and varied"
+      ],
+      "correct_answer": "Stiff and self-conscious",
+      "accepted_answers": [
+        "Stiff and self-conscious"
+      ],
+      "meaning": "Stiff and self-conscious, lacking natural flow or rhythm in speech or writing.",
+      "explanation": "A stilted speech or essay sounds overly formal, awkward, and artificial rather than smooth and natural.",
+      "tenses": {
+        "Simple Present": "His rhetoric often sounds stilted during debates.",
+        "Present Continuous": "The speaker is sounding increasingly stilted in her delivery.",
+        "Present Perfect": "Her phrasing has felt stilted throughout the interview.",
+        "Present Perfect Continuous": "The commentator has been sounding stilted all evening.",
+        "Simple Past": "The politician's opening statement was remarkably stilted.",
+        "Past Continuous": "He was delivering a stilted speech when the microphone cut out.",
+        "Past Perfect": "The dialogue had seemed stilted before the actors adjusted their tone.",
+        "Past Perfect Continuous": "The debate had been growing stilted prior to the unexpected interruption.",
+        "Simple Future": "The lecture will likely remain stilted if he reads word-for-word.",
+        "Future Continuous": "The debater will be sounding stilted if she avoids unscripted remarks.",
+        "Future Perfect": "By the end of the presentation, his delivery will have proven stilted.",
+        "Future Perfect Continuous": "Throughout the forum, the panel will have been sounding stilted for hours."
+      }
+    },
+    {
+      "id": 3,
+      "word": "triage",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the term 'triage' primarily refer to in a medical or biological setting?",
+      "options": [
+        "The assignment of degrees of urgency to illnesses or wounds",
+        "The surgical removal of damaged tissue",
+        "The cultivation of bacterial cultures in a lab",
+        "The microscopic analysis of cellular mutations"
+      ],
+      "correct_answer": "The assignment of degrees of urgency to illnesses or wounds",
+      "accepted_answers": [
+        "The assignment of degrees of urgency to illnesses or wounds"
+      ],
+      "meaning": "The determination of priorities for action in medicine, especially allocating treatment based on urgency.",
+      "explanation": "Triage is the crucial medical process of sorting patients according to the severity of their condition to maximize survival rates.",
+      "tenses": {
+        "Simple Present": "Emergency staff perform triage upon every patient's arrival.",
+        "Present Continuous": "The nurses are conducting triage in the crowded emergency room.",
+        "Present Perfect": "The hospital has completed triage for the accident victims.",
+        "Present Perfect Continuous": "Medics have been performing triage since the disaster occurred.",
+        "Simple Past": "The physician managed triage during the busy night shift.",
+        "Past Continuous": "The team was executing triage while ambulances arrived.",
+        "Past Perfect": "They had finished triage before the surgeon entered.",
+        "Past Perfect Continuous": "The staff had been handling triage for hours before backup arrived.",
+        "Simple Future": "The medical team will begin triage immediately upon landing.",
+        "Future Continuous": "Specialists will be conducting triage throughout the emergency response.",
+        "Future Perfect": "By midnight, the clinic will have completed triage for all incoming cases.",
+        "Future Perfect Continuous": "By dawn, nurses will have been conducting triage for twelve straight hours."
+      }
+    },
+    {
+      "id": 4,
+      "word": "wistful",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best captures the emotional state of someone who is 'wistful'?",
+      "options": [
+        "Having or showing a vague, regretful longing",
+        "Displaying sudden, explosive anger",
+        "Experiencing overwhelming joy and excitement",
+        "Feeling detached and utterly apathetic"
+      ],
+      "correct_answer": "Having or showing a vague, regretful longing",
+      "accepted_answers": [
+        "Having or showing a vague, regretful longing"
+      ],
+      "meaning": "Characterized by melancholy yearning; longing for something past or unattainable.",
+      "explanation": "A wistful person feels a tender, gentle sadness while thinking about memories or unfulfilled wishes.",
+      "tenses": {
+        "Simple Present": "She looks wistful when old photographs are displayed.",
+        "Present Continuous": "He is feeling particularly wistful this autumn afternoon.",
+        "Present Perfect": "The artist has grown wistful about her childhood home.",
+        "Present Perfect Continuous": "They have been feeling wistful all day long.",
+        "Simple Past": "His expression turned wistful as the song played.",
+        "Past Continuous": "She was gazing out the window with a wistful look.",
+        "Past Perfect": "He had felt wistful before remembering happier times.",
+        "Past Perfect Continuous": "The old man had been growing wistful while sorting through letters.",
+        "Simple Future": "She will likely feel wistful during the family reunion.",
+        "Future Continuous": "He will be remembering his youth with wistful nostalgia.",
+        "Future Perfect": "By tomorrow, she will have grown wistful reflecting on the past year.",
+        "Future Perfect Continuous": "Throughout the evening, he will have been feeling wistful about old friends."
+      }
+    },
+    {
+      "id": 5,
+      "word": "gestalt",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In psychology, what does the concept of 'gestalt' signify?",
+      "options": [
+        "An organized whole that is perceived as greater than the sum of its parts",
+        "A subconscious defense mechanism against anxiety",
+        "A sudden retrieval of repressed childhood memories",
+        "A biological reflex triggered by fear"
+      ],
+      "correct_answer": "An organized whole that is perceived as greater than the sum of its parts",
+      "accepted_answers": [
+        "An organized whole that is perceived as greater than the sum of its parts"
+      ],
+      "meaning": "An entity whose properties are not derivable from its summation of parts, representing unified perception.",
+      "explanation": "Gestalt psychology emphasizes that human perception organizes individual elements into a cohesive whole.",
+      "tenses": {
+        "Simple Present": "The gestalt of the painting creates an overwhelming visual impact.",
+        "Present Continuous": "The psychologist is explaining the gestalt of human perception.",
+        "Present Perfect": "Researchers have established the gestalt principle in cognitive studies.",
+        "Present Perfect Continuous": "Scientists have been analyzing this gestalt effect for decades.",
+        "Simple Past": "Max Wertheimer introduced the gestalt theory in early psychology.",
+        "Past Continuous": "The researcher was studying gestalt patterns during the experiment.",
+        "Past Perfect": "The class had reviewed the gestalt concept before the exam.",
+        "Past Perfect Continuous": "The scholars had been debating gestalt theory for hours.",
+        "Simple Future": "The upcoming lecture will explore the gestalt approach to therapy.",
+        "Future Continuous": "The professor will be demonstrating gestalt principles in class tomorrow.",
+        "Future Perfect": "By end of term, students will have mastered the gestalt framework.",
+        "Future Perfect Continuous": "By next year, researchers will have been testing gestalt hypotheses continuously."
+      }
+    },
+    {
+      "id": 6,
+      "word": "polemic",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What is the primary characteristic of a 'polemic' in literary, historical, or cultural discourse?",
+      "options": [
+        "A strong verbal or written attack on someone or something",
+        "A neutral historical record of chronological facts",
+        "A soothing poem celebrating nature and peace",
+        "A humorous satire intended solely for amusement"
+      ],
+      "correct_answer": "A strong verbal or written attack on someone or something",
+      "accepted_answers": [
+        "A strong verbal or written attack on someone or something"
+      ],
+      "meaning": "A strong verbal or written attack concerning a controversial opinion or doctrine.",
+      "explanation": "A polemic is a sharply controversial piece of writing or speech designed to refute opposing views aggressively.",
+      "tenses": {
+        "Simple Present": "The author publishes a fierce polemic against modern institutions.",
+        "Present Continuous": "The critic is writing a sharp polemic on cultural norms.",
+        "Present Perfect": "She has released a controversial polemic on educational reform.",
+        "Present Perfect Continuous": "The essayist has been crafting polemics for political journals for years.",
+        "Simple Past": "The philosopher wrote a famous polemic in the eighteenth century.",
+        "Past Continuous": "He was drafting a political polemic when the scandal broke.",
+        "Past Perfect": "The historian had studied the polemic before publishing his critique.",
+        "Past Perfect Continuous": "Critics had been discussing the polemic extensively prior to the debate.",
+        "Simple Future": "The journalist will publish a scathing polemic next week.",
+        "Future Continuous": "Reviewers will be analyzing the polemic throughout the literary season.",
+        "Future Perfect": "By next month, the magazine will have featured several polemics.",
+        "Future Perfect Continuous": "By then, the author will have been writing polemics for over forty years."
+      }
+    },
+    {
+      "id": 7,
+      "word": "vitriol",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best describes 'vitriol' in literary or cultural criticism?",
+      "options": [
+        "Cruel and bitter criticism",
+        "Praise and admiration",
+        "Humorous irony and wit",
+        "Ambiguous double meanings"
+      ],
+      "correct_answer": "Cruel and bitter criticism",
+      "accepted_answers": [
+        "Cruel and bitter criticism"
+      ],
+      "meaning": "Cruel and bitter criticism or malice expressed in speech or writing.",
+      "explanation": "Vitriol refers to caustic, venomous language aimed at tearing down an opponent or work of art.",
+      "tenses": {
+        "Simple Present": "Online comments often overflow with unnecessary vitriol.",
+        "Present Continuous": "The reviewer is pouring vitriol into his critique of the film.",
+        "Present Perfect": "Critics have unleashed remarkable vitriol against the new play.",
+        "Present Perfect Continuous": "The internet has been generating vitriol around the controversy for days.",
+        "Simple Past": "The critic expressed intense vitriol in his review last Sunday.",
+        "Past Continuous": "Opponents were hurling vitriol during the heated assembly.",
+        "Past Perfect": "The artist had encountered political vitriol before winning acclaim.",
+        "Past Perfect Continuous": "Commentators had been spreading vitriol throughout the campaign.",
+        "Simple Future": "The debate will likely attract considerable vitriol from extremists.",
+        "Future Continuous": "Social media will be breeding vitriol during the upcoming election.",
+        "Future Perfect": "By tomorrow, the column will have drawn immense vitriol online.",
+        "Future Perfect Continuous": "By next week, the trolls will have been spewing vitriol for a fortnight."
+      }
+    },
+    {
+      "id": 8,
+      "word": "fenestration",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In architecture and craft, what does the term 'fenestration' refer to?",
+      "options": [
+        "The arrangement, proportion, and design of windows and doors in a building",
+        "The decorative stone carving on external pillars and arches",
+        "The internal framework supporting high vaulted ceilings",
+        "The plumbing system hidden behind basement walls"
+      ],
+      "correct_answer": "The arrangement, proportion, and design of windows and doors in a building",
+      "accepted_answers": [
+        "The arrangement, proportion, and design of windows and doors in a building"
+      ],
+      "meaning": "The design and placement of windows and openings in a building.",
+      "explanation": "Fenestration dictates how light enters a structure through the thoughtful placement of doors and windows.",
+      "tenses": {
+        "Simple Present": "The gothic cathedral features striking gothic fenestration.",
+        "Present Continuous": "The architect is revising the fenestration of the facade.",
+        "Present Perfect": "The builders have completed the complex fenestration on the north wing.",
+        "Present Perfect Continuous": "Designers have been planning the fenestration layout for months.",
+        "Simple Past": "Renaissance architects perfected symmetrical fenestration.",
+        "Past Continuous": "The stonemasons were crafting the fenestration details when rain began.",
+        "Past Perfect": "The firm had designed the fenestration before securing permits.",
+        "Past Perfect Continuous": "The engineers had been adjusting the fenestration specs all afternoon.",
+        "Simple Future": "The new skyscraper will showcase innovative glass fenestration.",
+        "Future Continuous": "Workers will be installing the building's fenestration next month.",
+        "Future Perfect": "By December, contractors will have finished all exterior fenestration.",
+        "Future Perfect Continuous": "By then, the crew will have been fitting fenestration panels for six weeks."
+      }
+    },
+    {
+      "id": 9,
+      "word": "jobbernowl",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the archaic or regional economic/slang term 'jobbernowl' mean?",
+      "options": [
+        "A stupid person or blockhead",
+        "An itinerant merchant or trader",
+        "A financial speculator in grain",
+        "A wholesale warehouse manager"
+      ],
+      "correct_answer": "A stupid person or blockhead",
+      "accepted_answers": [
+        "A stupid person or blockhead"
+      ],
+      "meaning": "A blockhead or foolish person.",
+      "explanation": "Though sounding like a trade term, 'jobbernowl' is an old insult meaning a thick-headed or foolish individual.",
+      "tenses": {
+        "Simple Present": "The cranky merchant calls his rival a stubborn jobbernowl.",
+        "Present Continuous": "He is acting like a complete jobbernowl during negotiations.",
+        "Present Perfect": "That reckless trader has proved himself a total jobbernowl.",
+        "Present Perfect Continuous": "Critics have been labeling the blunderer a jobbernowl all morning.",
+        "Simple Past": "The satirist labeled the corrupt official a foolish jobbernowl.",
+        "Past Continuous": "The angry vendor was muttering insults about the jobbernowl.",
+        "Past Perfect": "No one had realized what an utter jobbernowl he truly was.",
+        "Past Perfect Continuous": "People had been calling him a jobbernowl for weeks before he left.",
+        "Simple Future": "History will remember reckless speculators as mere jobbernowls.",
+        "Future Continuous": "Satirists will be portraying foolish managers as jobbernowls in the play.",
+        "Future Perfect": "By retirement, the lazy clerk will have earned the title of chief jobbernowl.",
+        "Future Perfect Continuous": "For years, onlookers will have been dismissing the rogue as a jobbernowl."
+      }
+    },
+    {
+      "id": 10,
+      "word": "univocal",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In philosophy and abstract reasoning, what does 'univocal' mean?",
+      "options": [
+        "Having only one possible meaning; unambiguous",
+        "Expressing multiple contradictory viewpoints simultaneously",
+        "Dependent on subjective cultural interpretation",
+        "Possessing a melodic, musical tone of voice"
+      ],
+      "correct_answer": "Having only one possible meaning; unambiguous",
+      "accepted_answers": [
+        "Having only one possible meaning; unambiguous"
+      ],
+      "meaning": "Having one clear, unambiguous meaning; leaving no room for confusion or multiple interpretations.",
+      "explanation": "A univocal term or statement has one exact, precise meaning across all contexts, preventing equivocation.",
+      "tenses": {
+        "Simple Present": "Philosophical definitions must remain strictly univocal.",
+        "Present Continuous": "The logician is arguing that the proposition is univocal.",
+        "Present Perfect": "Scholars have proven the logical axiom to be univocal.",
+        "Present Perfect Continuous": "The ethicist has been insisting on univocal terminology throughout the treatise.",
+        "Simple Past": "The ancient philosopher demanded a univocal answer.",
+        "Past Continuous": "The professor was explaining why the text was not univocal.",
+        "Past Perfect": "The theologians had established a univocal doctrine before the schism.",
+        "Past Perfect Continuous": "Logicians had been seeking univocal clarity for generations.",
+        "Simple Future": "The revised treaty will establish a univocal legal standard.",
+        "Future Continuous": "Jurists will be striving for univocal interpretations in upcoming cases.",
+        "Future Perfect": "By next term, the committee will have drafted univocal guidelines.",
+        "Future Perfect Continuous": "By then, theorists will have been defending univocal propositions for years."
+      }
+    }
+  ]
+}
