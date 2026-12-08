@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-08",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-12-08",
+  "questions": [
+    {
+      "id": 1,
+      "word": "Cantilever",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the architectural term 'cantilever' mean?",
+      "options": [
+        "A projecting beam supported only at one end",
+        "A decorative column used in classical facades",
+        "A vaulted ceiling structure in Gothic cathedrals",
+        "A sunken courtyard providing light to a basement"
+      ],
+      "correct_answer": "A projecting beam supported only at one end",
+      "accepted_answers": [
+        "A projecting beam supported only at one end"
+      ],
+      "meaning": "A rigid structural element that extends horizontally and is supported at only one fixed end.",
+      "explanation": "In architecture and engineering, a cantilever allows structures to project outwards without external bracing, famously used in modern house designs.",
+      "tenses": {
+        "Simple Present": "The architect designs a cantilever to extend the living room over the slope.",
+        "Present Continuous": "The builders are installing a steel cantilever for the new balcony.",
+        "Present Perfect": "The engineer has approved the cantilever design for the bridge.",
+        "Present Perfect Continuous": "The team has been testing the cantilever's weight capacity all morning.",
+        "Simple Past": "Frank Lloyd Wright used a dramatic cantilever in Fallingwater.",
+        "Past Continuous": "The workers were securing the cantilever when the wind picked up.",
+        "Past Perfect": "They had already built the cantilever before the inspection began.",
+        "Past Perfect Continuous": "The firm had been developing that cantilever concept for months.",
+        "Simple Future": "The contractor will construct a cantilever for the upper floor.",
+        "Future Continuous": "The crew will be installing the cantilever tomorrow afternoon.",
+        "Future Perfect": "By next week, the builders will have finished the cantilever structure.",
+        "Future Perfect Continuous": "By the project deadline, the team will have been engineering that cantilever for over a year."
+      }
+    },
+    {
+      "id": 2,
+      "word": "Junk",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the context of behavioral psychology and consumer habits, what does the tendency to hoard 'junk' or clutter often reveal about cognitive or emotional states?",
+      "options": [
+        "A profound sense of control and meticulous organization",
+        "An emotional attachment to objects reflecting difficulty with letting go",
+        "An acute form of professional hyperactivity",
+        "A disciplined approach to minimalist living"
+      ],
+      "correct_answer": "An emotional attachment to objects reflecting difficulty with letting go",
+      "accepted_answers": [
+        "An emotional attachment to objects reflecting difficulty with letting go"
+      ],
+      "meaning": "Useless or discarded items; in behavioral contexts, clutter that individuals find hard to discard due to emotional ties.",
+      "explanation": "Psychologically, accumulating unnecessary items often mirrors underlying anxiety, emotional attachment, or executive dysfunction.",
+      "tenses": {
+        "Simple Present": "He accumulates junk in his garage because he hates discarding things.",
+        "Present Continuous": "She is sorting through the old junk in her attic right now.",
+        "Present Perfect": "They have cleared out years of accumulated junk from the basement.",
+        "Present Perfect Continuous": "He has been collecting random junk for his art projects for decades.",
+        "Simple Past": "The therapist addressed the patient's habit of hoarding useless junk.",
+        "Past Continuous": "She was throwing away old junk when she found her childhood diary.",
+        "Past Perfect": "He had accumulated so much junk that he could barely park his car.",
+        "Past Perfect Continuous": "They had been storing unnecessary junk in the shed for years before cleaning it.",
+        "Simple Future": "The municipal cleanup crew will remove the discarded junk tomorrow.",
+        "Future Continuous": "He will be sorting through his junk drawer all afternoon.",
+        "Future Perfect": "By Sunday evening, she will have disposed of all the household junk.",
+        "Future Perfect Continuous": "By the time the move happens, they will have been packing useless junk for weeks."
+      }
+    },
+    {
+      "id": 3,
+      "word": "Urticaria",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which medical condition is commonly referred to as hives and characterized by itchy, raised red welts?",
+      "options": [
+        "Urticaria",
+        "Uveitis",
+        "Uremia",
+        "Ulceration"
+      ],
+      "correct_answer": "Urticaria",
+      "accepted_answers": [
+        "Urticaria"
+      ],
+      "meaning": "A skin rash triggered by a reaction to food, medicine, or other irritants, featuring pale red, raised, itchy bumps.",
+      "explanation": "Urticaria, known popularly as hives, occurs when histamine is released into the skin's blood vessels.",
+      "tenses": {
+        "Simple Present": "Allergic reactions frequently cause urticaria in sensitive individuals.",
+        "Present Continuous": "The patient is developing urticaria after taking the new medication.",
+        "Present Perfect": "She has experienced severe urticaria ever since eating shellfish.",
+        "Present Perfect Continuous": "He has been suffering from chronic urticaria for several months.",
+        "Simple Past": "The dermatologist diagnosed the sudden rash as acute urticaria.",
+        "Past Continuous": "Her skin was breaking out in urticaria while she was outdoors.",
+        "Past Perfect": "He had never suffered from urticaria prior to this allergic episode.",
+        "Past Perfect Continuous": "The child had been displaying signs of urticaria before the antihistamine took effect.",
+        "Simple Future": "Exposure to cold air will trigger urticaria for this patient.",
+        "Future Continuous": "The medical team will be monitoring her for any signs of recurring urticaria.",
+        "Future Perfect": "By tomorrow, the prescribed steroids will have cleared the urticaria entirely.",
+        "Future Perfect Continuous": "By next week, the specialist will have been treating her chronic urticaria for a full year."
+      }
+    },
+    {
+      "id": 4,
+      "word": "Exculpate",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Choose the word that is a synonym for 'exculpate' in a legal context.",
+      "options": [
+        "Vindicate",
+        "Inculpate",
+        "Prosecute",
+        "Litigate"
+      ],
+      "correct_answer": "Vindicate",
+      "accepted_answers": [
+        "Vindicate"
+      ],
+      "meaning": "To show or declare that someone is not guilty of wrongdoing.",
+      "explanation": "To exculpate someone is to clear them from alleged fault or guilt, much like vindicating or exonerating them.",
+      "tenses": {
+        "Simple Present": "New forensic evidence can exculpate wrongfully accused defendants.",
+        "Present Continuous": "The defense attorney is working to exculpate her client.",
+        "Present Perfect": "The DNA test has successfully exculpated the prisoner.",
+        "Present Perfect Continuous": "Lawyers have been trying to exculpate him for over five years.",
+        "Simple Past": "The judge exculpated the suspect after reviewing the security footage.",
+        "Past Continuous": "The commission was investigating ways to exculpate the whistleblowers.",
+        "Past Perfect": "They had exculpated the official before public pressure mounted.",
+        "Past Perfect Continuous": "The legal team had been fighting to exculpate him until the final verdict.",
+        "Simple Future": "This new witness testimony will exculpate the manager.",
+        "Future Continuous": "The investigators will be reviewing documents to exculpate the innocent party.",
+        "Future Perfect": "By the appeal hearing, the defense will have exculpated their client.",
+        "Future Perfect Continuous": "By next month, advocates will have been working to exculpate him for a decade."
+      }
+    },
+    {
+      "id": 5,
+      "word": "Monopsony",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In economic theory, what does a 'monopsony' describe?",
+      "options": [
+        "A market situation in which there is only one buyer for many sellers",
+        "A market controlled by a single powerful corporate supplier",
+        "An economic policy promoting free international trade",
+        "A trade agreement between two nations with equal tariffs"
+      ],
+      "correct_answer": "A market situation in which there is only one buyer for many sellers",
+      "accepted_answers": [
+        "A market situation in which there is only one buyer for many sellers"
+      ],
+      "meaning": "A market structure in which a single buyer substantially controls the market as the major purchaser of goods or services.",
+      "explanation": "Unlike a monopoly (one seller), a monopsony gives a single buyer immense bargaining power over suppliers, such as a single employer in a company town.",
+      "tenses": {
+        "Simple Present": "A monopsony gives the sole employer immense power over local wages.",
+        "Present Continuous": "Economists are analyzing how the merger creates a regional monopsony.",
+        "Present Perfect": "The corporate acquisition has created a stark monopsony in the labor market.",
+        "Present Perfect Continuous": "Regulators have been investigating the company's emerging monopsony power.",
+        "Simple Past": "The mining company exercised a strict monopsony over the isolated town.",
+        "Past Continuous": "Market analysts were debating the effects of the monopsony on supplier prices.",
+        "Past Perfect": "The industry had operated under a quiet monopsony for decades before intervention.",
+        "Past Perfect Continuous": "Economists had been warning about the growing monopsony for years.",
+        "Simple Future": "Such regulatory changes will prevent any single firm from forming a monopsony.",
+        "Future Continuous": "Experts will be monitoring whether the tech giant is establishing a monopsony.",
+        "Future Perfect": "By next year, the merger will have cemented a complete monopsony.",
+        "Future Perfect Continuous": "By the end of the decade, economists will have been studying that monopsony for twenty years."
+      }
+    },
+    {
+      "id": 6,
+      "word": "Accommodationism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What does the political and diplomatic term 'accommodationism' generally refer to?",
+      "options": [
+        "A policy of compromising or conciliating with an adversary to maintain peace",
+        "A strict military doctrine of total victory and unconditional surrender",
+        "An aggressive trade strategy focused on imposing steep import tariffs",
+        "A diplomatic strategy of complete isolation from foreign alliances"
+      ],
+      "correct_answer": "A policy of compromising or conciliating with an adversary to maintain peace",
+      "accepted_answers": [
+        "A policy of compromising or conciliating with an adversary to maintain peace"
+      ],
+      "meaning": "A policy or practice of compromising, yielding, or conciliating in order to avoid conflict.",
+      "explanation": "In diplomacy and leadership, accommodationism involves making concessions to an aggressive power in hopes of preserving stability.",
+      "tenses": {
+        "Simple Present": "Critics argue that accommodationism only emboldens aggressive regimes.",
+        "Present Continuous": "Historians are debating the merits of the prime minister's accommodationism.",
+        "Present Perfect": "The administration has abandoned its earlier policy of diplomatic accommodationism.",
+        "Present Perfect Continuous": " Scholars have been analyzing the failures of pre-war accommodationism for decades.",
+        "Simple Past": "The cabinet adopted a stance of accommodationism to prevent immediate war.",
+        "Past Continuous": "Diplomats were practicing quiet accommodationism behind closed doors.",
+        "Past Perfect": "They had pursued accommodationism before realizing negotiations were futile.",
+        "Past Perfect Continuous": "The government had been leaning toward accommodationism for months prior to the invasion.",
+        "Simple Future": "Future leaders will likely reject such weak accommodationism.",
+        "Future Continuous": "Political scientists will be evaluating the long-term impact of this accommodationism.",
+        "Future Perfect": "By the time talks conclude, historians will have labeled the strategy as pure accommodationism.",
+        "Future Perfect Continuous": "By next election cycle, analysts will have been debating his accommodationism for years."
+      }
+    },
+    {
+      "id": 7,
+      "word": "Truculence",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "How would you describe a person who exhibits constant 'truculence'?",
+      "options": [
+        "Aggressively defiant, fierce, and eager to fight",
+        "Excessively timid, shy, and soft-spoken",
+        "Deeply reflective, wise, and philosophical",
+        "Extremely cheerful, optimistic, and warm"
+      ],
+      "correct_answer": "Aggressively defiant, fierce, and eager to fight",
+      "accepted_answers": [
+        "Aggressively defiant, fierce, and eager to fight"
+      ],
+      "meaning": "A disposition or quality of being aggressively defiant, cruel, or hostile.",
+      "explanation": "Truculence describes a belligerent attitude or character trait marked by an aggressive readiness to quarrel or attack.",
+      "tenses": {
+        "Simple Present": "His natural truculence makes cooperative teamwork difficult.",
+        "Present Continuous": "The suspect is displaying unusual truculence during the interrogation.",
+        "Present Perfect": "Her constant truculence has alienated all of her colleagues.",
+        "Present Perfect Continuous": "He has been showing alarming truculence toward authority figures lately.",
+        "Simple Past": "The manager's truculence shocked the newly hired staff.",
+        "Past Continuous": "The protestor was demonstrating open truculence against the police officers.",
+        "Past Perfect": "Prior to attending anger management, his truculence had caused many problems.",
+        "Past Perfect Continuous": "The athlete had been exhibiting unprovoked truculence throughout the season.",
+        "Simple Future": "Such abrasive behavior and truculence will ruin his career.",
+        "Future Continuous": "He will be regretting his stubborn truculence once consequences arrive.",
+        "Future Perfect": "By the end of the meeting, his truculence will have alienated every board member.",
+        "Future Perfect Continuous": "By next month, he will have been displaying that hostile truculence for an entire year."
+      }
+    },
+    {
+      "id": 8,
+      "word": "Innuendo",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which rhetorical device relies on an oblique, indirect, or subtle suggestion, often with a derogatory or suggestive connotation?",
+      "options": [
+        "Innuendo",
+        "Invective",
+        "Hyperbole",
+        "Oxymoron"
+      ],
+      "correct_answer": "Innuendo",
+      "accepted_answers": [
+        "Innuendo"
+      ],
+      "meaning": "An allusive or oblique remark or hint, typically suggestive or disparaging.",
+      "explanation": "Innuendo is a powerful rhetorical tool in communication because it conveys a message without explicitly stating it, allowing the speaker deniability.",
+      "tenses": {
+        "Simple Present": "Political debates often rely on subtle innuendo rather than facts.",
+        "Present Continuous": "The columnist is spreading malicious innuendo about the candidate.",
+        "Present Perfect": "Her speech has used clever innuendo to discredit her rival.",
+        "Present Perfect Continuous": "The tabloid has been publishing dark innuendo for weeks.",
+        "Simple Past": "The speaker dropped a sharp innuendo during the press conference.",
+        "Past Continuous": "He was hinting at corruption through casual innuendo.",
+        "Past Perfect": "They had woven enough innuendo into the article to ruin his reputation.",
+        "Past Perfect Continuous": "Critics had been detecting political innuendo in the author's work for years.",
+        "Simple Future": "The upcoming satire will feature plenty of biting innuendo.",
+        "Future Continuous": "Comedians will be utilizing sharp innuendo to mock the politicians.",
+        "Future Perfect": "By the end of the campaign, opponents will have weaponized every possible innuendo.",
+        "Future Perfect Continuous": "By next season, the showrunners will have been using clever innuendo to keep fans guessing."
+      }
+    },
+    {
+      "id": 9,
+      "word": "Gentrification",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In socio-historical and cultural studies, what does 'gentrification' signify?",
+      "options": [
+        "The process of renovating urban neighborhoods to middle-class tastes, often displacing lower-income residents",
+        "The mass migration of rural populations into agrarian communes",
+        "The industrial decline and economic abandonment of inner-city districts",
+        "The preservation of ancient historical monuments by indigenous tribes"
+      ],
+      "correct_answer": "The process of renovating urban neighborhoods to middle-class tastes, often displacing lower-income residents",
+      "accepted_answers": [
+        "The process of renovating urban neighborhoods to middle-class tastes, often displacing lower-income residents"
+      ],
+      "meaning": "The transformation of working-class or vacant urban areas into more affluent residential and commercial districts.",
+      "explanation": "Gentrification reshapes city culture, architecture, and demographics, sparking intense debate over housing affordability and community displacement.",
+      "tenses": {
+        "Simple Present": "Rapid gentrification alters the cultural landscape of historic neighborhoods.",
+        "Present Continuous": "Urban neighborhoods are experiencing fast gentrification this decade.",
+        "Present Perfect": "The city has undergone massive gentrification over the past ten years.",
+        "Present Perfect Continuous": "Sociologists have been studying local gentrification patterns for a long time.",
+        "Simple Past": "The influx of tech companies accelerated gentrification across the downtown core.",
+        "Past Continuous": "Real estate developers were fueling gentrification while long-term residents protested.",
+        "Past Perfect": "By 2015, gentrification had completely transformed the old warehouse district.",
+        "Past Perfect Continuous": "Activists had been fighting against unchecked gentrification for years before the council listened.",
+        "Simple Future": "New transit lines will spur further gentrification in surrounding districts.",
+        "Future Continuous": "Urban planners will be monitoring how gentrification affects community displacement.",
+        "Future Perfect": "By the next census, gentrification will have completely reshaped the demographic makeup.",
+        "Future Perfect Continuous": "By 2030, researchers will have been analyzing this wave of gentrification for two decades."
+      }
+    },
+    {
+      "id": 10,
+      "word": "Hermeneutic",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In literary criticism and philosophy, what does the term 'hermeneutic' pertain to?",
+      "options": [
+        "The methodology and interpretation of text, especially scripture or literature",
+        "The physical preservation and binding of rare manuscripts",
+        "The strict rules of grammar and punctuation in poetry",
+        "The metrical structure and rhyming scheme of epic poems"
+      ],
+      "correct_answer": "The methodology and interpretation of text, especially scripture or literature",
+      "accepted_answers": [
+        "The methodology and interpretation of text, especially scripture or literature"
+      ],
+      "meaning": "Relating to the theory and methodology of interpretation, especially of literary texts or sacred scriptures.",
+      "explanation": "Hermeneutic inquiry explores how meaning is created, understood, and communicated across different cultural and historical contexts in art and literature.",
+      "tenses": {
+        "Simple Present": "A hermeneutic approach reveals hidden layers of meaning in classic literature.",
+        "Present Continuous": "The professor is applying a hermeneutic lens to postmodern poetry.",
+        "Present Perfect": "Literary critics have embraced a broader hermeneutic framework in recent decades.",
+        "Present Perfect Continuous": "Philosophers have been debating hermeneutic theory since the nineteenth century.",
+        "Simple Past": "The scholar adopted a radical hermeneutic strategy for reading the ancient texts.",
+        "Past Continuous": "Students were exploring hermeneutic principles during the seminar.",
+        "Past Perfect": "The researcher had established a solid hermeneutic foundation before writing her critique.",
+        "Past Perfect Continuous": "The academy had been developing new hermeneutic methods for years.",
+        "Simple Future": "The upcoming symposium will feature advanced hermeneutic discussions on art history.",
+        "Future Continuous": "Critics will be utilizing hermeneutic analysis to evaluate the new anthology.",
+        "Future Perfect": "By the end of the semester, the class will have mastered complex hermeneutic techniques.",
+        "Future Perfect Continuous": "By next year, the research group will have been studying hermeneutic philosophy for three years."
+      }
+    }
+  ]
+}
