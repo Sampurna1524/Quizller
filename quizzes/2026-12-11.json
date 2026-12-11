@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-11",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-12-11",
+  "questions": [
+    {
+      "id": 1,
+      "word": "Whistleblower",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which term describes an employee or person who reports illegal, unethical, or fraudulent activities occurring within an organization?",
+      "options": [
+        "Whistleblower",
+        "Warrantor",
+        "Witness",
+        "Ward"
+      ],
+      "correct_answer": "Whistleblower",
+      "accepted_answers": [
+        "Whistleblower"
+      ],
+      "meaning": "A person who informs on a person or organization engaged in illicit activity.",
+      "explanation": "A whistleblower plays a critical role in governance by exposing corporate or governmental misconduct.",
+      "tenses": {
+        "Simple Present": "The whistleblower reports corporate fraud to federal authorities.",
+        "Present Continuous": "The whistleblower is currently testifying before the congressional committee.",
+        "Present Perfect": "The whistleblower has revealed internal financial discrepancies.",
+        "Present Perfect Continuous": "The whistleblower has been cooperating with investigators for months.",
+        "Simple Past": "The whistleblower leaked confidential memos to the press last week.",
+        "Past Continuous": "The whistleblower was copying sensitive documents when security intervened.",
+        "Past Perfect": "The whistleblower had already resigned before the audit began.",
+        "Past Perfect Continuous": "The whistleblower had been warning management about risks for years.",
+        "Simple Future": "The whistleblower will testify in court tomorrow morning.",
+        "Future Continuous": "The whistleblower will be speaking under police protection next month.",
+        "Future Perfect": "The whistleblower will have secured full legal immunity by Friday.",
+        "Future Perfect Continuous": "The whistleblower will have been living in hiding for a full year by next December."
+      }
+    },
+    {
+      "id": 2,
+      "word": "Vaccination",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What biological procedure involves administering antigenic material to stimulate an individual's adaptive immunity to a specific pathogen?",
+      "options": [
+        "Ventilation",
+        "Vaccination",
+        "Vascularization",
+        "Vesiculation"
+      ],
+      "correct_answer": "Vaccination",
+      "accepted_answers": [
+        "Vaccination"
+      ],
+      "meaning": "The treatment of a subject with a vaccine to produce immunity against a disease.",
+      "explanation": "Vaccination is a foundational preventative measure in medicine and public health.",
+      "tenses": {
+        "Simple Present": "Vaccination prevents the widespread transmission of infectious diseases.",
+        "Present Continuous": "The clinic is administering mass vaccination across the district today.",
+        "Present Perfect": "Medical science has advanced significantly through modern vaccination.",
+        "Present Perfect Continuous": "Health officials have been promoting annual vaccination campaigns since autumn.",
+        "Simple Past": "The nation launched a nationwide vaccination drive last spring.",
+        "Past Continuous": "Nurses were administering vaccination doses when the power failed.",
+        "Past Perfect": "Most citizens had received their vaccination before the outbreak peaked.",
+        "Past Perfect Continuous": "Researchers had been studying the new vaccination formula for months before approval.",
+        "Simple Future": "The hospital will offer free vaccination clinics next month.",
+        "Future Continuous": "Public health teams will be distributing vaccination units throughout the weekend.",
+        "Future Perfect": "The city will have completed its vaccination rollout by the end of the year.",
+        "Future Perfect Continuous": "Clinics will have been dispensing vaccination treatments continuously for forty-eight hours by midnight."
+      }
+    },
+    {
+      "id": 3,
+      "word": "Kleptomania",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What psychological condition is characterized by an irresistible urge to steal items, typically items of little value rather than for personal financial gain?",
+      "options": [
+        "Pyromania",
+        "Kleptomania",
+        "Megalomania",
+        "Nymphomania"
+      ],
+      "correct_answer": "Kleptomania",
+      "accepted_answers": [
+        "Kleptomania"
+      ],
+      "meaning": "A recurrent mental urge to steal, independent of personal need or economic profit.",
+      "explanation": "Kleptomania is recognized in psychology as an impulse control disorder distinct from ordinary theft.",
+      "tenses": {
+        "Simple Present": "Kleptomania affects individuals regardless of their socioeconomic status.",
+        "Present Continuous": "The psychologist is treating a patient whose kleptomania has worsened.",
+        "Present Perfect": "Therapists have noted that kleptomania often stems from underlying emotional stress.",
+        "Present Perfect Continuous": "Researchers have been investigating the neurological roots of kleptomania for years.",
+        "Simple Past": "The counselor diagnosed the patient with kleptomania after the evaluation.",
+        "Past Continuous": "The therapist was discussing kleptomania symptoms during yesterday's seminar.",
+        "Past Perfect": "The psychologist had diagnosed kleptomania before recommending behavioral therapy.",
+        "Past Perfect Continuous": "The patient had been battling undiagnosed kleptomania since adolescence.",
+        "Simple Future": "Specialists will analyze the clinical aspects of kleptomania at the upcoming conference.",
+        "Future Continuous": "Doctors will be evaluating several patients for kleptomania next week.",
+        "Future Perfect": "Medical researchers will have mapped common patterns of kleptomania by next summer.",
+        "Future Perfect Continuous": "Clinicians will have been treating this form of kleptomania for decades by the time the study concludes."
+      }
+    },
+    {
+      "id": 4,
+      "word": "Imperturbable",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which adjective describes someone who remains extremely calm, cool, and collected, even in times of intense stress, crisis, or provocation?",
+      "options": [
+        "Imperturbable",
+        "Impulsive",
+        "Impetuous",
+        "Imperious"
+      ],
+      "correct_answer": "Imperturbable",
+      "accepted_answers": [
+        "Imperturbable"
+      ],
+      "meaning": "Unable to be upset or excited; calm.",
+      "explanation": "An imperturbable leader maintains total emotional equilibrium despite facing chaotic or hostile conditions.",
+      "tenses": {
+        "Simple Present": "The negotiator remains imperturbable during high-stakes diplomatic crises.",
+        "Present Continuous": "The diplomat is staying imperturbable while facing aggressive questioning.",
+        "Present Perfect": "The captain has proven imperturbable throughout every major storm.",
+        "Present Perfect Continuous": "The veteran commander has been remaining imperturbable despite constant setbacks.",
+        "Simple Past": "The CEO remained imperturbable when the market crashed yesterday.",
+        "Past Continuous": "The director was acting imperturbable while the staff panicked.",
+        "Past Perfect": "She had remained imperturbable until the final unexpected announcement.",
+        "Past Perfect Continuous": "He had been staying imperturbable throughout the exhausting negotiation process.",
+        "Simple Future": "The spokesperson will remain imperturbable during tomorrow's press briefing.",
+        "Future Continuous": "The judge will be staying imperturbable throughout the contentious trial.",
+        "Future Perfect": "The leader will have proven imperturbable by the time the crisis resolves.",
+        "Future Perfect Continuous": "She will have been maintaining an imperturbable demeanor for hours by the end of the summit."
+      }
+    },
+    {
+      "id": 5,
+      "word": "Subvention",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In economic and trade contexts, what term refers to a monetary grant or subsidy given by a government or organization to support an enterprise or activity?",
+      "options": [
+        "Surcharge",
+        "Subvention",
+        "Sanction",
+        "Surplus"
+      ],
+      "correct_answer": "Subvention",
+      "accepted_answers": [
+        "Subvention"
+      ],
+      "meaning": "A grant of money, typically from a government, to promote an institution or economic sector.",
+      "explanation": "A subvention acts as financial assistance designed to bolster strategic trade sectors or cultural institutions.",
+      "tenses": {
+        "Simple Present": "The government provides a regular subvention to local agricultural producers.",
+        "Present Continuous": "The ministry is allocating a special subvention to struggling export firms.",
+        "Present Perfect": "The council has granted a subvention for the new industrial trade park.",
+        "Present Perfect Continuous": "Economists have been debating the impact of state subvention policies for months.",
+        "Simple Past": "The state offered a crucial subvention to the shipping industry last year.",
+        "Past Continuous": "Lawmakers were discussing subvention options when the fiscal report arrived.",
+        "Past Perfect": "The company had received a massive subvention before expanding overseas.",
+        "Past Perfect Continuous": "The treasury had been issuing monthly subvention payments to farmers for years.",
+        "Simple Future": "The agency will deliver the annual subvention next month.",
+        "Future Continuous": "Financial officers will be auditing subvention funds throughout next week.",
+        "Future Perfect": "The state will have distributed every subvention allocation by fiscal year-end.",
+        "Future Perfect Continuous": "They will have been managing the industrial subvention program for a decade by next spring."
+      }
+    },
+    {
+      "id": 6,
+      "word": "Luminary",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the realms of literature, art, and cultural criticism, what is a 'luminary'?",
+      "options": [
+        "A mediocre technician who copies older styles",
+        "A person who inspires or influences others, often a prominent intellectual or artist",
+        "A harsh critic who disdains contemporary poetry",
+        "An obscure manuscript found in a dusty archive"
+      ],
+      "correct_answer": "A person who inspires or influences others, often a prominent intellectual or artist",
+      "accepted_answers": [
+        "A person who inspires or influences others, often a prominent intellectual or artist"
+      ],
+      "meaning": "A person who inspires or influences others, especially one prominent in a particular sphere.",
+      "explanation": "A literary luminary commands widespread respect and helps shape artistic movements through their work.",
+      "tenses": {
+        "Simple Present": "Every literary luminary attends the annual poetry symposium.",
+        "Present Continuous": "The artistic luminary is currently lecturing at the national museum.",
+        "Present Perfect": "That cultural luminary has shaped modern critical theory for decades.",
+        "Present Perfect Continuous": "Several literary luminaries have been debating the new aesthetic manifesto all morning.",
+        "Simple Past": "The renowned luminary delivered a brilliant keynote address last night.",
+        "Past Continuous": "The intellectual luminary was discussing avant-garde art when reporters approached.",
+        "Past Perfect": "The literary luminary had published his masterwork before the movement gained fame.",
+        "Past Perfect Continuous": "The aging luminary had been mentoring young writers for over forty years.",
+        "Simple Future": "A major literary luminary will headline the upcoming cultural festival.",
+        "Future Continuous": "The artistic luminary will be exhibiting new paintings throughout next month.",
+        "Future Perfect": "The esteemed luminary will have completed his memoirs by the end of the year.",
+        "Future Perfect Continuous": "The professor will have been serving as a cultural luminary in the academy for thirty years by next term."
+      }
+    },
+    {
+      "id": 7,
+      "word": "Tautology",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which rhetorical or communicative error involves saying the same thing twice in different words, redundant phrasing, or a statement that is true by logical necessity in all cases?",
+      "options": [
+        "Tautology",
+        "Troper",
+        "Terminology",
+        "Timbre"
+      ],
+      "correct_answer": "Tautology",
+      "accepted_answers": [
+        "Tautology"
+      ],
+      "meaning": "The saying of the same thing twice in different words, considered to be a fault of style.",
+      "explanation": "Phrases like 'free gift' or 'repeat it again' contain tautology because the modifier is already implicit in the main word.",
+      "tenses": {
+        "Simple Present": "A tautology weakens the clarity of a persuasive speech.",
+        "Present Continuous": "The professor is explaining why that phrase is a tautology.",
+        "Present Perfect": "The editor has removed every unnecessary tautology from the manuscript.",
+        "Present Perfect Continuous": "Grammarians have been warning writers against tautology for generations.",
+        "Simple Past": "The student accidentally included a tautology in her final essay.",
+        "Past Continuous": "The speaker was committing a tautology while the audience chuckled.",
+        "Past Perfect": "The critic had identified the tautology before publishing his book review.",
+        "Past Perfect Continuous": "The speechwriter had been employing that same tautology throughout his career.",
+        "Simple Future": "The instructor will highlight examples of tautology in tomorrow's lecture.",
+        "Future Continuous": "Students will be analyzing various forms of tautology during the rhetoric workshop.",
+        "Future Perfect": "The copyeditor will have eliminated every tautology by the final draft.",
+        "Future Perfect Continuous": "The linguist will have been studying rhetorical tautology for twenty years by next autumn."
+      }
+    },
+    {
+      "id": 8,
+      "word": "Cryogenic",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the context of physical science and natural phenomena, what does the term 'cryogenic' relate to?",
+      "options": [
+        "Extremely high pressures found in Earth's mantle",
+        "Extremely low temperatures and the production of such conditions",
+        "The chemical kinetics of combustion reactions",
+        "Radioactive decay rates in heavy isotopes"
+      ],
+      "correct_answer": "Extremely low temperatures and the production of such conditions",
+      "accepted_answers": [
+        "Extremely low temperatures and the production of such conditions"
+      ],
+      "meaning": "Relating to the branch of physics that deals with the production and effects of very low temperatures.",
+      "explanation": "Cryogenic technology is utilized in rocket propulsion, superconductivity, and biological sample preservation.",
+      "tenses": {
+        "Simple Present": "Cryogenic research requires specialized insulated containment vessels.",
+        "Present Continuous": "The laboratory is testing cryogenic materials under extreme pressure.",
+        "Present Perfect": "Engineers have developed advanced cryogenic cooling systems for space missions.",
+        "Present Perfect Continuous": "Physicists have been exploring cryogenic phenomena for over a century.",
+        "Simple Past": "The team performed cryogenic freezing experiments in the laboratory yesterday.",
+        "Past Continuous": "Technicians were monitoring cryogenic valves when the system pressurized.",
+        "Past Perfect": "The scientists had achieved cryogenic temperatures before adding the superconductor.",
+        "Past Perfect Continuous": "The facility had been maintaining cryogenic conditions for three days straight.",
+        "Simple Future": "The aerospace institute will launch a new cryogenic fuel rocket next year.",
+        "Future Continuous": "Researchers will be testing cryogenic containment units throughout the night.",
+        "Future Perfect": "The lab will have perfected the cryogenic storage process by next month.",
+        "Future Perfect Continuous": "Engineers will have been running cryogenic tests continuously for a week by Friday."
+      }
+    },
+    {
+      "id": 9,
+      "word": "Joinery",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In architecture, craft, and traditional woodworking, what is 'joinery'?",
+      "options": [
+        "The art or trade of connecting pieces of wood together without necessarily using nails",
+        "The architectural blueprint used for framing foundations",
+        "The decorative plasterwork applied to ceilings",
+        "The process of casting molten bronze into intricate molds"
+      ],
+      "correct_answer": "The art or trade of connecting pieces of wood together without necessarily using nails",
+      "accepted_answers": [
+        "The art or trade of connecting pieces of wood together without necessarily using nails"
+      ],
+      "meaning": "The wooden components of a building, such as stairs, doors, and shutters, or the craft of combining pieces of timber.",
+      "explanation": "Expert joinery employs interlocking joints like mortise and tenon to create durable furniture and architectural woodwork.",
+      "tenses": {
+        "Simple Present": "Fine joinery requires immense precision and patience.",
+        "Present Continuous": "The master craftsman is cutting precise joinery for the antique cabinet.",
+        "Present Perfect": "The carpenter has mastered traditional Japanese timber joinery.",
+        "Present Perfect Continuous": "The artisan has been practicing intricate joinery techniques for decades.",
+        "Simple Past": "The cabinetmaker finished the complex joinery last week.",
+        "Past Continuous": "The apprentice was shaping the joinery when the tool broke.",
+        "Past Perfect": "The builder had completed the structural joinery before painting the trim.",
+        "Past Perfect Continuous": "The craftsman had been perfecting his joinery skills for years before opening his shop.",
+        "Simple Future": "The carpenter will construct the custom joinery for the library tomorrow.",
+        "Future Continuous": "The woodworking team will be assembling the timber joinery throughout the week.",
+        "Future Perfect": "The artisan will have finished all the intricate joinery by the exhibition date.",
+        "Future Perfect Continuous": "He will have been crafting fine wooden joinery for forty years by next November."
+      }
+    },
+    {
+      "id": 10,
+      "word": "Feudalism",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In European history, culture, and societal evolution, what term defines the dominant social system in medieval Europe, in which nobility held lands from the Crown in exchange for military service, and vassals were tenants of the nobles?",
+      "options": [
+        "Feudalism",
+        "Federalism",
+        "Fascism",
+        "Fatalism"
+      ],
+      "correct_answer": "Feudalism",
+      "accepted_answers": [
+        "Feudalism"
+      ],
+      "meaning": "The legal and social system in medieval Europe in which vassals held land from lords in exchange for military service and loyalty.",
+      "explanation": "Feudalism structured medieval European society around hierarchical relationships of obligation, land tenure, and protection.",
+      "tenses": {
+        "Simple Present": "Feudalism defines the sociopolitical structure of medieval Europe in many history textbooks.",
+        "Present Continuous": "Historians are debating how thoroughly feudalism governed regional economies.",
+        "Present Perfect": "Scholars have reevaluated the traditional narrative of European feudalism.",
+        "Present Perfect Continuous": "Researchers have been studying the decline of feudalism across various kingdoms for decades.",
+        "Simple Past": "European feudalism dominated agrarian societies throughout the Middle Ages.",
+        "Past Continuous": "Historians were discussing the nuances of feudalism during the academic symposium.",
+        "Past Perfect": "The rise of centralized monarchies had dismantled feudalism by the early modern era.",
+        "Past Perfect Continuous": "Societies had been transitioning away from feudalism for centuries before the industrial revolution.",
+        "Simple Future": "Professors will lecture on the economics of feudalism next semester.",
+        "Future Continuous": "Historians will be examining medieval feudalism at the upcoming international conference.",
+        "Future Perfect": "Researchers will have mapped out all regional variations of feudalism by the project's end.",
+        "Future Perfect Continuous": "Academia will have been debating the exact definition of feudalism for over a century by the next major symposium."
+      }
+    }
+  ]
+}
