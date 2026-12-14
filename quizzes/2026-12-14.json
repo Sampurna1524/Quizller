@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-14",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-12-14",
+  "questions": [
+    {
+      "id": 1,
+      "word": "niche",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the economic term 'niche'?",
+      "options": [
+        "A specialized segment of a market focused on a specific product or customer base",
+        "A sudden and catastrophic drop in stock market valuations",
+        "A government subsidy granted to struggling export companies",
+        "An agreement between two nations to eliminate tariffs entirely"
+      ],
+      "correct_answer": "A specialized segment of a market focused on a specific product or customer base",
+      "accepted_answers": [
+        "A specialized segment of a market focused on a specific product or customer base"
+      ],
+      "meaning": "A specialized segment of the market for a particular kind of product or service.",
+      "explanation": "A market niche allows smaller companies to focus on a defined customer group rather than competing directly with large industry giants.",
+      "tenses": {
+        "Simple Present": "Her company carves out a profitable niche in the tech industry.",
+        "Present Continuous": "They are carving out a unique niche for organic pet products.",
+        "Present Perfect": "The startup has carved out a strong niche in renewable energy.",
+        "Present Perfect Continuous": "The firm has been carving out a specialized niche for three years.",
+        "Simple Past": "The entrepreneur carved out an impressive market niche last year.",
+        "Past Continuous": "They were carving out a new niche while the market shifted.",
+        "Past Perfect": "She had carved out a stable niche before the downturn hit.",
+        "Past Perfect Continuous": "They had been carving out that niche long before competitors noticed.",
+        "Simple Future": "The business will carve out a new niche in the digital sector.",
+        "Future Continuous": "They will be carving out a niche in Asian markets next quarter.",
+        "Future Perfect": "The company will have carved out a dominant niche by next year.",
+        "Future Perfect Continuous": "By then, they will have been carving out that niche for five years."
+      }
+    },
+    {
+      "id": 2,
+      "word": "venal",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the word 'venal' mean in the context of personal character and attitude?",
+      "options": [
+        "Showing a willingness to be bribed or corrupted for personal gain",
+        "Excessively fearful and lacking courage in difficult situations",
+        "Extremely enthusiastic and eager about new adventures",
+        "Deeply remorseful and seeking redemption for past mistakes"
+      ],
+      "correct_answer": "Showing a willingness to be bribed or corrupted for personal gain",
+      "accepted_answers": [
+        "Showing a willingness to be bribed or corrupted for personal gain"
+      ],
+      "meaning": "Showing or motivated by susceptibility to bribery; corrupt.",
+      "explanation": "A venal official can be easily bought off, making this term describe corrupt and mercenary behavior.",
+      "tenses": {
+        "Simple Present": "He is venal and accepts bribes without hesitation.",
+        "Present Continuous": "The detective is proving to be venal in this investigation.",
+        "Present Perfect": "The politician has proven venal throughout his career.",
+        "Present Perfect Continuous": "Critics have been calling the administration venal for months.",
+        "Simple Past": "The magistrate was venal and sold court rulings.",
+        "Past Continuous": "The official was acting in a venal manner during the contract talks.",
+        "Past Perfect": "Everyone realized the bureaucrat had been venal for years.",
+        "Past Perfect Continuous": "They had been suspecting the manager was venal before the audit.",
+        "Simple Future": "No one will trust leaders who are venal.",
+        "Future Continuous": "Historians will be debating how venal the regime truly was.",
+        "Future Perfect": "By the end of the trial, his venal actions will have been exposed.",
+        "Future Perfect Continuous": "They will have been exposing venal officials for a decade by next year."
+      }
+    },
+    {
+      "id": 3,
+      "word": "emissary",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Choose the best synonym for 'emissary' in the context of diplomacy.",
+      "options": [
+        "A diplomatic representative sent on a special mission",
+        "A military commander stationed at a border outpost",
+        "A neutral mediator who arbitrates border disputes",
+        "A spy gathering intelligence behind enemy lines"
+      ],
+      "correct_answer": "A diplomatic representative sent on a special mission",
+      "accepted_answers": [
+        "A diplomatic representative sent on a special mission"
+      ],
+      "meaning": "A person sent on a special mission, usually as a diplomatic representative.",
+      "explanation": "An emissary acts as an official messenger or representative between conflicting or negotiating parties.",
+      "tenses": {
+        "Simple Present": "The king sends an emissary to negotiate peace.",
+        "Present Continuous": "The government is dispatching an emissary to the neighboring state.",
+        "Present Perfect": "The president has appointed a special emissary.",
+        "Present Perfect Continuous": "Diplomats have been sending emissaries back and forth all week.",
+        "Simple Past": "The queen dispatched an emissary to the summit.",
+        "Past Continuous": "An emissary was traveling through dangerous territory.",
+        "Past Perfect": "The council had sent an emissary before the truce collapsed.",
+        "Past Perfect Continuous": "They had been employing emissaries for months to ease tensions.",
+        "Simple Future": "The alliance will send an emissary tomorrow.",
+        "Future Continuous": "An emissary will be meeting with foreign ministers next week.",
+        "Future Perfect": "The emissary will have delivered the terms by noon.",
+        "Future Perfect Continuous": "By next month, the emissary will have been serving in that role for a year."
+      }
+    },
+    {
+      "id": 4,
+      "word": "indemnity",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In legal and governance terminology, what does 'indemnity' refer to?",
+      "options": [
+        "Security or protection against a loss or financial liability",
+        "The complete abolition of an outdated statute or law",
+        "A formal judicial reprimand issued to a dishonest lawyer",
+        "The power of a magistrate to overrule a jury verdict"
+      ],
+      "correct_answer": "Security or protection against a loss or financial liability",
+      "accepted_answers": [
+        "Security or protection against a loss or financial liability"
+      ],
+      "meaning": "Protection or security against damage or loss, especially an exemption from legal responsibility.",
+      "explanation": "Indemnity agreements protect parties from bearing the financial consequences of certain legal liabilities or damages.",
+      "tenses": {
+        "Simple Present": "The contract provides full indemnity against copyright claims.",
+        "Present Continuous": "The insurance firm is offering indemnity to the shipping company.",
+        "Present Perfect": "The board has secured indemnity for its executive officers.",
+        "Present Perfect Continuous": "Lawyers have been negotiating indemnity clauses all afternoon.",
+        "Simple Past": "The government granted indemnity to the whistleblowers.",
+        "Past Continuous": "The corporation was seeking indemnity while facing lawsuits.",
+        "Past Perfect": "They had signed the indemnity agreement prior to the merger.",
+        "Past Perfect Continuous": "The legal team had been drafting indemnity terms for weeks.",
+        "Simple Future": "The policy will guarantee indemnity for accidental damages.",
+        "Future Continuous": "The insurer will be providing indemnity throughout the project.",
+        "Future Perfect": "The agency will have secured full indemnity by next month.",
+        "Future Perfect Continuous": "By next year, they will have been maintaining indemnity coverage for a decade."
+      }
+    },
+    {
+      "id": 5,
+      "word": "carcinoma",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What is a 'carcinoma' in the field of medicine and oncology?",
+      "options": [
+        "A malignant tumor that originates in epithelial tissue",
+        "A genetic blood disorder affecting hemoglobin production",
+        "An acute inflammation of the lining of the heart",
+        "A degenerative neurological disease causing memory loss"
+      ],
+      "correct_answer": "A malignant tumor that originates in epithelial tissue",
+      "accepted_answers": [
+        "A malignant tumor that originates in epithelial tissue"
+      ],
+      "meaning": "A cancer arising in the epithelial tissue of the skin or of the lining of the internal organs.",
+      "explanation": "Carcinomas represent the most common type of human cancer, forming in the tissues that line organs and cover body surfaces.",
+      "tenses": {
+        "Simple Present": "A carcinoma develops from epithelial cells.",
+        "Present Continuous": "The pathologist is examining the carcinoma under a microscope.",
+        "Present Perfect": "Doctors have diagnosed a localized carcinoma.",
+        "Present Perfect Continuous": "Researchers have been studying this type of carcinoma for years.",
+        "Simple Past": "The surgeon successfully removed the carcinoma.",
+        "Past Continuous": "The oncologist was treating the patient's carcinoma last winter.",
+        "Past Perfect": "The carcinoma had spread before it was detected.",
+        "Past Perfect Continuous": "The tumor had been developing as a carcinoma undetected for months.",
+        "Simple Future": "Advanced scans will detect any remaining carcinoma.",
+        "Future Continuous": "Specialists will be monitoring the carcinoma during follow-up visits.",
+        "Future Perfect": "The treatment will have eliminated the carcinoma by summer.",
+        "Future Perfect Continuous": "By next year, doctors will have been tracking the patient's recovery from carcinoma for two years."
+      }
+    },
+    {
+      "id": 6,
+      "word": "fable",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which literary definition best describes a traditional 'fable'?",
+      "options": [
+        "A short fictional story, typically featuring animals, that conveys a moral lesson",
+        "A lengthy epic poem recounting the heroic deeds of ancient mythological gods",
+        "A dramatic stage play focused on the tragic downfall of a noble hero",
+        "A realistic historical account documenting political events of an era"
+      ],
+      "correct_answer": "A short fictional story, typically featuring animals, that conveys a moral lesson",
+      "accepted_answers": [
+        "A short fictional story, typically featuring animals, that conveys a moral lesson"
+      ],
+      "meaning": "A short story, typically with animals as characters, conveying a moral.",
+      "explanation": "Fables like Aesop's tales use anthropomorphic characters to teach practical life lessons and moral truths.",
+      "tenses": {
+        "Simple Present": "Every fable teaches a timeless moral lesson.",
+        "Present Continuous": "The professor is reading a classic fable to the class.",
+        "Present Perfect": "Children have enjoyed this famous fable for generations.",
+        "Present Perfect Continuous": "Scholars have been analyzing the symbolism in the fable all semester.",
+        "Simple Past": "Aesop wrote many an entertaining fable.",
+        "Past Continuous": "The storyteller was reciting a fable when the children interrupted.",
+        "Past Perfect": "She had read every fable in the book before bedtime.",
+        "Past Perfect Continuous": "The author had been composing a modern fable for months.",
+        "Simple Future": "The teacher will assign a fable next week.",
+        "Future Continuous": "Students will be discussing the fable during tomorrow's seminar.",
+        "Future Perfect": "The publisher will have released the illustrated fable by winter.",
+        "Future Perfect Continuous": "By graduation, she will have been studying classic fables for four years."
+      }
+    },
+    {
+      "id": 7,
+      "word": "diurnal",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What does the natural science term 'diurnal' mean?",
+      "options": [
+        "Active primarily during daylight hours",
+        "Occurring once every hundred years",
+        "Existing exclusively in deep ocean trenches",
+        "Reproducing only during the spring equinox"
+      ],
+      "correct_answer": "Active primarily during daylight hours",
+      "accepted_answers": [
+        "Active primarily during daylight hours"
+      ],
+      "meaning": "Of or during the day; active during the day rather than at night.",
+      "explanation": "Diurnal animals, such as humans and most birds, conduct their activities during daylight, contrasting with nocturnal creatures.",
+      "tenses": {
+        "Simple Present": "Most songbirds are diurnal creatures.",
+        "Present Continuous": "The wildlife biologist is observing diurnal feeding habits.",
+        "Present Perfect": "Researchers have documented diurnal patterns in the primate troop.",
+        "Present Perfect Continuous": "Scientists have been tracking diurnal behaviors for a decade.",
+        "Simple Past": "The expedition noted several diurnal species in the valley.",
+        "Past Continuous": "The team was recording diurnal activity when the storm broke.",
+        "Past Perfect": "They had identified the diurnal habits of the lizard prior to tagging.",
+        "Past Perfect Continuous": "Observers had been studying diurnal cycles for months.",
+        "Simple Future": "The survey will record diurnal wildlife movements tomorrow.",
+        "Future Continuous": "Researchers will be monitoring diurnal rhythms in the field.",
+        "Future Perfect": "By sunset, the team will have completed the diurnal observation.",
+        "Future Perfect Continuous": "By next month, scientists will have been studying these diurnal patterns for a full year."
+      }
+    },
+    {
+      "id": 8,
+      "word": "gantry",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In architecture, engineering, and technology, what is a 'gantry'?",
+      "options": [
+        "A bridge-like overhead structure supporting equipment, a crane, or a rocket",
+        "A specialized masonry tool used for carving ornate stone arches",
+        "A foundational concrete slab designed to prevent seismic shifting",
+        "A mechanical fastener utilized in heavy timber joinery"
+      ],
+      "correct_answer": "A bridge-like overhead structure supporting equipment, a crane, or a rocket",
+      "accepted_answers": [
+        "A bridge-like overhead structure supporting equipment, a crane, or a rocket"
+      ],
+      "meaning": "A bridging framework supporting a crane or other heavy equipment, typically moving on tracks.",
+      "explanation": "Gantries are vital engineering structures seen in shipyards, rocket launchpads, and industrial workshops to support heavy loads.",
+      "tenses": {
+        "Simple Present": "The heavy-duty gantry moves across the shipyard rails.",
+        "Present Continuous": "Engineers are inspecting the launchpad gantry right now.",
+        "Present Perfect": "The construction crew has erected a large steel gantry.",
+        "Present Perfect Continuous": "Workers have been repairing the gantry crane all week.",
+        "Simple Past": "The technicians built a temporary gantry for the rocket launch.",
+        "Past Continuous": "The crane was operating from the overhead gantry.",
+        "Past Perfect": "They had dismantled the gantry before the storm arrived.",
+        "Past Perfect Continuous": "Workers had been assembling the gantry for three days.",
+        "Simple Future": "The port will install a new container gantry next month.",
+        "Future Continuous": "Technicians will be servicing the gantry throughout the weekend.",
+        "Future Perfect": "The crew will have completed the gantry installation by Friday.",
+        "Future Perfect Continuous": "By next year, the factory will have been operating that gantry for a decade."
+      }
+    },
+    {
+      "id": 9,
+      "word": "apriorism",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In philosophy and abstract reasoning, what does 'apriorism' signify?",
+      "options": [
+        "The practice of basing arguments on deductive reasoning and self-evident propositions independent of experience",
+        "The philosophical belief that all knowledge is derived exclusively from sensory perception and empirical testing",
+        "The assumption that physical reality is entirely an illusion created by consciousness",
+        "The method of determining ethical truths strictly through historical analysis"
+      ],
+      "correct_answer": "The practice of basing arguments on deductive reasoning and self-evident propositions independent of experience",
+      "accepted_answers": [
+        "The practice of basing arguments on deductive reasoning and self-evident propositions independent of experience"
+      ],
+      "meaning": "Deductive reasoning from a priori principles; reliance on reasoning without empirical observation.",
+      "explanation": "Apriorism builds philosophical systems on theoretical axioms and logic rather than observational data.",
+      "tenses": {
+        "Simple Present": "His philosophical argument relies heavily on apriorism.",
+        "Present Continuous": "The professor is lecturing on the flaws of strict apriorism.",
+        "Present Perfect": "Epistemologists have debated apriorism for centuries.",
+        "Present Perfect Continuous": "Scholars have been reevaluating apriorism in modern logic.",
+        "Simple Past": "The philosopher defended apriorism against empiricist critics.",
+        "Past Continuous": "He was advocating for apriorism during the academic debate.",
+        "Past Perfect": "Kant had revolutionized apriorism prior to the nineteenth century.",
+        "Past Perfect Continuous": "Philosophers had been discussing apriorism long before modern science.",
+        "Simple Future": "The upcoming seminar will explore apriorism in epistemology.",
+        "Future Continuous": "Academics will be debating apriorism at the conference.",
+        "Future Perfect": "The essay will have dissected apriorism thoroughly by tomorrow.",
+        "Future Perfect Continuous": "By graduation, she will have been studying apriorism for three years."
+      }
+    },
+    {
+      "id": 10,
+      "word": "reification",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In philosophy and abstract reasoning, what does the term 'reification' primarily refer to?",
+      "options": [
+        "The error of treating an abstract concept as if it were a concrete, physical entity",
+        "The process of simplifying a complex mathematical formula into basic arithmetic",
+        "The complete rejection of objective truth in favor of subjective perception",
+        "The systematic classification of living organisms into hierarchical categories"
+      ],
+      "correct_answer": "The error of treating an abstract concept as if it were a concrete, physical entity",
+      "accepted_answers": [
+        "The error of treating an abstract concept as if it were a concrete, physical entity"
+      ],
+      "meaning": "The mental act of treating an abstraction or ideal as a material thing or concrete reality.",
+      "explanation": "Reification, often discussed in philosophy and sociology, occurs when people mistake intangible constructs, such as 'justice' or 'society,' for concrete physical objects.",
+      "tenses": {
+        "Simple Present": "Philosophers often warn against the reification of abstract ideas.",
+        "Present Continuous": "The scholar is currently examining the reification of cultural norms in modern media.",
+        "Present Perfect": "Critics have highlighted the reification of market values in contemporary ethics.",
+        "Present Perfect Continuous": "Intellectuals have been discussing the reification of human relationships for decades.",
+        "Simple Past": "The essay analyzed the reification of political ideologies during the twentieth century.",
+        "Past Continuous": "The professor was explaining the reification of mental states when the bell rang.",
+        "Past Perfect": "By the time the seminar started, the researchers had already debated the reification of social constructs.",
+        "Past Perfect Continuous": "They had been studying the reification of economic theories before publishing their findings.",
+        "Simple Future": "The upcoming lecture will address the reification of scientific models.",
+        "Future Continuous": "Next semester, the department will be exploring the reification of abstract concepts in metaphysics.",
+        "Future Perfect": "By graduation, the students will have mastered the concept of reification.",
+        "Future Perfect Continuous": "By next year, the research team will have been investigating the reification of digital identities for five years."
+      }
+    }
+  ]
+}
