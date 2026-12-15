@@ -22,7 +22,27 @@ from build_and_send_quiz import (
 )
 
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
-FALLBACK_MODELS = ("gemini-3.5-flash-lite", "gemini-3.8-flash")
+FALLBACK_MODELS = (
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-3.5-flash",
+    "gemini-3.8-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+)
+MAX_RETRY_ROUNDS = 4
+ROUND_BACKOFF_SECONDS = (20, 45, 75)
+EXCLUDED_MODEL_TOKENS = (
+    "embedding",
+    "imagen",
+    "veo",
+    "tts",
+    "audio",
+    "robotics",
+    "computer-use",
+    "deep-research",
+    "aqa",
+)
 
 QUIZ_BLUEPRINT: tuple[tuple[str, str, str], ...] = (
     # 10 Vocabulary MCQs (with 12 tenses)
@@ -290,6 +310,21 @@ Strict requirements:
 """.strip()
 
 
+class GeminiAPIError(RuntimeError):
+    """Structured error from the Gemini REST API with optional HTTP status code."""
+
+    def __init__(self, message: str, status_code: int | None = None) -> None:
+        super().__init__(message)
+        self.status_code = status_code
+
+
+def is_transient_error(exc: Exception) -> bool:
+    """Return True for capacity, rate-limit, server, or network errors worth retrying."""
+    if isinstance(exc, GeminiAPIError):
+        return exc.status_code in (None, 408, 429, 500, 502, 503, 504)
+    return isinstance(exc, (urllib.error.URLError, TimeoutError, OSError))
+
+
 def call_gemini(prompt: str, api_key: str, model: str) -> dict:
     """Call Gemini generateContent REST API and parse the JSON response."""
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -314,16 +349,53 @@ def call_gemini(prompt: str, api_key: str, model: str) -> dict:
             body = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         err_text = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Gemini API HTTP {exc.code}: {err_text}") from exc
+        raise GeminiAPIError(f"Gemini API HTTP {exc.code}: {err_text}", status_code=exc.code) from exc
 
     candidates = body.get("candidates") or []
     if not candidates:
-        raise RuntimeError(f"Gemini API returned no candidates: {body}")
+        raise GeminiAPIError(f"Gemini API returned no candidates: {body}")
     parts = candidates[0].get("content", {}).get("parts") or []
     text = "".join(p.get("text", "") for p in parts).strip()
     if text.startswith("```"):
         text = text.strip("`").removeprefix("json").strip()
     return json.loads(text)
+
+
+def discover_gemini_models(api_key: str) -> list[str]:
+    """Query Gemini /v1beta/models to find available text generation models as fallbacks."""
+    url = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=100"
+    req = urllib.request.Request(url, headers={"x-goog-api-key": api_key}, method="GET")
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+    except Exception as exc:
+        print(f"Could not list Gemini models for dynamic fallback: {exc}")
+        return []
+
+    discovered: list[str] = []
+    for entry in body.get("models") or []:
+        name = str(entry.get("name", "")).removeprefix("models/").strip()
+        methods = entry.get("supportedGenerationMethods") or []
+        lower = name.lower()
+        if not lower.startswith("gemini-") or "generateContent" not in methods:
+            continue
+        if any(tok in lower for tok in EXCLUDED_MODEL_TOKENS):
+            continue
+        discovered.append(name)
+
+    def _priority(model_name: str) -> tuple[int, str]:
+        low = model_name.lower()
+        if "flash-lite" in low:
+            tier = 0
+        elif "flash" in low:
+            tier = 1
+        elif "pro" in low:
+            tier = 2
+        else:
+            tier = 3
+        return (tier, low)
+
+    return sorted(discovered, key=_priority)
 
 
 def absorb_valid_questions(
@@ -451,79 +523,115 @@ def main() -> None:
     banned_history = used["words"][-400:] + used["idioms"][-100:] + used["errors"][-100:]
     seen_items = {w.lower() for group in used.values() for w in group}
     collected_by_slot: dict[int, dict] = {}
-    models_to_try = [args.model] + [m for m in FALLBACK_MODELS if m != args.model]
+    active_models = [args.model] + [m for m in FALLBACK_MODELS if m != args.model]
+    attempted_models: list[str] = list(active_models)
+    discovered_extra = False
 
     vocab_feedback: str | None = None
     practice_feedback: str | None = None
     last_err: Exception | None = None
     total_slots = len(QUIZ_BLUEPRINT)
 
-    for model_name in models_to_try:
-        transient_errors = 0
-        for attempt in range(1, 6):
-            missing_vocab = [
-                i for i, spec in enumerate(QUIZ_BLUEPRINT)
-                if i not in collected_by_slot and spec[0] == "vocabulary"
-            ]
-            missing_practice = [
-                i for i, spec in enumerate(QUIZ_BLUEPRINT)
-                if i not in collected_by_slot and spec[0] != "vocabulary"
-            ]
-            if not missing_vocab and not missing_practice:
+    for round_idx in range(1, MAX_RETRY_ROUNDS + 1):
+        model_idx = 0
+        while model_idx < len(active_models):
+            model_name = active_models[model_idx]
+            transient_errors = 0
+            for attempt in range(1, 6):
+                missing_vocab = [
+                    i for i, spec in enumerate(QUIZ_BLUEPRINT)
+                    if i not in collected_by_slot and spec[0] == "vocabulary"
+                ]
+                missing_practice = [
+                    i for i, spec in enumerate(QUIZ_BLUEPRINT)
+                    if i not in collected_by_slot and spec[0] != "vocabulary"
+                ]
+                if not missing_vocab and not missing_practice:
+                    break
+
+                try:
+                    if missing_vocab:
+                        vocab_feedback, _ = _generate_batch(
+                            quiz_date,
+                            missing_vocab,
+                            is_vocab=True,
+                            collected_by_slot=collected_by_slot,
+                            seen_items=seen_items,
+                            banned_history=banned_history,
+                            api_key=api_key,
+                            model_name=model_name,
+                            feedback=vocab_feedback,
+                        )
+                    if missing_practice:
+                        practice_feedback, _ = _generate_batch(
+                            quiz_date,
+                            missing_practice,
+                            is_vocab=False,
+                            collected_by_slot=collected_by_slot,
+                            seen_items=seen_items,
+                            banned_history=banned_history,
+                            api_key=api_key,
+                            model_name=model_name,
+                            feedback=practice_feedback,
+                        )
+
+                    if len(collected_by_slot) == total_slots:
+                        break
+                    transient_errors = 0
+                    print(
+                        f"Progress {len(collected_by_slot)}/{total_slots} after round {round_idx} attempt {attempt}. "
+                        f"Vocab note: {vocab_feedback or 'ok'}; Practice note: {practice_feedback or 'ok'}"
+                    )
+                except (ValueError, json.JSONDecodeError) as exc:
+                    last_err = exc
+                    msg = f"Previous JSON output was invalid: {exc}"
+                    vocab_feedback = msg
+                    practice_feedback = msg
+                    print(msg)
+                except Exception as exc:
+                    last_err = exc
+                    if isinstance(exc, GeminiAPIError) and exc.status_code in (400, 404):
+                        print(f"Model '{model_name}' unsupported or unavailable (HTTP {exc.status_code}); skipping it.")
+                        active_models.pop(model_idx)
+                        model_idx -= 1
+                        break
+                    if not is_transient_error(exc):
+                        raise
+                    transient_errors += 1
+                    print(f"Model '{model_name}' round {round_idx} attempt {attempt} transient error: {exc}")
+                    if transient_errors >= 2:
+                        break
+                    time.sleep(3 + random.uniform(0, 2))
+
+            if len(collected_by_slot) == total_slots:
                 break
-
-            try:
-                if missing_vocab:
-                    vocab_feedback, _ = _generate_batch(
-                        quiz_date,
-                        missing_vocab,
-                        is_vocab=True,
-                        collected_by_slot=collected_by_slot,
-                        seen_items=seen_items,
-                        banned_history=banned_history,
-                        api_key=api_key,
-                        model_name=model_name,
-                        feedback=vocab_feedback,
-                    )
-                if missing_practice:
-                    practice_feedback, _ = _generate_batch(
-                        quiz_date,
-                        missing_practice,
-                        is_vocab=False,
-                        collected_by_slot=collected_by_slot,
-                        seen_items=seen_items,
-                        banned_history=banned_history,
-                        api_key=api_key,
-                        model_name=model_name,
-                        feedback=practice_feedback,
-                    )
-
-                if len(collected_by_slot) == total_slots:
-                    break
-                print(
-                    f"Progress {len(collected_by_slot)}/{total_slots} after attempt {attempt}. "
-                    f"Vocab note: {vocab_feedback or 'ok'}; Practice note: {practice_feedback or 'ok'}"
-                )
-            except (ValueError, json.JSONDecodeError) as exc:
-                last_err = exc
-                msg = f"Previous JSON output was invalid: {exc}"
-                vocab_feedback = msg
-                practice_feedback = msg
-                print(msg)
-            except Exception as exc:
-                last_err = exc
-                transient_errors += 1
-                print(f"Model '{model_name}' attempt {attempt} transient error: {exc}")
-                if transient_errors >= 3:
-                    break
-                time.sleep(5 * transient_errors)
+            model_idx += 1
 
         if len(collected_by_slot) == total_slots:
             break
 
+        if not discovered_extra:
+            discovered_extra = True
+            for extra_model in discover_gemini_models(api_key):
+                if extra_model not in attempted_models:
+                    active_models.append(extra_model)
+                    attempted_models.append(extra_model)
+
+        if not active_models:
+            break
+
+        if round_idx < MAX_RETRY_ROUNDS:
+            base_wait = ROUND_BACKOFF_SECONDS[min(round_idx - 1, len(ROUND_BACKOFF_SECONDS) - 1)]
+            wait_sec = base_wait + random.uniform(0, 8)
+            print(
+                f"Round {round_idx}/{MAX_RETRY_ROUNDS} finished with {len(collected_by_slot)}/{total_slots} questions. "
+                f"Waiting {wait_sec:.1f}s before retrying across {active_models}..."
+            )
+            time.sleep(wait_sec)
+
     if len(collected_by_slot) != total_slots:
         raise RuntimeError(
-            f"Only collected {len(collected_by_slot)}/{total_slots} valid questions across {models_to_try}: "
+            f"Only collected {len(collected_by_slot)}/{total_slots} valid questions across {attempted_models}: "
             f"{last_err or practice_feedback or vocab_feedback}"
         )
 
