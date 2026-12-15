@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 import json
 import os
 import random
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -25,13 +27,16 @@ DEFAULT_MODEL = "gemini-3.5-flash-lite"
 FALLBACK_MODELS = (
     "gemini-3.5-flash-lite",
     "gemini-3.8-flash",
-    "gemini-3.5-flash",
-    "gemini-3.8-flash-lite",
-    "gemini-2.5-flash",
     "gemini-2.5-flash-lite",
+    "gemini-2.5-flash",
 )
-MAX_RETRY_ROUNDS = 4
-ROUND_BACKOFF_SECONDS = (20, 45, 75)
+MAX_RETRY_ROUNDS = 3
+ROUND_BACKOFF_SECONDS = (10, 20)
+MAX_GENERATION_SECONDS = 180
+MAX_DISCOVERED_MODELS = 3
+REQUEST_TIMEOUT_SECONDS = 45
+VOCAB_BATCH_SIZE = 5
+PRACTICE_BATCH_SIZE = 10
 EXCLUDED_MODEL_TOKENS = (
     "embedding",
     "imagen",
@@ -345,7 +350,7 @@ def call_gemini(prompt: str, api_key: str, model: str) -> dict:
         method="POST",
     )
     try:
-        with urllib.request.urlopen(req, timeout=120) as resp:
+        with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT_SECONDS) as resp:
             body = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         err_text = exc.read().decode("utf-8", errors="replace")
@@ -395,7 +400,7 @@ def discover_gemini_models(api_key: str) -> list[str]:
             tier = 3
         return (tier, low)
 
-    return sorted(discovered, key=_priority)
+    return sorted(discovered, key=_priority)[:MAX_DISCOVERED_MODELS]
 
 
 def absorb_valid_questions(
@@ -455,44 +460,55 @@ def write_github_output(key: str, value: str) -> None:
             fh.write(f"{key}={value}\n")
 
 
-def _generate_batch(
+def _chunk_specs(specs: list[dict[str, str | int]], size: int) -> list[list[dict[str, str | int]]]:
+    """Split slot specifications into fixed-size chunks for concurrent Gemini requests."""
+    return [specs[i : i + size] for i in range(0, len(specs), size)]
+
+
+def _generate_batch_specs(
     quiz_date: str,
-    batch_slots: list[int],
+    slot_specs: list[dict[str, str | int]],
     is_vocab: bool,
     collected_by_slot: dict[int, dict],
     seen_items: set[str],
     banned_history: list[str],
+    state_lock: threading.Lock,
     api_key: str,
     model_name: str,
     feedback: str | None,
-) -> tuple[str | None, Exception | None]:
-    """Generate and absorb a single batch (either vocabulary slots or practice slots)."""
-    slot_specs = build_slot_assignments(batch_slots)
+) -> str | None:
+    """Generate and absorb one concurrent batch of pre-assigned slot specifications."""
+    with state_lock:
+        banned_snapshot = list(banned_history)
+        collected_now = len(collected_by_slot)
+
     prompt = (
-        build_vocab_prompt(quiz_date, slot_specs, banned_history, feedback=feedback)
+        build_vocab_prompt(quiz_date, slot_specs, banned_snapshot, feedback=feedback)
         if is_vocab
-        else build_practice_prompt(quiz_date, slot_specs, banned_history, feedback=feedback)
+        else build_practice_prompt(quiz_date, slot_specs, banned_snapshot, feedback=feedback)
     )
-    label = "vocabulary" if is_vocab else "practice (synonym/error/one_word/idiom)"
+    label = "vocabulary" if is_vocab else "practice"
     print(
-        f"Generating {len(batch_slots)} {label} slot(s) with '{model_name}' "
-        f"(collected {len(collected_by_slot)}/{len(QUIZ_BLUEPRINT)})..."
+        f"Generating {len(slot_specs)} {label} slot(s) with '{model_name}' "
+        f"(collected {collected_now}/{len(QUIZ_BLUEPRINT)})..."
     )
     candidate = call_gemini(prompt, api_key=api_key, model=model_name)
-    repeats, errs = absorb_valid_questions(candidate, collected_by_slot, seen_items)
-    banned_lower = {x.lower() for x in banned_history}
-    for slot_idx in sorted(collected_by_slot):
-        val = str(collected_by_slot[slot_idx]["word"]).strip()
-        if val and val.lower() not in banned_lower:
-            banned_history.append(val)
-            banned_lower.add(val.lower())
+
+    with state_lock:
+        repeats, errs = absorb_valid_questions(candidate, collected_by_slot, seen_items)
+        banned_lower = {x.lower() for x in banned_history}
+        for slot_idx in sorted(collected_by_slot):
+            val = str(collected_by_slot[slot_idx]["word"]).strip()
+            if val and val.lower() not in banned_lower:
+                banned_history.append(val)
+                banned_lower.add(val.lower())
+
     notes = []
     if repeats:
         notes.append(f"Rejected repeated items: {repeats}")
     if errs:
         notes.append(f"Validation issues: {errs}")
-    next_feedback = "; ".join(notes) if notes else None
-    return next_feedback, None
+    return "; ".join(notes) if notes else None
 
 
 def main() -> None:
@@ -523,6 +539,7 @@ def main() -> None:
     banned_history = used["words"][-400:] + used["idioms"][-100:] + used["errors"][-100:]
     seen_items = {w.lower() for group in used.values() for w in group}
     collected_by_slot: dict[int, dict] = {}
+    state_lock = threading.Lock()
     active_models = [args.model] + [m for m in FALLBACK_MODELS if m != args.model]
     attempted_models: list[str] = list(active_models)
     discovered_extra = False
@@ -531,83 +548,116 @@ def main() -> None:
     practice_feedback: str | None = None
     last_err: Exception | None = None
     total_slots = len(QUIZ_BLUEPRINT)
+    deadline = time.monotonic() + MAX_GENERATION_SECONDS
 
     for round_idx in range(1, MAX_RETRY_ROUNDS + 1):
         model_idx = 0
         while model_idx < len(active_models):
+            if time.monotonic() >= deadline:
+                break
             model_name = active_models[model_idx]
-            transient_errors = 0
-            for attempt in range(1, 6):
-                missing_vocab = [
-                    i for i, spec in enumerate(QUIZ_BLUEPRINT)
-                    if i not in collected_by_slot and spec[0] == "vocabulary"
-                ]
-                missing_practice = [
-                    i for i, spec in enumerate(QUIZ_BLUEPRINT)
-                    if i not in collected_by_slot and spec[0] != "vocabulary"
-                ]
-                if not missing_vocab and not missing_practice:
+            for attempt in range(1, 5):
+                if time.monotonic() >= deadline:
+                    break
+                missing_all = [i for i in range(total_slots) if i not in collected_by_slot]
+                if not missing_all:
                     break
 
-                try:
-                    if missing_vocab:
-                        vocab_feedback, _ = _generate_batch(
-                            quiz_date,
-                            missing_vocab,
-                            is_vocab=True,
-                            collected_by_slot=collected_by_slot,
-                            seen_items=seen_items,
-                            banned_history=banned_history,
-                            api_key=api_key,
-                            model_name=model_name,
-                            feedback=vocab_feedback,
-                        )
-                    if missing_practice:
-                        practice_feedback, _ = _generate_batch(
-                            quiz_date,
-                            missing_practice,
-                            is_vocab=False,
-                            collected_by_slot=collected_by_slot,
-                            seen_items=seen_items,
-                            banned_history=banned_history,
-                            api_key=api_key,
-                            model_name=model_name,
-                            feedback=practice_feedback,
-                        )
+                all_specs = build_slot_assignments(missing_all)
+                vocab_specs = [s for s in all_specs if s["category"] == "vocabulary"]
+                practice_specs = [s for s in all_specs if s["category"] != "vocabulary"]
 
-                    if len(collected_by_slot) == total_slots:
-                        break
-                    transient_errors = 0
+                batches: list[tuple[bool, list[dict[str, str | int]], str | None]] = []
+                for chunk in _chunk_specs(vocab_specs, VOCAB_BATCH_SIZE):
+                    batches.append((True, chunk, vocab_feedback))
+                for chunk in _chunk_specs(practice_specs, PRACTICE_BATCH_SIZE):
+                    batches.append((False, chunk, practice_feedback))
+
+                batch_errors: list[Exception] = []
+                new_vocab_notes: list[str] = []
+                new_practice_notes: list[str] = []
+
+                with ThreadPoolExecutor(max_workers=len(batches)) as executor:
+                    future_map = {
+                        executor.submit(
+                            _generate_batch_specs,
+                            quiz_date,
+                            chunk,
+                            is_vocab,
+                            collected_by_slot,
+                            seen_items,
+                            banned_history,
+                            state_lock,
+                            api_key,
+                            model_name,
+                            fb,
+                        ): is_vocab
+                        for is_vocab, chunk, fb in batches
+                    }
+                    for fut in as_completed(future_map):
+                        is_vocab = future_map[fut]
+                        try:
+                            note = fut.result()
+                            if note:
+                                (new_vocab_notes if is_vocab else new_practice_notes).append(note)
+                        except Exception as exc:
+                            batch_errors.append(exc)
+
+                if len(collected_by_slot) == total_slots:
+                    break
+
+                if new_vocab_notes:
+                    vocab_feedback = "; ".join(new_vocab_notes)
+                if new_practice_notes:
+                    practice_feedback = "; ".join(new_practice_notes)
+
+                fatal_exc = next(
+                    (
+                        e for e in batch_errors
+                        if not isinstance(e, (ValueError, json.JSONDecodeError))
+                        and not is_transient_error(e)
+                        and not (isinstance(e, GeminiAPIError) and e.status_code in (400, 404))
+                    ),
+                    None,
+                )
+                if fatal_exc is not None:
+                    raise fatal_exc
+
+                unavail_exc = next(
+                    (e for e in batch_errors if isinstance(e, GeminiAPIError) and e.status_code in (400, 404)),
+                    None,
+                )
+                if unavail_exc is not None:
+                    last_err = unavail_exc
+                    print(f"Model '{model_name}' unsupported or unavailable (HTTP {unavail_exc.status_code}); skipping it.")
+                    active_models.pop(model_idx)
+                    model_idx -= 1
+                    break
+
+                transient_exc = next((e for e in batch_errors if is_transient_error(e)), None)
+                if transient_exc is not None:
+                    last_err = transient_exc
+                    print(f"Model '{model_name}' round {round_idx} attempt {attempt} transient error: {transient_exc}")
+                    break
+
+                json_exc = next((e for e in batch_errors if isinstance(e, (ValueError, json.JSONDecodeError))), None)
+                if json_exc is not None:
+                    last_err = json_exc
+                    msg = f"Previous JSON output was invalid: {json_exc}"
+                    vocab_feedback = msg
+                    practice_feedback = msg
+                    print(msg)
+                else:
                     print(
                         f"Progress {len(collected_by_slot)}/{total_slots} after round {round_idx} attempt {attempt}. "
                         f"Vocab note: {vocab_feedback or 'ok'}; Practice note: {practice_feedback or 'ok'}"
                     )
-                except (ValueError, json.JSONDecodeError) as exc:
-                    last_err = exc
-                    msg = f"Previous JSON output was invalid: {exc}"
-                    vocab_feedback = msg
-                    practice_feedback = msg
-                    print(msg)
-                except Exception as exc:
-                    last_err = exc
-                    if isinstance(exc, GeminiAPIError) and exc.status_code in (400, 404):
-                        print(f"Model '{model_name}' unsupported or unavailable (HTTP {exc.status_code}); skipping it.")
-                        active_models.pop(model_idx)
-                        model_idx -= 1
-                        break
-                    if not is_transient_error(exc):
-                        raise
-                    transient_errors += 1
-                    print(f"Model '{model_name}' round {round_idx} attempt {attempt} transient error: {exc}")
-                    if transient_errors >= 2:
-                        break
-                    time.sleep(3 + random.uniform(0, 2))
 
             if len(collected_by_slot) == total_slots:
                 break
             model_idx += 1
 
-        if len(collected_by_slot) == total_slots:
+        if len(collected_by_slot) == total_slots or time.monotonic() >= deadline:
             break
 
         if not discovered_extra:
@@ -622,7 +672,10 @@ def main() -> None:
 
         if round_idx < MAX_RETRY_ROUNDS:
             base_wait = ROUND_BACKOFF_SECONDS[min(round_idx - 1, len(ROUND_BACKOFF_SECONDS) - 1)]
-            wait_sec = base_wait + random.uniform(0, 8)
+            remaining = max(0.0, deadline - time.monotonic())
+            wait_sec = min(base_wait + random.uniform(0, 4), remaining)
+            if wait_sec <= 0:
+                break
             print(
                 f"Round {round_idx}/{MAX_RETRY_ROUNDS} finished with {len(collected_by_slot)}/{total_slots} questions. "
                 f"Waiting {wait_sec:.1f}s before retrying across {active_models}..."
