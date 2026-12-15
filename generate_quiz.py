@@ -147,7 +147,7 @@ def build_vocab_prompt(
     feedback: str | None = None,
 ) -> str:
     """Build a strict structured prompt for generating the vocabulary slots (with 12 tenses)."""
-    banned_block = ", ".join(sorted(banned_items)[-400:]) if banned_items else "(none yet)"
+    banned_block = ", ".join(banned_items[-600:]) if banned_items else "(none yet)"
     tenses_list = ", ".join(f'"{t}"' for t in REQUIRED_TENSES)
     slot_lines = "\n".join(
         f'   - Item {i}: "category": "vocabulary", "difficulty": "{s["difficulty"]}", "type": "{s["type"]}", '
@@ -198,7 +198,7 @@ def build_practice_prompt(
     feedback: str | None = None,
 ) -> str:
     """Build a strict structured prompt for synonym, error_spotting, one_word, and idiom slots."""
-    banned_block = ", ".join(sorted(banned_items)[-400:]) if banned_items else "(none yet)"
+    banned_block = ", ".join(banned_items[-600:]) if banned_items else "(none yet)"
 
     slot_lines_list = []
     for i, s in enumerate(slots, start=1):
@@ -389,6 +389,7 @@ def _generate_batch(
     is_vocab: bool,
     collected_by_slot: dict[int, dict],
     seen_items: set[str],
+    banned_history: list[str],
     api_key: str,
     model_name: str,
     feedback: str | None,
@@ -396,9 +397,9 @@ def _generate_batch(
     """Generate and absorb a single batch (either vocabulary slots or practice slots)."""
     slot_specs = build_slot_assignments(batch_slots)
     prompt = (
-        build_vocab_prompt(quiz_date, slot_specs, sorted(seen_items), feedback=feedback)
+        build_vocab_prompt(quiz_date, slot_specs, banned_history, feedback=feedback)
         if is_vocab
-        else build_practice_prompt(quiz_date, slot_specs, sorted(seen_items), feedback=feedback)
+        else build_practice_prompt(quiz_date, slot_specs, banned_history, feedback=feedback)
     )
     label = "vocabulary" if is_vocab else "practice (synonym/error/one_word/idiom)"
     print(
@@ -407,6 +408,12 @@ def _generate_batch(
     )
     candidate = call_gemini(prompt, api_key=api_key, model=model_name)
     repeats, errs = absorb_valid_questions(candidate, collected_by_slot, seen_items)
+    banned_lower = {x.lower() for x in banned_history}
+    for slot_idx in sorted(collected_by_slot):
+        val = str(collected_by_slot[slot_idx]["word"]).strip()
+        if val and val.lower() not in banned_lower:
+            banned_history.append(val)
+            banned_lower.add(val.lower())
     notes = []
     if repeats:
         notes.append(f"Rejected repeated items: {repeats}")
@@ -441,6 +448,7 @@ def main() -> None:
         raise EnvironmentError("GEMINI_API_KEY environment variable is required.")
 
     used = load_used_items()
+    banned_history = used["words"][-400:] + used["idioms"][-100:] + used["errors"][-100:]
     seen_items = {w.lower() for group in used.values() for w in group}
     collected_by_slot: dict[int, dict] = {}
     models_to_try = [args.model] + [m for m in FALLBACK_MODELS if m != args.model]
@@ -472,6 +480,7 @@ def main() -> None:
                         is_vocab=True,
                         collected_by_slot=collected_by_slot,
                         seen_items=seen_items,
+                        banned_history=banned_history,
                         api_key=api_key,
                         model_name=model_name,
                         feedback=vocab_feedback,
@@ -483,6 +492,7 @@ def main() -> None:
                         is_vocab=False,
                         collected_by_slot=collected_by_slot,
                         seen_items=seen_items,
+                        banned_history=banned_history,
                         api_key=api_key,
                         model_name=model_name,
                         feedback=practice_feedback,

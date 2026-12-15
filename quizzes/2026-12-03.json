@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-03",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-12-03",
+  "questions": [
+    {
+      "id": 1,
+      "word": "Symptoms",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What are symptoms in the context of medicine and biology?",
+      "options": [
+        "Physical or mental features indicating a condition or disease",
+        "The underlying genetic cause of an infection",
+        "Surgical instruments used during a routine operation",
+        "Prescription medications administered to cure a malady"
+      ],
+      "correct_answer": "Physical or mental features indicating a condition or disease",
+      "accepted_answers": [
+        "Physical or mental features indicating a condition or disease"
+      ],
+      "meaning": "The outward signs or sensations experienced by a patient that indicate an illness or medical condition.",
+      "explanation": "Symptoms are subjective or objective manifestations of a disease, crucial for medical diagnosis.",
+      "tenses": {
+        "Simple Present": "The patient exhibits several acute symptoms of the flu.",
+        "Present Continuous": "She is developing new symptoms as the infection spreads.",
+        "Present Perfect": "He has shown distinct symptoms for the past three days.",
+        "Present Perfect Continuous": "The physician has been monitoring his symptoms since morning.",
+        "Simple Past": "The doctor recorded the symptoms during the consultation.",
+        "Past Continuous": "The child was displaying unusual symptoms all afternoon.",
+        "Past Perfect": "She had experienced similar symptoms before seeking treatment.",
+        "Past Perfect Continuous": "They had been tracking the symptoms for weeks prior to diagnosis.",
+        "Simple Future": "The nurse will log any new symptoms that emerge tonight.",
+        "Future Continuous": "The medical team will be tracking his symptoms throughout the night.",
+        "Future Perfect": "By tomorrow, the drugs will have alleviated most symptoms.",
+        "Future Perfect Continuous": "By next week, researchers will have been analyzing these symptoms for a year."
+      }
+    },
+    {
+      "id": 2,
+      "word": "Jovial",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best describes someone who is jovial?",
+      "options": [
+        "Cheerful and friendly",
+        "Sullen and withdrawn",
+        "Harsh and unforgiving",
+        "Anxious and nervous"
+      ],
+      "correct_answer": "Cheerful and friendly",
+      "accepted_answers": [
+        "Cheerful and friendly"
+      ],
+      "meaning": "Endowed with or characterized by hearty, joyous humor and a spirit of good-fellowship.",
+      "explanation": "A jovial person radiates warmth, high spirits, and a friendly disposition.",
+      "tenses": {
+        "Simple Present": "He is always jovial during family gatherings.",
+        "Present Continuous": "She is being remarkably jovial despite the stress.",
+        "Present Perfect": "The host has remained jovial throughout the evening.",
+        "Present Perfect Continuous": "He has been acting rather jovial all afternoon.",
+        "Simple Past": "The manager was jovial when greeting the new employees.",
+        "Past Continuous": "They were being jovial around the dinner table.",
+        "Past Perfect": "She had seemed jovial before the bad news arrived.",
+        "Past Perfect Continuous": "He had been remaining jovial despite facing setbacks.",
+        "Simple Future": "The ambassador will be jovial during the banquet.",
+        "Future Continuous": "She will be acting jovial to keep the guests entertained.",
+        "Future Perfect": "By the end of the party, he will have proven himself quite jovial.",
+        "Future Perfect Continuous": "By then, she will have been projecting a jovial attitude for hours."
+      }
+    },
+    {
+      "id": 3,
+      "word": "Vanquish",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does it mean to vanquish an opponent in a diplomatic or military struggle?",
+      "options": [
+        "To defeat thoroughly",
+        "To negotiate a temporary truce",
+        "To surrender unconditionally",
+        "To ignore completely"
+      ],
+      "correct_answer": "To defeat thoroughly",
+      "accepted_answers": [
+        "To defeat thoroughly"
+      ],
+      "meaning": "To conquer or subdue by superior force, or to overcome a rival completely.",
+      "explanation": "To vanquish implies a decisive victory in a conflict or competition.",
+      "tenses": {
+        "Simple Present": "The allied forces vanquish all opposing threats.",
+        "Present Continuous": "The leader is trying to vanquish political corruption.",
+        "Present Perfect": "The regime has vanquished its primary adversaries.",
+        "Present Perfect Continuous": "They have been striving to vanquish the rebellion for months.",
+        "Simple Past": "The general vanquished the enemy forces at dawn.",
+        "Past Continuous": "The army was vanquishing the remaining pockets of resistance.",
+        "Past Perfect": "She had vanquished her doubts before entering the negotiation.",
+        "Past Perfect Continuous": "They had been working to vanquish the crisis for weeks.",
+        "Simple Future": "The coalition will vanquish the aggressor state.",
+        "Future Continuous": "Our diplomats will be seeking to vanquish opposition at the summit.",
+        "Future Perfect": "By next year, the government will have vanquished inflation.",
+        "Future Perfect Continuous": "By then, they will have been trying to vanquish poverty for a decade."
+      }
+    },
+    {
+      "id": 4,
+      "word": "Magnetosphere",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In Earth science and natural phenomena, what is the magnetosphere?",
+      "options": [
+        "The region of space surrounding an astronomical body dominated by its magnetic field",
+        "The atmospheric layer responsible for weather formation and cloud cover",
+        "The solid metallic core at the absolute center of a planet",
+        "The seismic zone where tectonic plates collide and generate earthquakes"
+      ],
+      "correct_answer": "The region of space surrounding an astronomical body dominated by its magnetic field",
+      "accepted_answers": [
+        "The region of space surrounding an astronomical body dominated by its magnetic field"
+      ],
+      "meaning": "The area around a planet where its magnetic field deflects solar wind and cosmic radiation.",
+      "explanation": "The magnetosphere protects planetary surfaces from harmful solar emissions.",
+      "tenses": {
+        "Simple Present": "The magnetosphere shields Earth from harmful solar radiation.",
+        "Present Continuous": "Solar wind is currently compressing the magnetosphere.",
+        "Present Perfect": "Scientists have mapped the outer boundaries of the magnetosphere.",
+        "Present Perfect Continuous": "Instruments have been measuring magnetosphere fluctuations all day.",
+        "Simple Past": "A massive solar flare impacted the magnetosphere yesterday.",
+        "Past Continuous": "Geomagnetic currents were surging through the magnetosphere.",
+        "Past Perfect": "Solar particles had penetrated the magnetosphere before satellites warned us.",
+        "Past Perfect Continuous": "The probe had been studying the magnetosphere for months.",
+        "Simple Future": "New satellites will monitor the magnetosphere more closely.",
+        "Future Continuous": "Researchers will be observing magnetosphere disruptions during the storm.",
+        "Future Perfect": "By next year, probes will have charted the entire magnetosphere.",
+        "Future Perfect Continuous": "Scientists will have been analyzing magnetosphere data for a decade."
+      }
+    },
+    {
+      "id": 5,
+      "word": "Impediment",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What does 'impediment' mean in economic and strategic planning contexts?",
+      "options": [
+        "An obstacle, hindrance, or barrier to progress",
+        "A financial incentive or bonus for trade expansion",
+        "A strategic alliance between rival multinational firms",
+        "A legal contract securing intellectual property rights"
+      ],
+      "correct_answer": "An obstacle, hindrance, or barrier to progress",
+      "accepted_answers": [
+        "An obstacle, hindrance, or barrier to progress"
+      ],
+      "meaning": "A hindrance or obstruction in doing something, such as a trade barrier or structural hurdle.",
+      "explanation": "An impediment blocks or slows down efficient operations and economic growth.",
+      "tenses": {
+        "Simple Present": "Tariffs remain a major impediment to international trade.",
+        "Present Continuous": "Bureaucracy is acting as an impediment to market growth.",
+        "Present Perfect": "Regulation has created a severe impediment for startups.",
+        "Present Perfect Continuous": "Supply chain issues have been posing an impediment for months.",
+        "Simple Past": "The strike proved a significant impediment to production.",
+        "Past Continuous": "Financial shortages were presenting an impediment to the venture.",
+        "Past Perfect": "They had overcome every impediment before launching the product.",
+        "Past Perfect Continuous": "The firm had been fighting legal impediments for years.",
+        "Simple Future": "High interest rates will be an impediment to housing investments.",
+        "Future Continuous": "Regulatory delays will be acting as an impediment next quarter.",
+        "Future Perfect": "By next year, reforms will have removed this trade impediment.",
+        "Future Perfect Continuous": "The sector will have been dealing with regulatory impediments for ages."
+      }
+    },
+    {
+      "id": 6,
+      "word": "Extrusion",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In architecture, craft, and technology, what is extrusion?",
+      "options": [
+        "The process of shaping material by forcing it through a die",
+        "The manual carving of stone sculptures using a chisel",
+        "The welding of steel beams together to form a skeleton",
+        "The chemical coating applied to wood to prevent decay"
+      ],
+      "correct_answer": "The process of shaping material by forcing it through a die",
+      "accepted_answers": [
+        "The process of shaping material by forcing it through a die"
+      ],
+      "meaning": "An object made by forcing melted or softened material through a shaped opening.",
+      "explanation": "Extrusion is widely used in manufacturing metal profiles, plastic tubes, and aluminum frames.",
+      "tenses": {
+        "Simple Present": "The factory uses aluminum extrusion for window frames.",
+        "Present Continuous": "The machine is performing plastic extrusion right now.",
+        "Present Perfect": "Engineers have perfected the metal extrusion technique.",
+        "Present Perfect Continuous": "The plant has been running extrusion lines all night.",
+        "Simple Past": "The technician completed the rubber extrusion process.",
+        "Past Continuous": "The press was producing continuous extrusion profiles.",
+        "Past Perfect": "They had tested the extrusion mold before full production.",
+        "Past Perfect Continuous": "The unit had been running extrusion tests for hours.",
+        "Simple Future": "The manufacturer will adopt a new extrusion method.",
+        "Future Continuous": "The automated system will be managing the extrusion line.",
+        "Future Perfect": "By tomorrow, the crew will have finished the plastic extrusion batch.",
+        "Future Perfect Continuous": "The machine will have been executing continuous extrusion for days."
+      }
+    },
+    {
+      "id": 7,
+      "word": "Cacophony",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In literature, art, and criticism, what does cacophony refer to?",
+      "options": [
+        "A harsh, discordant mixture of sounds",
+        "A smooth and harmonious blend of musical tones",
+        "A balanced and symmetrical artistic composition",
+        "A quiet, minimalist poetic style"
+      ],
+      "correct_answer": "A harsh, discordant mixture of sounds",
+      "accepted_answers": [
+        "A harsh, discordant mixture of sounds"
+      ],
+      "meaning": "A harsh, unpleasant combination of sounds, often used stylistically in prose or poetry.",
+      "explanation": "Cacophony creates a jarring sensory effect, contrasting with euphony.",
+      "tenses": {
+        "Simple Present": "The poem creates a cacophony of jarring consonants.",
+        "Present Continuous": "Urban traffic is generating a loud cacophony outside.",
+        "Present Perfect": "The modernist composer has deliberately introduced cacophony into his piece.",
+        "Present Perfect Continuous": "The instruments have been creating a strange cacophony during rehearsal.",
+        "Simple Past": "The symphony ended in a deliberate cacophony of horns.",
+        "Past Continuous": "The street musicians were producing a noisy cacophony.",
+        "Past Perfect": "The novelist had used cacophony to mirror the chaos of war.",
+        "Past Perfect Continuous": "The machinery had been emitting a steady cacophony all day.",
+        "Simple Future": "The discordant score will create a striking cacophony.",
+        "Future Continuous": "The speakers will be blaring a cacophony of sound effects.",
+        "Future Perfect": "By the scene's climax, the soundtrack will have built a massive cacophony.",
+        "Future Perfect Continuous": "The orchestra will have been playing intentional cacophony for ten minutes."
+      }
+    },
+    {
+      "id": 8,
+      "word": "Axiological",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In philosophy and abstract reasoning, what does 'axiological' pertain to?",
+      "options": [
+        "The philosophical study of value, ethics, and aesthetics",
+        "The mathematical study of geometry and spatial dimensions",
+        "The psychological analysis of memory and subconscious fear",
+        "The biological classification of species and ecosystems"
+      ],
+      "correct_answer": "The philosophical study of value, ethics, and aesthetics",
+      "accepted_answers": [
+        "The philosophical study of value, ethics, and aesthetics"
+      ],
+      "meaning": "Relating to axiology, which is the philosophical study of goodness, beauty, and value.",
+      "explanation": "An axiological argument evaluates moral worth, aesthetic value, or desirability.",
+      "tenses": {
+        "Simple Present": "His thesis adopts an axiological framework.",
+        "Present Continuous": "The committee is examining the axiological basis of the law.",
+        "Present Perfect": "Philosophers have debated axiological questions for centuries.",
+        "Present Perfect Continuous": "Scholars have been exploring axiological dimensions of art.",
+        "Simple Past": "The professor delivered an axiological lecture on ethics.",
+        "Past Continuous": "They were discussing axiological theories during the seminar.",
+        "Past Perfect": "She had established an axiological foundation for her book.",
+        "Past Perfect Continuous": "The thinkers had been debating axiological principles all week.",
+        "Simple Future": "The next chapter will address axiological concerns.",
+        "Future Continuous": "Researchers will be evaluating axiological implications next term.",
+        "Future Perfect": "By publication, he will have finalized the axiological argument.",
+        "Future Perfect Continuous": "Academia will have been reviewing these axiological models for years."
+      }
+    },
+    {
+      "id": 9,
+      "word": "Unfettered",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In history, culture, and society, what does 'unfettered' describe?",
+      "options": [
+        "Not confined or restricted; released from shackles or controls",
+        "Bound tightly by strict legal traditions and rituals",
+        "Impoverished and struggling under heavy taxation",
+        "Isolated from foreign influence and cultural exchange"
+      ],
+      "correct_answer": "Not confined or restricted; released from shackles or controls",
+      "accepted_answers": [
+        "Not confined or restricted; released from shackles or controls"
+      ],
+      "meaning": "Free, unrestrained, and operating without limitations or shackles.",
+      "explanation": "Unfettered freedom allows individuals or markets to act without institutional constraints.",
+      "tenses": {
+        "Simple Present": "Unfettered markets often experience rapid fluctuations.",
+        "Present Continuous": "Society is moving toward unfettered access to information.",
+        "Present Perfect": "Citizens have enjoyed unfettered speech under the new constitution.",
+        "Present Perfect Continuous": "The press has been demanding unfettered reporting rights.",
+        "Simple Past": "The revolutionaries sought unfettered personal liberty.",
+        "Past Continuous": "Trade was operating under unfettered conditions.",
+        "Past Perfect": "They had lived an unfettered life before the laws changed.",
+        "Past Perfect Continuous": "The market had been enjoying unfettered expansion for years.",
+        "Simple Future": "Future generations will expect unfettered digital privacy.",
+        "Future Continuous": "The corporation will be operating with unfettered autonomy.",
+        "Future Perfect": "By next year, reforms will have created an unfettered environment.",
+        "Future Perfect Continuous": "They will have been advocating for unfettered rights for decades."
+      }
+    },
+    {
+      "id": 10,
+      "word": "Procuration",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In law, ethics, and governance, what is procuration?",
+      "options": [
+        "The action of obtaining or procuring something, or acting as a proxy for another",
+        "The formal prosecution of a criminal suspect in court",
+        "The confiscation of private property by the state",
+        "The drafting of an international peace treaty"
+      ],
+      "correct_answer": "The action of obtaining or procuring something, or acting as a proxy for another",
+      "accepted_answers": [
+        "The action of obtaining or procuring something, or acting as a proxy for another"
+      ],
+      "meaning": "The act of acquiring supplies or exercising authority on behalf of someone else.",
+      "explanation": "Procuration often involves legal agency, power of attorney, or institutional purchasing.",
+      "tenses": {
+        "Simple Present": "The department handles the procuration of government supplies.",
+        "Present Continuous": "The lawyer is managing the procuration of signatures.",
+        "Present Perfect": "The agency has completed the procuration of military hardware.",
+        "Present Perfect Continuous": "They have been overseeing material procuration all month.",
+        "Simple Past": "The official authorized the procuration of funds last week.",
+        "Past Continuous": "The clerk was handling property procuration documents.",
+        "Past Perfect": "She had secured procuration rights before the meeting.",
+        "Past Perfect Continuous": "The firm had been managing asset procuration for years.",
+        "Simple Future": "The board will approve the procuration of new software.",
+        "Future Continuous": "Our team will be handling supply procuration next quarter.",
+        "Future Perfect": "By Friday, they will have finalized the procuration contract.",
+        "Future Perfect Continuous": "The office will have been overseeing corporate procuration for five years."
+      }
+    }
+  ]
+}

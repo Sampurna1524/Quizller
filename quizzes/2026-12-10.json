@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-10",
+  "title": "Daily 10-Word Vocabulary Challenge — 2026-12-10",
+  "questions": [
+    {
+      "id": 1,
+      "word": "Dovetail",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the architectural and woodworking term 'dovetail' mean when applied to two distinct systems or plans?",
+      "options": [
+        "To fit together neatly and harmoniously",
+        "To dismantle completely for restoration",
+        "To reinforce structural foundations with steel",
+        "To divide a space into asymmetrical partitions"
+      ],
+      "correct_answer": "To fit together neatly and harmoniously",
+      "accepted_answers": [
+        "To fit together neatly and harmoniously"
+      ],
+      "meaning": "To join or fit together compactly, tightly, and harmoniously, much like interlocking wedge-shaped wooden joints.",
+      "explanation": "Derived from the woodworking joint that locks tightly together, 'dovetail' metaphorically describes when ideas, schedules, or systems integrate seamlessly.",
+      "tenses": {
+        "Simple Present": "The two project schedules dovetail perfectly.",
+        "Present Continuous": "Their operational plans are dovetailing right now.",
+        "Present Perfect": "The new policies have dovetailed with existing regulations.",
+        "Present Perfect Continuous": "The teams have been dovetailing their strategies for weeks.",
+        "Simple Past": "Our ideas dovetailed during the initial planning session.",
+        "Past Continuous": "The software modules were dovetailing smoothly when the error occurred.",
+        "Past Perfect": "Their schedules had dovetailed before the unexpected delay arose.",
+        "Past Perfect Continuous": "They had been dovetailing their workflows for hours prior to the audit.",
+        "Simple Future": "The proposed extensions will dovetail with the master blueprints.",
+        "Future Continuous": "The departments will be dovetailing their outputs throughout next quarter.",
+        "Future Perfect": "By Friday, both teams will have dovetailed their respective deliverables.",
+        "Future Perfect Continuous": "By next year, they will have been dovetailing industrial designs for a full decade."
+      }
+    },
+    {
+      "id": 2,
+      "word": "Sublimation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In psychological terms, what does 'sublimation' refer to?",
+      "options": [
+        "The channeling of unacceptable impulses into socially constructive activities",
+        "The act of repressing traumatic memories into the subconscious",
+        "The unconscious shifting of blame from oneself to another person",
+        "The gradual loss of cognitive focus due to sensory fatigue"
+      ],
+      "correct_answer": "The channeling of unacceptable impulses into socially constructive activities",
+      "accepted_answers": [
+        "The channeling of unacceptable impulses into socially constructive activities"
+      ],
+      "meaning": "A mature defense mechanism where socially unacceptable impulses or energies are transformed into productive, accepted behaviors or art.",
+      "explanation": "Sublimation allows individuals to convert internal psychological tension or taboo drives into high-achieving creative or professional output.",
+      "tenses": {
+        "Simple Present": "Sublimation often transforms aggression into athletic achievement.",
+        "Present Continuous": "The psychologist is analyzing his patient's sublimation of frustration.",
+        "Present Perfect": "She has utilized sublimation to fuel her artistic career.",
+        "Present Perfect Continuous": "He has been demonstrating sublimation through his tireless charity work.",
+        "Simple Past": "The artist found relief through the sublimation of his darker emotions.",
+        "Past Continuous": "The writer was experiencing sublimation while crafting her masterpiece.",
+        "Past Perfect": "He had achieved remarkable focus through the sublimation of his anger.",
+        "Past Perfect Continuous": "She had been practicing sublimation for years before publishing her novel.",
+        "Simple Future": "Therapy will encourage sublimation of destructive urges.",
+        "Future Continuous": "He will be exploring sublimation techniques in his next counseling session.",
+        "Future Perfect": "By graduation, she will have mastered the sublimation of her anxieties.",
+        "Future Perfect Continuous": "By then, he will have been applying sublimation to his art for over a decade."
+      }
+    },
+    {
+      "id": 3,
+      "word": "Rapprochement",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines 'rapprochement' in the context of international relations and conflict?",
+      "options": [
+        "The establishment or resumption of harmonious relations",
+        "A formal declaration of unconditional surrender",
+        "The immediate deployment of peacekeeping troops",
+        "A sudden economic trade embargo"
+      ],
+      "correct_answer": "The establishment or resumption of harmonious relations",
+      "accepted_answers": [
+        "The establishment or resumption of harmonious relations"
+      ],
+      "meaning": "An establishment or restoration of cordial relations, especially between two countries or groups that were previously hostile.",
+      "explanation": "Rapprochement represents a diplomatic thawing of tensions, marking a step toward renewed cooperation and peace.",
+      "tenses": {
+        "Simple Present": "A successful rapprochement requires mutual diplomatic concessions.",
+        "Present Continuous": "Both nations are currently pursuing a delicate rapprochement.",
+        "Present Perfect": "The rival governments have achieved a remarkable rapprochement this year.",
+        "Present Perfect Continuous": "Diplomats have been negotiating a rapprochement for several months.",
+        "Simple Past": "The historic summit initiated a lasting rapprochement.",
+        "Past Continuous": "Ambassadors were attempting a rapprochement when negotiations stalled.",
+        "Past Perfect": "They had established a fragile rapprochement before the border skirmish.",
+        "Past Perfect Continuous": "Both sides had been seeking a rapprochement long before the treaty was signed.",
+        "Simple Future": "Trade talks will likely foster a political rapprochement.",
+        "Future Continuous": "Envoys will be working toward a rapprochement throughout the autumn.",
+        "Future Perfect": "By next month, the delegations will have reached a formal rapprochement.",
+        "Future Perfect Continuous": "By then, mediators will have been fostering rapprochement efforts for half a year."
+      }
+    },
+    {
+      "id": 4,
+      "word": "Paralipsis",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What rhetorical device is employed when a speaker emphasizes something by pointedly claiming they will *not* mention it?",
+      "options": [
+        "Paralipsis",
+        "Hyperbole",
+        "Antithesis",
+        "Onomatopoeia"
+      ],
+      "correct_answer": "Paralipsis",
+      "accepted_answers": [
+        "Paralipsis"
+      ],
+      "meaning": "A rhetorical figure in which an idea is overtly broached by pretending to pass over, ignore, or conceal it (e.g., 'I need not mention your past financial scandals').",
+      "explanation": "Paralipsis draws maximum attention to a subject precisely by asserting that it is too trivial or sensitive to discuss.",
+      "tenses": {
+        "Simple Present": "The politician frequently uses paralipsis during debates.",
+        "Present Continuous": "The debater is employing paralipsis to hint at his opponent's flaws.",
+        "Present Perfect": "She has mastered paralipsis as a persuasive tool in her speeches.",
+        "Present Perfect Continuous": "The author has been utilizing paralipsis effectively throughout the chapter.",
+        "Simple Past": "The attorney cleverly executed a paralipsis during closing arguments.",
+        "Past Continuous": "The commentator was pointing out the speaker's use of paralipsis.",
+        "Past Perfect": "He had deployed paralipsis before the audience realized his implication.",
+        "Past Perfect Continuous": "She had been relying on paralipsis for much of her presentation.",
+        "Simple Future": "The keynote speaker will likely use paralipsis to address the controversy.",
+        "Future Continuous": "The media will be analyzing his use of paralipsis tomorrow.",
+        "Future Perfect": "By the end of the speech, she will have employed paralipsis multiple times.",
+        "Future Perfect Continuous": "By next year, rhetoric students will have been studying this instance of paralipsis."
+      }
+    },
+    {
+      "id": 5,
+      "word": "Whop",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In strategic economic negotiations or competitive market competition, what informal yet vivid meaning can 'whop' carry?",
+      "options": [
+        "To defeat overwhelmingly or surpass decisively",
+        "To lower prices artificially to bankrupt a rival",
+        "To hoard scarce commodities until prices spike",
+        "To split corporate shares into smaller equities"
+      ],
+      "correct_answer": "To defeat overwhelmingly or surpass decisively",
+      "accepted_answers": [
+        "To defeat overwhelmingly or surpass decisively"
+      ],
+      "meaning": "To strike heavily, or metaphorically, to defeat an opponent or competitor completely and soundly.",
+      "explanation": "While often denoting a physical blow, 'whop' is used in competitive strategic contexts to describe crushing an opposing party in a contest or venture.",
+      "tenses": {
+        "Simple Present": "Our startup can whop larger corporations with agile innovation.",
+        "Present Continuous": "Their new product line is whopping market expectations.",
+        "Present Perfect": "The company has whopped all local competitors in quarterly sales.",
+        "Present Perfect Continuous": "We have been whopping industry benchmarks for three consecutive years.",
+        "Simple Past": "Our team whopped the reigning champions in the corporate league.",
+        "Past Continuous": "Their enterprise was whopping rivals in revenue generation last quarter.",
+        "Past Perfect": "They had whopped every competitor before launching overseas.",
+        "Past Perfect Continuous": "The firm had been whopping market projections for months.",
+        "Simple Future": "Our upcoming strategy will whop any opposing bid.",
+        "Future Continuous": "We will be whopping our rivals once the new patent clears.",
+        "Future Perfect": "By next December, our portfolio will have whopped all previous financial records.",
+        "Future Perfect Continuous": "By then, our brand will have been whopping industry averages for a decade."
+      }
+    },
+    {
+      "id": 6,
+      "word": "Jejunely",
+      "part_of_speech": "adverb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "If a literary critic describes a novel's philosophical commentary as having been written 'jejunely', how are they characterizing it?",
+      "options": [
+        "Dull, simplistic, and lacking intellectual depth or maturity",
+        "Excessively flowery and overly ornamented with archaic words",
+        "Dark, cynical, and pessimistic about human nature",
+        "Ambiguous, obscure, and deliberately difficult to interpret"
+      ],
+      "correct_answer": "Dull, simplistic, and lacking intellectual depth or maturity",
+      "accepted_answers": [
+        "Dull, simplistic, and lacking intellectual depth or maturity"
+      ],
+      "meaning": "In a manner that is naive, simplistic, superficial, or devoid of substance and maturity.",
+      "explanation": "Something done jejunely lacks the intellectual rigor or sophisticated nuance expected by serious artistic or literary standards.",
+      "tenses": {
+        "Simple Present": "The reviewer argues that the script argues jejunely about ethics.",
+        "Present Continuous": "The critic is writing jejunely about complex existential themes.",
+        "Present Perfect": "The young author has handled profound subjects jejunely in her debut.",
+        "Present Perfect Continuous": "He has been addressing historical nuances jejunely throughout his essays.",
+        "Simple Past": "The essay treated complex political events jejunely.",
+        "Past Continuous": "The columnist was commenting jejunely on the crisis.",
+        "Past Perfect": "She had approached the difficult subject matter jejunely before revising her stance.",
+        "Past Perfect Continuous": "They had been analyzing the poetry jejunely prior to the seminar.",
+        "Simple Future": "Untrained critics will likely evaluate the masterpiece jejunely.",
+        "Future Continuous": "The panel will be discussing the novel's themes jejunely if they lack context.",
+        "Future Perfect": "By the end of the review, he will have summarized the plot jejunely.",
+        "Future Perfect Continuous": "By next week, reviewers will have been criticizing the film jejunely for days."
+      }
+    },
+    {
+      "id": 7,
+      "word": "Bancrupt",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In legal and historical governance terminology, what does the archaic or variant spelling 'bancrupt' (bankrupt) signify regarding an entity's obligations?",
+      "options": [
+        "Lacking financial resources, moral integrity, or legal validity",
+        "Exempted from taxation by royal decree",
+        "Operating with anonymous overseas accounts",
+        "Bound by strict constitutional governance"
+      ],
+      "correct_answer": "Lacking financial resources, moral integrity, or legal validity",
+      "accepted_answers": [
+        "Lacking financial resources, moral integrity, or legal validity"
+      ],
+      "meaning": "Declared in law as unable to pay debts; utterly lacking in a particular quality or value (e.g., morally bancrupt).",
+      "explanation": "Whether referring to finances or ethical governance, a bancrupt/bankrupt entity has exhausted all assets and credibility.",
+      "tenses": {
+        "Simple Present": "A corrupt administration is morally bancrupt.",
+        "Present Continuous": "The failing enterprise is becoming financially bancrupt.",
+        "Present Perfect": "The regime has proven itself entirely bancrupt of ideas.",
+        "Present Perfect Continuous": "The institution has been growing increasingly bancrupt over the decade.",
+        "Simple Past": "The poor economic policy left the corporation bancrupt.",
+        "Past Continuous": "The failing estate was looking increasingly bancrupt.",
+        "Past Perfect": "The merchants had gone bancrupt before relief arrived.",
+        "Past Perfect Continuous": "They had been operating while legally bancrupt for months.",
+        "Simple Future": "Reckless borrowing will leave the council bancrupt.",
+        "Future Continuous": "The collapsing market will be rendering several firms bancrupt.",
+        "Future Perfect": "By next year, the mismanaged fund will have gone completely bancrupt.",
+        "Future Perfect Continuous": "By then, the enterprise will have been running on bancrupt principles for too long."
+      }
+    },
+    {
+      "id": 8,
+      "word": "Kowtow",
+      "part_of_speech": "verb",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In cultural and historical contexts, what does it mean to 'kowtow' to someone?",
+      "options": [
+        "To act in an excessively subservient manner and show slavish obedience",
+        "To challenge an authority figure through formal debate",
+        "To perform a traditional blessing for seasonal harvest",
+        "To engage in ritualized gift exchange between diplomats"
+      ],
+      "correct_answer": "To act in an excessively subservient manner and show slavish obedience",
+      "accepted_answers": [
+        "To act in an excessively subservient manner and show slavish obedience"
+      ],
+      "meaning": "To kneel and touch the ground with the forehead in worship or submission as part of traditional Chinese custom; hence, to bow obsequiously to authority.",
+      "explanation": "Originating from a physical posture of extreme submission, 'kowtow' describes yielding excessively to powerful individuals or pressures.",
+      "tenses": {
+        "Simple Present": "Independent leaders refuse to kowtow to foreign pressures.",
+        "Present Continuous": "The director is kowtowing to corporate board members.",
+        "Present Perfect": "She has never kowtowed to conventional expectations.",
+        "Present Perfect Continuous": "He has been kowtowing to local elites for political gain.",
+        "Simple Past": "The minister kowtowed to the ruling dynasty.",
+        "Past Continuous": "Officials were kowtowing when the royal decree was read.",
+        "Past Perfect": "They had kowtowed to demands before realizing their leverage.",
+        "Past Perfect Continuous": "The council had been kowtowing to lobbyists for years.",
+        "Simple Future": "We will not kowtow to intimidation.",
+        "Future Continuous": "Politicians will be kowtowing to voters during election season.",
+        "Future Perfect": "By the end of his tenure, he will have kowtowed to every interest group.",
+        "Future Perfect Continuous": "By next term, they will have been kowtowing to party leadership for decades."
+      }
+    },
+    {
+      "id": 9,
+      "word": "Insolation",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In meteorology, climatology, and earth sciences, what does 'insolation' measure?",
+      "options": [
+        "The amount of solar radiation reaching a given area",
+        "The rate at which heat escapes Earth's atmosphere",
+        "The concentration of ozone in the stratosphere",
+        "The reflection of light off glacial surfaces"
+      ],
+      "correct_answer": "The amount of solar radiation reaching a given area",
+      "accepted_answers": [
+        "The amount of solar radiation reaching a given area"
+      ],
+      "meaning": "The delivery rate of solar radiation per unit of horizontal surface, crucial for studying climate and weather patterns.",
+      "explanation": "Insolation (incoming solar radiation) dictates regional temperatures, weather cycles, and agricultural conditions.",
+      "tenses": {
+        "Simple Present": "High insolation warms the desert sands quickly.",
+        "Present Continuous": "The sensor is measuring daily insolation levels.",
+        "Present Perfect": "Climate scientists have recorded unprecedented insolation rates this summer.",
+        "Present Perfect Continuous": "The valley has been receiving intense insolation all afternoon.",
+        "Simple Past": "The cloud cover reduced insolation across the region yesterday.",
+        "Past Continuous": "Satellites were monitoring insolation during the solar eclipse.",
+        "Past Perfect": "Peak insolation had passed before the afternoon storms arrived.",
+        "Past Perfect Continuous": "The region had been experiencing high insolation for weeks.",
+        "Simple Future": "Tomorrow's clear skies will increase insolation.",
+        "Future Continuous": "Researchers will be tracking insolation throughout the equinox.",
+        "Future Perfect": "By sunset, the solar panels will have captured maximum insolation.",
+        "Future Perfect Continuous": "By autumn, the station will have been measuring insolation for a full year."
+      }
+    },
+    {
+      "id": 10,
+      "word": "Grandiloquent",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "How would you characterize someone whose speech or writing is described as 'grandiloquent'?",
+      "options": [
+        "Pompous or extravagant in language, style, or manner, intended to impress",
+        "Precise, concise, and remarkably economical with words",
+        "Bitter, harsh, and filled with hostile criticism",
+        "Silent, reserved, and extremely reluctant to speak"
+      ],
+      "correct_answer": "Pompous or extravagant in language, style, or manner, intended to impress",
+      "accepted_answers": [
+        "Pompous or extravagant in language, style, or manner, intended to impress"
+      ],
+      "meaning": "Pompous or extravagant in style, language, or expression, especially in a way that is flamboyant and intended to impress.",
+      "explanation": "A grandiloquent speaker uses overly elevated, pretentious vocabulary to sound more important or sophisticated than necessary.",
+      "tenses": {
+        "Simple Present": "His grandiloquent speeches often bore the audience.",
+        "Present Continuous": "The orator is sounding particularly grandiloquent tonight.",
+        "Present Perfect": "She has adopted a grandiloquent tone in her latest manifesto.",
+        "Present Perfect Continuous": "He has been writing in a grandiloquent style for years.",
+        "Simple Past": "The dictator delivered a grandiloquent address from the balcony.",
+        "Past Continuous": "The professor was being grandiloquent while explaining simple concepts.",
+        "Past Perfect": "They had dismissed his grandiloquent rhetoric as empty boasting.",
+        "Past Perfect Continuous": "He had been speaking in grandiloquent terms before the interruption.",
+        "Simple Future": "His campaign promises will feature grandiloquent pledges.",
+        "Future Continuous": "The commentators will be mocking his grandiloquent phrasing tomorrow.",
+        "Future Perfect": "By the end of the debate, he will have uttered several grandiloquent phrases.",
+        "Future Perfect Continuous": "By next week, critics will have been dissecting his grandiloquent essay for days."
+      }
+    }
+  ]
+}

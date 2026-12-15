@@ -1217,13 +1217,18 @@ def validate_question(q: dict[str, Any], idx: int) -> None:
             raise ValueError(f"Question {idx} (mcq) correct_answer must exactly match one of options.")
 
     if category == "synonym":
-        if str(q["correct_answer"]).strip().lower() == str(q["word"]).strip().lower():
+        target_lower = str(q["word"]).strip().lower()
+        if str(q["correct_answer"]).strip().lower() == target_lower:
             raise ValueError(f"Question {idx} (synonym) correct_answer cannot be the same as target word '{q['word']}'.")
+        if any(str(opt).strip().lower() == target_lower for opt in q.get("options", [])):
+            raise ValueError(f"Question {idx} (synonym) target word '{q['word']}' must not appear in options.")
 
     if category == "one_word":
         ans = str(q["correct_answer"]).strip()
         if " " in ans:
             raise ValueError(f"Question {idx} (one_word) correct_answer '{ans}' must be a single word.")
+        if any(" " in str(opt).strip() for opt in q.get("options", [])):
+            raise ValueError(f"Question {idx} (one_word) all 4 options must be single words.")
 
     if category == "vocabulary":
         tenses = q.get("tenses")
