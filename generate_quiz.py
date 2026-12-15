@@ -1,4 +1,4 @@
-"""Generate today's 10-word Quizller vocabulary JSON using the Gemini API."""
+"""Generate today's 30-question Quizller English quiz JSON using the Gemini API."""
 
 from __future__ import annotations
 
@@ -6,7 +6,6 @@ import argparse
 from datetime import datetime
 import json
 import os
-from pathlib import Path
 import random
 import time
 import urllib.error
@@ -25,17 +24,42 @@ from build_and_send_quiz import (
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
 FALLBACK_MODELS = ("gemini-3.5-flash-lite", "gemini-3.8-flash")
 
-QUIZ_BLUEPRINT: tuple[tuple[str, str], ...] = (
-    ("Intermediate", "mcq"),
-    ("Intermediate", "mcq"),
-    ("Intermediate", "mcq"),
-    ("Advanced", "mcq"),
-    ("Advanced", "mcq"),
-    ("Advanced", "mcq"),
-    ("Advanced", "mcq"),
-    ("Expert", "mcq"),
-    ("Expert", "mcq"),
-    ("Expert", "mcq"),
+QUIZ_BLUEPRINT: tuple[tuple[str, str, str], ...] = (
+    # 10 Vocabulary MCQs (with 12 tenses)
+    ("vocabulary", "Intermediate", "mcq"),
+    ("vocabulary", "Intermediate", "mcq"),
+    ("vocabulary", "Intermediate", "mcq"),
+    ("vocabulary", "Advanced", "mcq"),
+    ("vocabulary", "Advanced", "mcq"),
+    ("vocabulary", "Advanced", "mcq"),
+    ("vocabulary", "Advanced", "mcq"),
+    ("vocabulary", "Expert", "mcq"),
+    ("vocabulary", "Expert", "mcq"),
+    ("vocabulary", "Expert", "mcq"),
+    # 5 Synonym MCQs
+    ("synonym", "Intermediate", "mcq"),
+    ("synonym", "Intermediate", "mcq"),
+    ("synonym", "Advanced", "mcq"),
+    ("synonym", "Advanced", "mcq"),
+    ("synonym", "Expert", "mcq"),
+    # 5 Error Spotting MCQs
+    ("error_spotting", "Intermediate", "mcq"),
+    ("error_spotting", "Intermediate", "mcq"),
+    ("error_spotting", "Advanced", "mcq"),
+    ("error_spotting", "Advanced", "mcq"),
+    ("error_spotting", "Expert", "mcq"),
+    # 5 One-Word Substitution MCQs
+    ("one_word", "Intermediate", "mcq"),
+    ("one_word", "Intermediate", "mcq"),
+    ("one_word", "Advanced", "mcq"),
+    ("one_word", "Advanced", "mcq"),
+    ("one_word", "Expert", "mcq"),
+    # 5 Idioms & Phrases MCQs
+    ("idiom", "Intermediate", "mcq"),
+    ("idiom", "Intermediate", "mcq"),
+    ("idiom", "Advanced", "mcq"),
+    ("idiom", "Advanced", "mcq"),
+    ("idiom", "Expert", "mcq"),
 )
 
 STARTING_LETTERS = list("ABCDEFGHIJKLMNOPRSTUVW")
@@ -53,6 +77,16 @@ VOCAB_DOMAINS = [
     "conflict, diplomacy, and leadership",
     "emotion, character, and attitude",
 ]
+GRAMMAR_TOPICS = [
+    "subject-verb agreement (collective nouns, neither/nor, or intervening phrases)",
+    "compound noun pluralization or possessive forms (e.g., fathers-in-law, passers-by)",
+    "verb tense consistency or conditional sentences (subjunctive / mixed conditionals)",
+    "prepositions, phrasal verbs, or fixed prepositional collocations",
+    "pronoun case, relative pronouns (who/whom/which), or reflexive pronouns",
+    "dangling or misplaced modifiers and parallel sentence structure",
+    "comparatives, superlatives, or articles/determiners (fewer vs. less, little vs. a little)",
+    "inversion after negative adverbials (scarcely/hardly/no sooner/seldom)",
+]
 
 
 def get_timezone() -> str:
@@ -63,49 +97,60 @@ def get_timezone() -> str:
     return "Asia/Kolkata"
 
 
-def load_used_words() -> list[str]:
-    """Load previously tested words from used_words.json."""
+def load_used_items() -> dict[str, list[str]]:
+    """Load previously tested words, idioms, and error-spotting keys from used_words.json."""
     if not USED_WORDS_PATH.exists():
-        return []
+        return {"words": [], "idioms": [], "errors": []}
     data = json.loads(USED_WORDS_PATH.read_text(encoding="utf-8"))
-    return [str(w).strip() for w in data.get("used_words", []) if str(w).strip()]
+    return {
+        "words": [str(w).strip() for w in data.get("used_words", []) if str(w).strip()],
+        "idioms": [str(w).strip() for w in data.get("used_idioms", []) if str(w).strip()],
+        "errors": [str(w).strip() for w in data.get("used_error_spotting", []) if str(w).strip()],
+    }
 
 
 def build_slot_assignments(missing_slots: list[int]) -> list[dict[str, str | int]]:
-    """Assign varied starting letters and domains to each missing quiz slot."""
+    """Assign varied starting letters, domains, and grammar topics to each missing quiz slot."""
     letters = random.sample(STARTING_LETTERS, k=min(len(missing_slots), len(STARTING_LETTERS)))
     if len(letters) < len(missing_slots):
         letters.extend(random.choices(STARTING_LETTERS, k=len(missing_slots) - len(letters)))
+
     domains = random.sample(VOCAB_DOMAINS, k=min(len(missing_slots), len(VOCAB_DOMAINS)))
     if len(domains) < len(missing_slots):
         domains.extend(random.choices(VOCAB_DOMAINS, k=len(missing_slots) - len(domains)))
 
+    grammar_pool = random.sample(GRAMMAR_TOPICS, k=min(len(missing_slots), len(GRAMMAR_TOPICS)))
+    if len(grammar_pool) < len(missing_slots):
+        grammar_pool.extend(random.choices(GRAMMAR_TOPICS, k=len(missing_slots) - len(grammar_pool)))
+
     assignments = []
     for idx, slot_idx in enumerate(missing_slots):
-        diff, qtype = QUIZ_BLUEPRINT[slot_idx]
+        category, diff, qtype = QUIZ_BLUEPRINT[slot_idx]
         assignments.append(
             {
                 "slot": slot_idx + 1,
+                "category": category,
                 "difficulty": diff,
                 "type": qtype,
                 "starting_letter": letters[idx],
                 "domain": domains[idx],
+                "grammar_topic": grammar_pool[idx],
             }
         )
     return assignments
 
 
-def build_prompt(
+def build_vocab_prompt(
     quiz_date: str,
     slots: list[dict[str, str | int]],
-    banned_words: list[str],
+    banned_items: list[str],
     feedback: str | None = None,
 ) -> str:
-    """Build a strict structured prompt for generating the requested vocabulary slots."""
-    banned_block = ", ".join(sorted(banned_words)[-400:]) if banned_words else "(none yet)"
+    """Build a strict structured prompt for generating the vocabulary slots (with 12 tenses)."""
+    banned_block = ", ".join(sorted(banned_items)[-400:]) if banned_items else "(none yet)"
     tenses_list = ", ".join(f'"{t}"' for t in REQUIRED_TENSES)
     slot_lines = "\n".join(
-        f'   - Item {i}: "difficulty": "{s["difficulty"]}", "type": "{s["type"]}", '
+        f'   - Item {i}: "category": "vocabulary", "difficulty": "{s["difficulty"]}", "type": "{s["type"]}", '
         f'word MUST start with letter "{s["starting_letter"]}", theme: {s["domain"]}'
         for i, s in enumerate(slots, start=1)
     )
@@ -124,12 +169,13 @@ Strict requirements:
 2. Generate EXACTLY {len(slots)} unique English words matching these exact slot specifications (avoid cliché beginner words):
 {slot_lines}
 3. Question type rules (MCQs ONLY — no fill in the blanks):
-   - Every question MUST have "type": "mcq".
+   - Every question MUST have "category": "vocabulary" and "type": "mcq".
    - Must include "options": array of exactly 4 distinct, plausible answer choices.
    - "correct_answer" must match one of the 4 "options" verbatim.
-   - Vary MCQ styles across the quiz (meaning/definition questions, synonym/antonym questions, and choosing the best word for a context sentence).
+   - Vary MCQ styles across definitions/meanings and choosing the best word for a context sentence.
 4. Each question object must include:
    - "id": integer
+   - "category": "vocabulary"
    - "word": base target vocabulary word (string)
    - "part_of_speech": e.g. "noun", "verb", "adjective", "adverb"
    - "difficulty": exact slot difficulty ("Intermediate" | "Advanced" | "Expert")
@@ -142,6 +188,105 @@ Strict requirements:
    - "explanation": 1-2 sentences explaining why the answer is correct and how the word is used
    - "tenses": object with ALL 12 exact keys: {tenses_list}
      Each value must be a natural, grammatically accurate example sentence using the target word (or an appropriate tense/grammatical form of it if it is a verb, or using the noun/adjective/adverb naturally in a sentence written in that tense).{retry_note}
+""".strip()
+
+
+def build_practice_prompt(
+    quiz_date: str,
+    slots: list[dict[str, str | int]],
+    banned_items: list[str],
+    feedback: str | None = None,
+) -> str:
+    """Build a strict structured prompt for synonym, error_spotting, one_word, and idiom slots."""
+    banned_block = ", ".join(sorted(banned_items)[-400:]) if banned_items else "(none yet)"
+
+    slot_lines_list = []
+    for i, s in enumerate(slots, start=1):
+        cat = s["category"]
+        if cat == "synonym":
+            extra = f'target word MUST start with letter "{s["starting_letter"]}", theme: {s["domain"]}'
+        elif cat == "one_word":
+            extra = f'answer word MUST start with letter "{s["starting_letter"]}", theme: {s["domain"]}'
+        elif cat == "error_spotting":
+            extra = f'grammar focus: {s["grammar_topic"]}'
+        else:
+            extra = f'theme/register: {s["domain"]}'
+        slot_lines_list.append(
+            f'   - Item {i}: "category": "{cat}", "difficulty": "{s["difficulty"]}", "type": "{s["type"]}", {extra}'
+        )
+    slot_lines = "\n".join(slot_lines_list)
+    retry_note = f"\n\nIMPORTANT FIX REQUIRED FROM PREVIOUS ATTEMPT:\n{feedback}" if feedback else ""
+
+    return f"""
+Generate {len(slots)} English quiz question(s) for date {quiz_date} across the requested categories.
+Return ONLY valid JSON matching this exact top-level schema:
+{{
+  "questions": [ ... exactly {len(slots)} question object(s) ... ]
+}}
+
+Strict requirements:
+1. BANNED ITEMS — NEVER reuse any of these previously tested words, idioms, or grammar keys (or simple variants):
+   {banned_block}
+2. Generate EXACTLY {len(slots)} unique questions matching these exact slot specifications:
+{slot_lines}
+
+3. Category-specific rules (ALL questions MUST have "type": "mcq", 4 distinct "options", and "correct_answer" verbatim in "options"):
+
+   A) For "category": "synonym":
+      - "word": the target word being tested (must NOT appear in "options").
+      - "part_of_speech": e.g. "noun", "verb", "adjective", "adverb".
+      - "prompt": Ask which word in the options is the synonym of the target word, e.g.:
+        "Which word in the options is the synonym of \\"<word>\\"?"
+      - "options": 4 distinct single words of the same part of speech (1 true synonym + 3 plausible distractors).
+      - "correct_answer": the exact synonym from "options" (must NOT equal "word").
+      - "meaning": concise definition of the target word.
+      - "explanation": 1-2 sentences explaining why the answer is synonymous and how the distractors differ.
+
+   B) For "category": "error_spotting":
+      - "word": short unique identifier of the grammar rule + error phrase (e.g., "compound-noun-plural: father-in-law").
+      - "part_of_speech": grammar area, e.g. "Grammar • Nouns", "Grammar • Subject-Verb Agreement", "Grammar • Conditionals".
+      - "prompt": Use this exact instruction format followed by a newline and the full sentence in quotes:
+        "Parts of the following sentence have been given as options. Select the option that contains an error:\\n\\"<full sentence>\\""
+      - "options": Split the sentence sequentially into EXACTLY 4 parts (without trailing slashes).
+        * Exactly ONE part contains a clear, unambiguous grammatical error (e.g., "particularly both my father in laws,").
+        * The other 3 parts MUST be 100% grammatically and orthographically correct (zero accidental typos!).
+      - "correct_answer": the exact erroneous part from "options".
+      - "meaning": the corrected version of the sentence (e.g., "Corrected: ...").
+      - "explanation": 1-2 sentences explaining the exact grammar rule and why the other three segments are correct.
+
+   C) For "category": "one_word":
+      - "word": the correct single-word substitution (must match "correct_answer").
+      - "part_of_speech": e.g. "noun", "adjective", "verb".
+      - "prompt": Use this exact instruction format followed by a newline and the descriptive sentence in quotes:
+        "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\\n\\"<descriptive sentence>\\""
+      - "options": 4 distinct single-word options (craft clever, plausible distractors — e.g. sharing prefixes, roots, or domain, such as ["flora", "flock", "flotilla", "flounder"]).
+      - "correct_answer": single word (no spaces) from "options".
+      - "meaning": concise definition of the correct word.
+      - "explanation": 1-2 sentences explaining why the word fits and briefly contrasting the distractors.
+
+   D) For "category": "idiom":
+      - "word": the idiom or phrase being tested (e.g., "burn the midnight oil").
+      - "part_of_speech": "idiom".
+      - "prompt": e.g., "Select the option that best expresses the meaning of the idiom: \\"<idiom>\\""
+      - "options": 4 distinct options (1 accurate figurative meaning + 3 plausible or literal-trap distractors).
+      - "correct_answer": the accurate meaning from "options".
+      - "meaning": concise definition of the idiom.
+      - "explanation": 1-2 sentences explaining the idiom's usage with a natural example sentence.
+
+4. Common fields on EVERY question object:
+   - "id": integer
+   - "category": exact slot category
+   - "word": string as defined above
+   - "part_of_speech": string as defined above
+   - "difficulty": exact slot difficulty ("Intermediate" | "Advanced" | "Expert")
+   - "type": "mcq"
+   - "prompt": string
+   - "options": array of 4 distinct strings
+   - "correct_answer": exact matching string from "options"
+   - "accepted_answers": [correct_answer]
+   - "meaning": string
+   - "explanation": string
+   (Do NOT include "tenses" for these categories.){retry_note}
 """.strip()
 
 
@@ -165,7 +310,7 @@ def call_gemini(prompt: str, api_key: str, model: str) -> dict:
         method="POST",
     )
     try:
-        with urllib.request.urlopen(req, timeout=75) as resp:
+        with urllib.request.urlopen(req, timeout=120) as resp:
             body = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         err_text = exc.read().decode("utf-8", errors="replace")
@@ -184,7 +329,7 @@ def call_gemini(prompt: str, api_key: str, model: str) -> dict:
 def absorb_valid_questions(
     candidate: dict,
     collected_by_slot: dict[int, dict],
-    seen_words: set[str],
+    seen_items: set[str],
 ) -> tuple[list[str], list[str]]:
     """Keep every valid, non-repeated question that fits an unfilled blueprint slot."""
     questions = candidate.get("questions")
@@ -195,34 +340,37 @@ def absorb_valid_questions(
     validation_errors: list[str] = []
 
     for idx, q in enumerate(questions, start=1):
+        if isinstance(q, dict) and "category" not in q:
+            q["category"] = "vocabulary"
         try:
             validate_question(q, idx)
         except ValueError as exc:
             validation_errors.append(str(exc))
             continue
 
-        word_norm = str(q["word"]).strip().lower()
-        if word_norm in seen_words:
+        item_norm = str(q["word"]).strip().lower()
+        if item_norm in seen_items:
             rejected_repeats.append(str(q["word"]).strip())
             continue
 
+        cat = q.get("category", "vocabulary")
         matching_slot = next(
             (
                 slot_idx
                 for slot_idx, spec in enumerate(QUIZ_BLUEPRINT)
                 if slot_idx not in collected_by_slot
-                and spec == (q["difficulty"], q["type"])
+                and spec == (cat, q["difficulty"], q["type"])
             ),
             None,
         )
         if matching_slot is None:
             validation_errors.append(
-                f"Question {idx} ('{q['word']}') has ({q['difficulty']}, {q['type']}) with no unfilled matching slot."
+                f"Question {idx} ('{q['word']}') has ({cat}, {q['difficulty']}, {q['type']}) with no unfilled matching slot."
             )
             continue
 
         collected_by_slot[matching_slot] = q
-        seen_words.add(word_norm)
+        seen_items.add(item_norm)
 
     return rejected_repeats, validation_errors
 
@@ -233,6 +381,39 @@ def write_github_output(key: str, value: str) -> None:
     if output_file:
         with open(output_file, "a", encoding="utf-8") as fh:
             fh.write(f"{key}={value}\n")
+
+
+def _generate_batch(
+    quiz_date: str,
+    batch_slots: list[int],
+    is_vocab: bool,
+    collected_by_slot: dict[int, dict],
+    seen_items: set[str],
+    api_key: str,
+    model_name: str,
+    feedback: str | None,
+) -> tuple[str | None, Exception | None]:
+    """Generate and absorb a single batch (either vocabulary slots or practice slots)."""
+    slot_specs = build_slot_assignments(batch_slots)
+    prompt = (
+        build_vocab_prompt(quiz_date, slot_specs, sorted(seen_items), feedback=feedback)
+        if is_vocab
+        else build_practice_prompt(quiz_date, slot_specs, sorted(seen_items), feedback=feedback)
+    )
+    label = "vocabulary" if is_vocab else "practice (synonym/error/one_word/idiom)"
+    print(
+        f"Generating {len(batch_slots)} {label} slot(s) with '{model_name}' "
+        f"(collected {len(collected_by_slot)}/{len(QUIZ_BLUEPRINT)})..."
+    )
+    candidate = call_gemini(prompt, api_key=api_key, model=model_name)
+    repeats, errs = absorb_valid_questions(candidate, collected_by_slot, seen_items)
+    notes = []
+    if repeats:
+        notes.append(f"Rejected repeated items: {repeats}")
+    if errs:
+        notes.append(f"Validation issues: {errs}")
+    next_feedback = "; ".join(notes) if notes else None
+    return next_feedback, None
 
 
 def main() -> None:
@@ -259,43 +440,66 @@ def main() -> None:
     if not api_key:
         raise EnvironmentError("GEMINI_API_KEY environment variable is required.")
 
-    used_words = load_used_words()
-    seen_words = {w.lower() for w in used_words}
+    used = load_used_items()
+    seen_items = {w.lower() for group in used.values() for w in group}
     collected_by_slot: dict[int, dict] = {}
     models_to_try = [args.model] + [m for m in FALLBACK_MODELS if m != args.model]
 
-    feedback: str | None = None
+    vocab_feedback: str | None = None
+    practice_feedback: str | None = None
     last_err: Exception | None = None
+    total_slots = len(QUIZ_BLUEPRINT)
 
     for model_name in models_to_try:
         transient_errors = 0
         for attempt in range(1, 6):
-            missing_slots = [i for i in range(len(QUIZ_BLUEPRINT)) if i not in collected_by_slot]
-            if not missing_slots:
+            missing_vocab = [
+                i for i, spec in enumerate(QUIZ_BLUEPRINT)
+                if i not in collected_by_slot and spec[0] == "vocabulary"
+            ]
+            missing_practice = [
+                i for i, spec in enumerate(QUIZ_BLUEPRINT)
+                if i not in collected_by_slot and spec[0] != "vocabulary"
+            ]
+            if not missing_vocab and not missing_practice:
                 break
 
-            slot_specs = build_slot_assignments(missing_slots)
-            prompt = build_prompt(quiz_date, slot_specs, sorted(seen_words), feedback=feedback)
             try:
-                print(
-                    f"Generating {len(missing_slots)} slot(s) with '{model_name}' "
-                    f"(attempt {attempt}, collected {len(collected_by_slot)}/10)..."
-                )
-                candidate = call_gemini(prompt, api_key=api_key, model=model_name)
-                repeats, errs = absorb_valid_questions(candidate, collected_by_slot, seen_words)
-                if len(collected_by_slot) == len(QUIZ_BLUEPRINT):
+                if missing_vocab:
+                    vocab_feedback, _ = _generate_batch(
+                        quiz_date,
+                        missing_vocab,
+                        is_vocab=True,
+                        collected_by_slot=collected_by_slot,
+                        seen_items=seen_items,
+                        api_key=api_key,
+                        model_name=model_name,
+                        feedback=vocab_feedback,
+                    )
+                if missing_practice:
+                    practice_feedback, _ = _generate_batch(
+                        quiz_date,
+                        missing_practice,
+                        is_vocab=False,
+                        collected_by_slot=collected_by_slot,
+                        seen_items=seen_items,
+                        api_key=api_key,
+                        model_name=model_name,
+                        feedback=practice_feedback,
+                    )
+
+                if len(collected_by_slot) == total_slots:
                     break
-                notes = []
-                if repeats:
-                    notes.append(f"Rejected repeated words: {repeats}")
-                if errs:
-                    notes.append(f"Validation issues: {errs}")
-                feedback = "; ".join(notes) or "Please fill the remaining slot(s) with the exact requested difficulty, type, and starting letter."
-                print(f"Progress {len(collected_by_slot)}/10. {feedback}")
+                print(
+                    f"Progress {len(collected_by_slot)}/{total_slots} after attempt {attempt}. "
+                    f"Vocab note: {vocab_feedback or 'ok'}; Practice note: {practice_feedback or 'ok'}"
+                )
             except (ValueError, json.JSONDecodeError) as exc:
                 last_err = exc
-                feedback = f"Previous JSON output was invalid: {exc}"
-                print(feedback)
+                msg = f"Previous JSON output was invalid: {exc}"
+                vocab_feedback = msg
+                practice_feedback = msg
+                print(msg)
             except Exception as exc:
                 last_err = exc
                 transient_errors += 1
@@ -303,23 +507,25 @@ def main() -> None:
                 if transient_errors >= 3:
                     break
                 time.sleep(5 * transient_errors)
-        if len(collected_by_slot) == len(QUIZ_BLUEPRINT):
+
+        if len(collected_by_slot) == total_slots:
             break
 
-    if len(collected_by_slot) != len(QUIZ_BLUEPRINT):
+    if len(collected_by_slot) != total_slots:
         raise RuntimeError(
-            f"Only collected {len(collected_by_slot)}/10 valid questions across {models_to_try}: {last_err or feedback}"
+            f"Only collected {len(collected_by_slot)}/{total_slots} valid questions across {models_to_try}: "
+            f"{last_err or practice_feedback or vocab_feedback}"
         )
 
     ordered_questions = []
-    for slot_idx in range(len(QUIZ_BLUEPRINT)):
+    for slot_idx in range(total_slots):
         q = dict(collected_by_slot[slot_idx])
         q["id"] = slot_idx + 1
         ordered_questions.append(q)
 
     quiz_data = {
         "date": quiz_date,
-        "title": f"Daily 10-Word Vocabulary Challenge — {quiz_date}",
+        "title": f"Daily {total_slots}-Question English Challenge — {quiz_date}",
         "questions": ordered_questions,
     }
     validate_quiz_data(quiz_data)

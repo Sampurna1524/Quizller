@@ -1,4 +1,4 @@
-"""Build an interactive daily 10-word HTML quiz from JSON and email it via Gmail SMTP."""
+"""Build an interactive daily HTML quiz from JSON and email it via Gmail SMTP."""
 
 from __future__ import annotations
 
@@ -26,6 +26,21 @@ ALLOWED_DIFFICULTIES = ("Beginner", "Intermediate", "Advanced", "Expert")
 REQUIRED_DIFFICULTIES = ("Intermediate", "Advanced", "Expert")
 ALLOWED_TYPES = ("mcq", "fill_blank")
 REQUIRED_TYPES = ("mcq",)
+ALLOWED_CATEGORIES = ("vocabulary", "synonym", "error_spotting", "one_word", "idiom")
+CATEGORY_LABELS = {
+    "vocabulary": "Vocabulary",
+    "synonym": "Synonym",
+    "error_spotting": "Error Spotting",
+    "one_word": "One-Word Substitution",
+    "idiom": "Idiom & Phrase",
+}
+EXPECTED_CATEGORY_COUNTS = {
+    "vocabulary": 10,
+    "synonym": 5,
+    "error_spotting": 5,
+    "one_word": 5,
+    "idiom": 5,
+}
 REQUIRED_TENSES = (
     "Simple Present",
     "Present Continuous",
@@ -214,12 +229,48 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     .badge-Advanced { color: #d8b4fe; background: rgba(168, 85, 247, 0.14); border-color: rgba(168, 85, 247, 0.35); }
     .badge-Expert { color: #fdba74; background: rgba(249, 115, 22, 0.14); border-color: rgba(249, 115, 22, 0.35); }
     .badge-type { color: #cbd5e1; background: var(--surface-2); border-color: var(--border); }
+    .badge-cat-vocabulary { color: #7dd3fc; background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.35); }
+    .badge-cat-synonym { color: #5eead4; background: rgba(20, 184, 166, 0.14); border-color: rgba(20, 184, 166, 0.35); }
+    .badge-cat-error_spotting { color: #fda4af; background: rgba(244, 63, 94, 0.14); border-color: rgba(244, 63, 94, 0.35); }
+    .badge-cat-one_word { color: #fde047; background: rgba(234, 179, 8, 0.14); border-color: rgba(234, 179, 8, 0.35); }
+    .badge-cat-idiom { color: #c4b5fd; background: rgba(139, 92, 246, 0.14); border-color: rgba(139, 92, 246, 0.35); }
+
+    .section-banner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin: 26px 0 12px;
+      padding: 12px 16px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+    }
+
+    .section-banner:first-child {
+      margin-top: 4px;
+    }
+
+    .section-banner-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .section-banner-sub {
+      font-size: 13px;
+      color: var(--muted);
+    }
 
     .q-prompt {
       font-size: 16.5px;
       font-weight: 500;
       margin: 0 0 16px;
       color: var(--text);
+      white-space: pre-line;
     }
 
     .options-list {
@@ -586,14 +637,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
   <div class="container">
     <header class="hero">
       <div class="hero-top">
-        <span class="brand">Quizller Daily Vocabulary</span>
+        <span class="brand">Quizller Daily English</span>
         <span class="date-pill" id="quiz-date"></span>
       </div>
       <h1 id="quiz-title"></h1>
-      <p class="subtitle">10 Intermediate to Difficult MCQ vocabulary questions (Intermediate, Advanced &amp; Expert). Submit to view your full scorecard and all 12 tenses for every word.</p>
+      <p class="subtitle" id="quiz-subtitle">Solve all MCQs and submit to view your full scorecard and all 12 tenses for vocabulary words.</p>
       <div class="progress-wrap">
         <div class="progress-meta">
-          <span id="progress-label">0 of 10 answered</span>
+          <span id="progress-label">0 answered</span>
           <span id="progress-pct">0%</span>
         </div>
         <div class="progress-track">
@@ -635,7 +686,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       <h2 class="section-title">Answer Scorecard (Your Answer vs. Correct Answer)</h2>
       <div id="review-container"></div>
 
-      <h2 class="section-title">All 12 Tenses — Example Sentences for All 10 Words</h2>
+      <h2 class="section-title" id="tenses-heading">All 12 Tenses — Example Sentences for Vocabulary Words</h2>
       <div id="tenses-container"></div>
     </section>
   </div>
@@ -657,6 +708,44 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         keys: ["Simple Future", "Future Continuous", "Future Perfect", "Future Perfect Continuous"]
       }
     ];
+
+    const CATEGORY_LABELS = {
+      vocabulary: "Vocabulary",
+      synonym: "Synonym",
+      error_spotting: "Error Spotting",
+      one_word: "One-Word Substitution",
+      idiom: "Idiom & Phrase"
+    };
+
+    const CATEGORY_DESCRIPTIONS = {
+      vocabulary: "Word meanings, context usage & nuanced definitions",
+      synonym: "Choose the option that is a synonym of the given word",
+      error_spotting: "Select the sentence segment that contains a grammatical error",
+      one_word: "Select the single word that best matches the descriptive sentence",
+      idiom: "Choose the most accurate meaning of the idiom"
+    };
+
+    function getCategory(q) {
+      return q.category || "vocabulary";
+    }
+
+    function formatReviewTitle(q, idx) {
+      const cat = getCategory(q);
+      if (cat === "synonym") return `Q${idx + 1} • Synonym of "${q.word}" (${q.part_of_speech})`;
+      if (cat === "error_spotting") return `Q${idx + 1} • Error Spotting (${q.part_of_speech})`;
+      if (cat === "one_word") return `Q${idx + 1} • One-Word: ${q.word} (${q.part_of_speech})`;
+      if (cat === "idiom") return `Q${idx + 1} • Idiom: "${q.word}"`;
+      return `Q${idx + 1} • Word: ${q.word} (${q.part_of_speech})`;
+    }
+
+    function formatShareLabel(q) {
+      const cat = getCategory(q);
+      if (cat === "error_spotting") return "Error Spotting";
+      if (cat === "synonym") return `Synonym: ${q.word}`;
+      if (cat === "one_word") return `One-Word: ${q.word}`;
+      if (cat === "idiom") return `Idiom: "${q.word}"`;
+      return q.word;
+    }
 
     const state = {
       answers: {},
@@ -701,16 +790,50 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       document.getElementById("quiz-date").textContent = QUIZ_DATA.date;
       document.getElementById("quiz-title").textContent = QUIZ_DATA.title;
 
+      const total = QUIZ_DATA.questions.length;
+      const categoriesPresent = [...new Set(QUIZ_DATA.questions.map(getCategory))];
+      const hasMultiCategories = categoriesPresent.length > 1;
+      const subtitleEl = document.getElementById("quiz-subtitle");
+      if (subtitleEl) {
+        subtitleEl.textContent = hasMultiCategories
+          ? `${total} MCQs across Vocabulary, Synonyms, Error Spotting, One-Word Substitution & Idioms. Submit to view your full scorecard and 12 tenses for vocabulary words.`
+          : `${total} Intermediate to Difficult MCQ vocabulary questions (Intermediate, Advanced & Expert). Submit to view your full scorecard and all 12 tenses for every word.`;
+      }
+
       const container = document.getElementById("questions-container");
       container.innerHTML = "";
 
+      const categoryCounts = {};
+      for (const q of QUIZ_DATA.questions) {
+        const c = getCategory(q);
+        categoryCounts[c] = (categoryCounts[c] || 0) + 1;
+      }
+
+      let lastCategory = null;
+      let sectionNum = 0;
+
       QUIZ_DATA.questions.forEach((q, idx) => {
+        const cat = getCategory(q);
+        if (hasMultiCategories && cat !== lastCategory) {
+          sectionNum++;
+          lastCategory = cat;
+          const banner = el("div", "section-banner");
+          const left = el("div");
+          left.appendChild(el("h2", "section-banner-title", `Section ${sectionNum}: ${CATEGORY_LABELS[cat] || cat} (${categoryCounts[cat]} Questions)`));
+          if (CATEGORY_DESCRIPTIONS[cat]) {
+            left.appendChild(el("div", "section-banner-sub", CATEGORY_DESCRIPTIONS[cat]));
+          }
+          banner.appendChild(left);
+          container.appendChild(banner);
+        }
+
         const card = el("article", "question-card");
         card.id = `q-card-${q.id}`;
 
         const header = el("div", "q-header");
-        const num = el("span", "q-num", `Question ${idx + 1} of ${QUIZ_DATA.questions.length}`);
+        const num = el("span", "q-num", `Question ${idx + 1} of ${total}`);
         const badges = el("div", "badges");
+        badges.appendChild(el("span", `badge badge-cat-${cat}`, CATEGORY_LABELS[cat] || cat));
         badges.appendChild(el("span", `badge badge-${q.difficulty}`, q.difficulty));
         badges.appendChild(el("span", "badge badge-type", q.type === "mcq" ? "MCQ" : "Fill in the Blank"));
         header.appendChild(num);
@@ -795,10 +918,14 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       return { status: isCorrect ? "correct" : "incorrect", correct: isCorrect };
     }
 
-    function buildShareSummary(score, total, pct, skipped, diffStats, resultsList) {
+    function buildShareSummary(score, total, pct, skipped, diffStats, catStats, resultsList) {
       const diffLine = Object.entries(diffStats)
         .map(([k, v]) => `${k}: ${v.correct}/${v.total}`)
         .join(" | ");
+      const catEntries = Object.entries(catStats);
+      const catLine = catEntries.length > 1
+        ? `Sections: ${catEntries.map(([k, v]) => `${k}: ${v.correct}/${v.total}`).join(" | ")}`
+        : null;
       const missed = resultsList.filter((r) => r.status !== "correct");
       const missedLines = missed.length
         ? [
@@ -806,17 +933,18 @@ HTML_TEMPLATE = """<!DOCTYPE html>
             "Missed / Skipped:",
             ...missed.map((r) =>
               r.status === "skipped"
-                ? `• Q${r.num} (${r.word}): Skipped (Ans: ${r.correct})`
-                : `• Q${r.num} (${r.word}): Marked "${r.user}" (Ans: ${r.correct})`
+                ? `• Q${r.num} (${r.label}): Skipped (Ans: ${r.correct})`
+                : `• Q${r.num} (${r.label}): Marked "${r.user}" (Ans: ${r.correct})`
             ),
           ]
-        : ["", "Perfect score! All 10 words correct!"];
+        : ["", `Perfect score! All ${total} questions correct!`];
 
       const lines = [
         `Quizller Score — ${QUIZ_DATA.date}`,
         `Score: ${score}/${total} (${pct}%)`,
         `Correct: ${score} | Incorrect: ${total - score - skipped} | Skipped: ${skipped}`,
-        `Breakdown: ${diffLine}`,
+        ...(catLine ? [catLine] : []),
+        `Difficulty: ${diffLine}`,
         ...missedLines,
       ];
       if (window.location.protocol.startsWith("http")) {
@@ -831,12 +959,15 @@ HTML_TEMPLATE = """<!DOCTYPE html>
       let skipped = 0;
       const diffStats = {};
       const typeStats = {};
+      const catStats = {};
       const resultsList = [];
 
       const reviewContainer = document.getElementById("review-container");
       reviewContainer.innerHTML = "";
 
       QUIZ_DATA.questions.forEach((q, idx) => {
+        const cat = getCategory(q);
+        const catLabel = CATEGORY_LABELS[cat] || cat;
         const rawUser = state.answers[q.id] || "";
         const trimmedUser = String(rawUser).trim();
         const res = isQuestionCorrect(q, trimmedUser);
@@ -845,11 +976,15 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         if (res.status === "skipped") skipped++;
         resultsList.push({
           num: idx + 1,
-          word: q.word,
+          label: formatShareLabel(q),
           status: res.status,
           user: trimmedUser,
           correct: q.correct_answer
         });
+
+        if (!catStats[catLabel]) catStats[catLabel] = { correct: 0, total: 0 };
+        catStats[catLabel].total++;
+        if (res.correct) catStats[catLabel].correct++;
 
         if (!diffStats[q.difficulty]) diffStats[q.difficulty] = { correct: 0, total: 0 };
         diffStats[q.difficulty].total++;
@@ -862,8 +997,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
         const rCard = el("article", `review-card status-${res.status}`);
         const header = el("div", "q-header");
-        const title = el("span", "q-num", `Q${idx + 1} • Word: ${q.word} (${q.part_of_speech})`);
+        const title = el("span", "q-num", formatReviewTitle(q, idx));
         const badges = el("div", "badges");
+        badges.appendChild(el("span", `badge badge-cat-${cat}`, catLabel));
         badges.appendChild(el("span", `badge badge-${q.difficulty}`, q.difficulty));
         badges.appendChild(el("span", "badge badge-type", q.type === "mcq" ? "MCQ" : "Fill in the Blank"));
         const statusLabel = res.status === "correct" ? "Correct" : res.status === "incorrect" ? "Incorrect" : "Skipped";
@@ -888,7 +1024,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
         rCard.appendChild(compare);
 
         const meta = el("div", "word-meta");
-        meta.textContent = `Meaning: ${q.meaning} — ${q.explanation}`;
+        meta.textContent = cat === "error_spotting"
+          ? `Correction: ${q.meaning} — ${q.explanation}`
+          : `Meaning: ${q.meaning} — ${q.explanation}`;
         rCard.appendChild(meta);
 
         reviewContainer.appendChild(rCard);
@@ -901,43 +1039,60 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
       const breakdownGrid = document.getElementById("breakdown-grid");
       breakdownGrid.innerHTML = "";
-      for (const [label, st] of [...Object.entries(diffStats), ...Object.entries(typeStats)]) {
+      const breakdownEntries = Object.keys(catStats).length > 1
+        ? [...Object.entries(catStats), ...Object.entries(diffStats)]
+        : [...Object.entries(diffStats), ...Object.entries(typeStats)];
+      for (const [label, st] of breakdownEntries) {
         const box = el("div", "stat-box");
         box.appendChild(el("div", "stat-label", label));
         box.appendChild(el("div", "stat-val", `${st.correct} / ${st.total}`));
         breakdownGrid.appendChild(box);
       }
 
+      const tensesHeading = document.getElementById("tenses-heading");
       const tensesContainer = document.getElementById("tenses-container");
       tensesContainer.innerHTML = "";
 
-      QUIZ_DATA.questions.forEach((q, idx) => {
-        const wCard = el("article", "tenses-word-card");
-        const wHead = el("div", "tenses-word-head");
-        const left = el("div");
-        left.appendChild(el("h3", "tenses-word-title", `${idx + 1}. ${q.word} (${q.part_of_speech})`));
-        left.appendChild(el("div", "tenses-word-meaning", q.meaning));
-        wHead.appendChild(left);
-        wHead.appendChild(el("span", `badge badge-${q.difficulty}`, q.difficulty));
-        wCard.appendChild(wHead);
-
-        const groupsWrap = el("div", "tense-groups");
-        for (const grp of TENSE_GROUPS) {
-          const gBox = el("div", "tense-group");
-          gBox.appendChild(el("h4", "", grp.label));
-          for (const tenseName of grp.keys) {
-            const item = el("div", "tense-item");
-            item.appendChild(el("span", "tense-name", tenseName));
-            item.appendChild(el("div", "tense-sentence", (q.tenses && q.tenses[tenseName]) || "—"));
-            gBox.appendChild(item);
-          }
-          groupsWrap.appendChild(gBox);
+      const tenseQuestions = QUIZ_DATA.questions.filter(
+        (q) => q.tenses && typeof q.tenses === "object" && Object.keys(q.tenses).length > 0
+      );
+      if (tenseQuestions.length === 0) {
+        if (tensesHeading) tensesHeading.classList.add("hidden");
+        tensesContainer.classList.add("hidden");
+      } else {
+        if (tensesHeading) {
+          tensesHeading.classList.remove("hidden");
+          tensesHeading.textContent = `All 12 Tenses — Example Sentences (${tenseQuestions.length} Vocabulary Words)`;
         }
-        wCard.appendChild(groupsWrap);
-        tensesContainer.appendChild(wCard);
-      });
+        tensesContainer.classList.remove("hidden");
+        tenseQuestions.forEach((q, idx) => {
+          const wCard = el("article", "tenses-word-card");
+          const wHead = el("div", "tenses-word-head");
+          const left = el("div");
+          left.appendChild(el("h3", "tenses-word-title", `${idx + 1}. ${q.word} (${q.part_of_speech})`));
+          left.appendChild(el("div", "tenses-word-meaning", q.meaning));
+          wHead.appendChild(left);
+          wHead.appendChild(el("span", `badge badge-${q.difficulty}`, q.difficulty));
+          wCard.appendChild(wHead);
 
-      state.shareText = buildShareSummary(score, total, pct, skipped, diffStats, resultsList);
+          const groupsWrap = el("div", "tense-groups");
+          for (const grp of TENSE_GROUPS) {
+            const gBox = el("div", "tense-group");
+            gBox.appendChild(el("h4", "", grp.label));
+            for (const tenseName of grp.keys) {
+              const item = el("div", "tense-item");
+              item.appendChild(el("span", "tense-name", tenseName));
+              item.appendChild(el("div", "tense-sentence", (q.tenses && q.tenses[tenseName]) || "—"));
+              gBox.appendChild(item);
+            }
+            groupsWrap.appendChild(gBox);
+          }
+          wCard.appendChild(groupsWrap);
+          tensesContainer.appendChild(wCard);
+        });
+      }
+
+      state.shareText = buildShareSummary(score, total, pct, skipped, diffStats, catStats, resultsList);
       const waBtn = document.getElementById("whatsapp-btn");
       if (waBtn) {
         waBtn.href = `https://wa.me/?text=${encodeURIComponent(state.shareText)}`;
@@ -1020,7 +1175,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
 
 def validate_question(q: dict[str, Any], idx: int) -> None:
-    """Validate a single question object's required fields, options, and all 12 tenses."""
+    """Validate a single question object's required fields, category rules, options, and tenses."""
     if not isinstance(q, dict):
         raise ValueError(f"Question {idx} must be an object.")
 
@@ -1034,11 +1189,14 @@ def validate_question(q: dict[str, Any], idx: int) -> None:
         "correct_answer",
         "meaning",
         "explanation",
-        "tenses",
     )
     for key in required_keys:
         if key not in q or q[key] in (None, ""):
             raise ValueError(f"Question {idx} missing required field '{key}'.")
+
+    category = q.get("category", "vocabulary")
+    if category not in ALLOWED_CATEGORIES:
+        raise ValueError(f"Question {idx} invalid category '{category}'. Must be one of {ALLOWED_CATEGORIES}.")
 
     diff = q["difficulty"]
     if diff not in ALLOWED_DIFFICULTIES:
@@ -1052,19 +1210,35 @@ def validate_question(q: dict[str, Any], idx: int) -> None:
         options = q.get("options")
         if not isinstance(options, list) or len(options) != 4:
             raise ValueError(f"Question {idx} (mcq) must have exactly 4 options.")
+        cleaned_opts = [str(o).strip() for o in options]
+        if any(not o for o in cleaned_opts) or len(set(cleaned_opts)) != 4:
+            raise ValueError(f"Question {idx} (mcq) must have 4 distinct non-empty options.")
         if q["correct_answer"] not in options:
             raise ValueError(f"Question {idx} (mcq) correct_answer must exactly match one of options.")
 
-    tenses = q["tenses"]
-    if not isinstance(tenses, dict):
-        raise ValueError(f"Question {idx} 'tenses' must be an object.")
-    missing_tenses = [t for t in REQUIRED_TENSES if not str(tenses.get(t, "")).strip()]
-    if missing_tenses:
-        raise ValueError(f"Question {idx} ('{q['word']}') missing tenses: {missing_tenses}")
+    if category == "synonym":
+        if str(q["correct_answer"]).strip().lower() == str(q["word"]).strip().lower():
+            raise ValueError(f"Question {idx} (synonym) correct_answer cannot be the same as target word '{q['word']}'.")
+
+    if category == "one_word":
+        ans = str(q["correct_answer"]).strip()
+        if " " in ans:
+            raise ValueError(f"Question {idx} (one_word) correct_answer '{ans}' must be a single word.")
+
+    if category == "vocabulary":
+        tenses = q.get("tenses")
+        if not isinstance(tenses, dict):
+            raise ValueError(f"Question {idx} 'tenses' must be an object.")
+        missing_tenses = [t for t in REQUIRED_TENSES if not str(tenses.get(t, "")).strip()]
+        if missing_tenses:
+            raise ValueError(f"Question {idx} ('{q['word']}') missing tenses: {missing_tenses}")
+    elif "tenses" in q and q["tenses"] not in (None, {}):
+        if not isinstance(q["tenses"], dict):
+            raise ValueError(f"Question {idx} 'tenses' must be an object when provided.")
 
 
 def validate_quiz_data(data: dict[str, Any]) -> None:
-    """Ensure the quiz JSON contains 10 valid questions across all difficulties, types, and 12 tenses."""
+    """Validate legacy 10-word quizzes or 30-question multi-category quizzes."""
     if not isinstance(data, dict):
         raise ValueError("Quiz JSON root must be an object.")
     for field in ("date", "title", "questions"):
@@ -1072,21 +1246,34 @@ def validate_quiz_data(data: dict[str, Any]) -> None:
             raise ValueError(f"Missing top-level field: {field}")
 
     questions = data["questions"]
-    if not isinstance(questions, list) or len(questions) != 10:
-        raise ValueError(f"Expected exactly 10 questions, got {len(questions) if isinstance(questions, list) else type(questions)}.")
+    if not isinstance(questions, list) or len(questions) not in (10, 30):
+        got = len(questions) if isinstance(questions, list) else type(questions)
+        raise ValueError(f"Expected 10 (legacy) or 30 questions, got {got}.")
 
     difficulties_seen = set()
     types_seen = set()
     words_seen = set()
+    category_counts: Counter[str] = Counter()
 
     for idx, q in enumerate(questions, start=1):
         validate_question(q, idx)
+        cat = q.get("category", "vocabulary")
+        category_counts[cat] += 1
         word_norm = str(q["word"]).strip().lower()
         if word_norm in words_seen:
-            raise ValueError(f"Duplicate word in quiz: {q['word']}")
+            raise ValueError(f"Duplicate item in quiz: {q['word']}")
         words_seen.add(word_norm)
         difficulties_seen.add(q["difficulty"])
         types_seen.add(q["type"])
+
+    if len(questions) == 10:
+        if dict(category_counts) != {"vocabulary": 10}:
+            raise ValueError(f"10-question quiz must be all vocabulary, got {dict(category_counts)}.")
+    else:
+        if dict(category_counts) != EXPECTED_CATEGORY_COUNTS:
+            raise ValueError(
+                f"30-question quiz must have category counts {EXPECTED_CATEGORY_COUNTS}, got {dict(category_counts)}."
+            )
 
     missing_diffs = [d for d in REQUIRED_DIFFICULTIES if d not in difficulties_seen]
     if missing_diffs:
@@ -1100,26 +1287,47 @@ def validate_quiz_data(data: dict[str, Any]) -> None:
 def render_quiz_html(data: dict[str, Any]) -> str:
     """Embed validated quiz JSON safely into the standalone HTML template."""
     safe_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    page_title = html.escape(f"Quizller • {data['date']} • 10-Word Daily Test")
+    q_count = len(data["questions"])
+    label = "10-Word Daily Test" if q_count == 10 else f"{q_count}-Question Daily English Test"
+    page_title = html.escape(f"Quizller • {data['date']} • {label}")
     return HTML_TEMPLATE.replace("__PAGE_TITLE__", page_title).replace("__QUIZ_JSON__", safe_json)
 
 
+def _append_unique(items: list[str], value: str) -> None:
+    """Append value to items if not already present (case-insensitive)."""
+    val = value.strip()
+    if not val:
+        return
+    if val.lower() not in {str(x).strip().lower() for x in items}:
+        items.append(val)
+
+
 def update_used_words(data: dict[str, Any]) -> None:
-    """Append today's 10 words to used_words.json without duplicating existing entries."""
+    """Append today's tested words, idioms, and error-spotting keys to used_words.json without duplicates."""
     if USED_WORDS_PATH.exists():
         store = json.loads(USED_WORDS_PATH.read_text(encoding="utf-8"))
     else:
         store = {"used_words": []}
 
-    existing = store.get("used_words", [])
-    existing_lower = {str(w).strip().lower() for w in existing}
-    for q in data["questions"]:
-        word = str(q["word"]).strip()
-        if word.lower() not in existing_lower:
-            existing.append(word)
-            existing_lower.add(word.lower())
+    used_words = list(store.get("used_words", []))
+    used_idioms = list(store.get("used_idioms", []))
+    used_errors = list(store.get("used_error_spotting", []))
 
-    store["used_words"] = existing
+    for q in data["questions"]:
+        cat = q.get("category", "vocabulary")
+        item = str(q["word"]).strip()
+        if cat == "idiom":
+            _append_unique(used_idioms, item)
+        elif cat == "error_spotting":
+            _append_unique(used_errors, item)
+        else:
+            _append_unique(used_words, item)
+
+    store["used_words"] = used_words
+    if used_idioms:
+        store["used_idioms"] = used_idioms
+    if used_errors:
+        store["used_error_spotting"] = used_errors
     USED_WORDS_PATH.write_text(json.dumps(store, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
@@ -1167,7 +1375,7 @@ def render_archive_index() -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quizller — Daily 10-Word Vocabulary Archive</title>
+  <title>Quizller — Daily English Quiz Archive</title>
   <style>
     body {{
       margin: 0;
@@ -1224,9 +1432,9 @@ def render_archive_index() -> str:
 <body>
   <div class="wrap">
     <header class="header">
-      <span class="brand">Quizller Daily Vocabulary</span>
-      <h1>Daily 10-Word Tests</h1>
-      <p>Select any quiz below to solve 10 Intermediate–Difficult MCQs and review your scorecard + all 12 tenses.</p>
+      <span class="brand">Quizller Daily English</span>
+      <h1>Daily English Tests</h1>
+      <p>Select any quiz below to solve daily MCQs across vocabulary, synonyms, error spotting, one-word substitution &amp; idioms.</p>
     </header>
     <main class="list">
 {items_html}
@@ -1260,15 +1468,18 @@ def build_email_html(
     archive_url: str | None = None,
 ) -> str:
     """Create a clean email body summarizing today's test without spoiling answers."""
+    total_q = len(data["questions"])
     diff_counts = Counter(q["difficulty"] for q in data["questions"])
     type_counts = Counter(q["type"] for q in data["questions"])
+    cat_counts = Counter(q.get("category", "vocabulary") for q in data["questions"])
     diff_summary = ", ".join(f"{d}: {diff_counts[d]}" for d in ALLOWED_DIFFICULTIES if diff_counts[d])
+    cat_summary = ", ".join(f"{CATEGORY_LABELS[c]}: {cat_counts[c]}" for c in ALLOWED_CATEGORIES if cat_counts[c])
     type_parts = []
     if type_counts.get("mcq"):
         type_parts.append(f"{type_counts['mcq']} MCQs")
     if type_counts.get("fill_blank"):
         type_parts.append(f"{type_counts['fill_blank']} Fill in the Blanks")
-    type_summary = " + ".join(type_parts) or "10 questions"
+    type_summary = " + ".join(type_parts) or f"{total_q} questions"
     schedule_label = html.escape(get_schedule_label())
 
     if quiz_url:
@@ -1279,7 +1490,7 @@ def build_email_html(
             archive_block = f'<p style="margin: 12px 0 0; font-size: 13px;"><a href="{safe_archive}" style="color: #0284c7; text-decoration: none;">Browse all past Quizller tests →</a></p>'
         action_block = f"""
         <div style="margin: 22px 0; text-align: center;">
-          <a href="{safe_url}" style="display: inline-block; background: #0284c7; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 14px 26px; border-radius: 10px;">Take Today's 10-Word Quiz →</a>
+          <a href="{safe_url}" style="display: inline-block; background: #0284c7; color: #ffffff; text-decoration: none; font-weight: 700; font-size: 16px; padding: 14px 26px; border-radius: 10px;">Take Today's {total_q}-Question Quiz →</a>
           <p style="margin: 10px 0 0; font-size: 12.5px; color: #64748b;">Direct link: <a href="{safe_url}" style="color: #0284c7;">{safe_url}</a></p>
           {archive_block}
         </div>
@@ -1288,23 +1499,26 @@ def build_email_html(
         action_block = f"""
         <div style="background: #f1f5f9; border-left: 4px solid #0284c7; padding: 12px 14px; border-radius: 6px; margin: 16px 0;">
           <strong>How to take the test:</strong><br/>
-          Download and open the attached <code>{html.escape(attachment_name)}</code> file in any browser, solve the 10 questions, and click <strong>Submit Test &amp; View Answers</strong>.
+          Download and open the attached <code>{html.escape(attachment_name)}</code> file in any browser, solve the {total_q} questions, and click <strong>Submit Test &amp; View Answers</strong>.
         </div>
         """
+
+    sections_li = f"<li><strong>Sections:</strong> {html.escape(cat_summary)}</li>" if len(cat_counts) > 1 else ""
 
     return f"""
     <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; color: #1e293b; line-height: 1.6;">
       <div style="background: #0f172a; color: #f8fafc; padding: 22px 24px; border-radius: 14px 14px 0 0;">
-        <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #38bdf8;">Quizller Daily Vocabulary Agent</div>
+        <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #38bdf8;">Quizller Daily English Agent</div>
         <h2 style="margin: 8px 0 4px; font-size: 22px;">{html.escape(data['title'])}</h2>
         <div style="color: #94a3b8; font-size: 14px;">Date: {html.escape(data['date'])}</div>
       </div>
       <div style="border: 1px solid #cbd5e1; border-top: none; border-radius: 0 0 14px 14px; padding: 22px 24px; background: #ffffff;">
-        <p style="margin-top: 0;">Your daily <strong>10-word English vocabulary test</strong> is ready!</p>
+        <p style="margin-top: 0;">Your daily <strong>{total_q}-question English test</strong> is ready!</p>
         <ul style="padding-left: 20px; margin: 12px 0;">
-          <li><strong>Questions:</strong> 10 total ({html.escape(type_summary)})</li>
+          <li><strong>Questions:</strong> {total_q} total ({html.escape(type_summary)})</li>
+          {sections_li}
           <li><strong>Difficulty Mix:</strong> {html.escape(diff_summary)}</li>
-          <li><strong>After Submitting:</strong> Instant scorecard (your marked answer vs. correct answer), explanations, and <strong>all 12 tenses</strong> in example sentences for every word.</li>
+          <li><strong>After Submitting:</strong> Instant scorecard (your marked answer vs. correct answer), explanations, and <strong>all 12 tenses</strong> in example sentences for vocabulary words.</li>
         </ul>
         {action_block}
         <p style="color: #64748b; font-size: 13px; margin-bottom: 0;">Sent automatically by Quizller at {schedule_label}.</p>
@@ -1355,24 +1569,25 @@ def send_quiz_email(
         quiz_url = f"{clean_base}/quizzes/{html_path.name}"
         archive_url = f"{clean_base}/"
 
+    total_q = len(data["questions"])
     msg = EmailMessage()
-    msg["Subject"] = f"Quizller Daily 10-Word Test — {data['date']}"
+    msg["Subject"] = f"Quizller Daily {total_q}-Question Test — {data['date']}"
     msg["From"] = f"{cfg.get('app_name', 'Quizller')} <{sender}>"
     msg["To"] = recipient
 
     if quiz_url:
         plain_text = (
-            f"Your Quizller Daily 10-Word Test ({data['date']}) is ready!\n\n"
+            f"Your Quizller Daily {total_q}-Question Test ({data['date']}) is ready!\n\n"
             f"Open your quiz here: {quiz_url}\n"
             f"Browse all quizzes: {archive_url}\n\n"
-            "Complete the 10 questions (MCQs + Fill in the Blanks) and click "
-            "'Submit Test & View Answers' to see your scorecard and all 12 tenses for each word.\n"
+            f"Complete the {total_q} questions and click "
+            "'Submit Test & View Answers' to see your scorecard and all 12 tenses for vocabulary words.\n"
         )
     else:
         plain_text = (
-            f"Your Quizller Daily 10-Word Test ({data['date']}) is attached as {html_path.name}.\n"
-            "Open the attached HTML file in any browser, complete the 10 questions (MCQs + Fill in the Blanks),\n"
-            "and click 'Submit Test & View Answers' to see your scorecard and all 12 tenses for each word.\n"
+            f"Your Quizller Daily {total_q}-Question Test ({data['date']}) is attached as {html_path.name}.\n"
+            f"Open the attached HTML file in any browser, complete the {total_q} questions,\n"
+            "and click 'Submit Test & View Answers' to see your scorecard and all 12 tenses for vocabulary words.\n"
         )
     msg.set_content(plain_text)
     msg.add_alternative(

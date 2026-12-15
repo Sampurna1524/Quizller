@@ -1,4 +1,4 @@
-name: Daily Quizller 10-Word Test
+name: Daily Quizller 30-Question Test
 
 on:
   schedule:
@@ -42,7 +42,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Generate today's 10-word quiz JSON
+      - name: Generate today's 30-question quiz JSON
         id: gen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
