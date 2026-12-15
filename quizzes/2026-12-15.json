@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-15",
+  "title": "Daily 30-Question English Challenge — 2026-12-15",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "utterance",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the term 'utterance'?",
+      "options": [
+        "A written legal contract",
+        "A spoken word, statement, or vocal sound",
+        "The act of withdrawing a prior claim",
+        "A secret message transmitted between spies"
+      ],
+      "correct_answer": "A spoken word, statement, or vocal sound",
+      "accepted_answers": [
+        "A spoken word, statement, or vocal sound"
+      ],
+      "meaning": "A spoken word, statement, or vocal sound.",
+      "explanation": "An utterance refers to the act of vocalizing or a specific instance of something being said, particularly in the study of linguistics.",
+      "tenses": {
+        "Simple Present": "His every utterance is carefully documented by the court reporter.",
+        "Present Continuous": "The witness is making a strange utterance that confuses the jury.",
+        "Present Perfect": "The professor has analyzed every utterance made during the heated debate.",
+        "Present Perfect Continuous": "The linguist has been studying each utterance coming from the speaker for hours.",
+        "Simple Past": "The unexpected utterance startled everyone in the quiet room.",
+        "Past Continuous": "He was preparing his utterance when the moderator interrupted him.",
+        "Past Perfect": "She had finished her utterance before the timer sounded.",
+        "Past Perfect Continuous": "They had been rehearsing their final utterance for quite some time.",
+        "Simple Future": "Your next utterance will determine the outcome of the negotiation.",
+        "Future Continuous": "The audience will be listening to every utterance during the keynote speech.",
+        "Future Perfect": "By the end of the day, the clerk will have recorded every utterance.",
+        "Future Perfect Continuous": "The researcher will have been tracking each utterance for a full week by Friday."
+      }
+    },
+    {
+      "id": 2,
+      "word": "regimen",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which scenario best illustrates a 'regimen'?",
+      "options": [
+        "A sudden, unpredictable change in blood pressure",
+        "A structured plan of diet, exercise, or medical treatment",
+        "A microscopic organism that causes infection",
+        "The genetic code found within a cell's nucleus"
+      ],
+      "correct_answer": "A structured plan of diet, exercise, or medical treatment",
+      "accepted_answers": [
+        "A structured plan of diet, exercise, or medical treatment"
+      ],
+      "meaning": "A prescribed course of medical treatment, way of life, or diet for the promotion or restoration of health.",
+      "explanation": "A regimen implies a disciplined, organized approach to maintaining health, often prescribed by a professional.",
+      "tenses": {
+        "Simple Present": "The doctor prescribes a strict regimen for all heart patients.",
+        "Present Continuous": "The patient is following a new health regimen this month.",
+        "Present Perfect": "He has maintained a rigorous exercise regimen for five years.",
+        "Present Perfect Continuous": "She has been adhering to the dietary regimen since January.",
+        "Simple Past": "The physical therapist designed a daily regimen for my recovery.",
+        "Past Continuous": "I was researching a new nutritional regimen when the doctor called.",
+        "Past Perfect": "They had completed the recovery regimen before the season started.",
+        "Past Perfect Continuous": "The athlete had been following a strict training regimen for months prior to the injury.",
+        "Simple Future": "The clinic will implement a new wellness regimen next year.",
+        "Future Continuous": "The staff will be supervising the patient's daily regimen all week.",
+        "Future Perfect": "By next month, the group will have mastered the entire health regimen.",
+        "Future Perfect Continuous": "The researchers will have been testing the experimental regimen for a decade by then."
+      },
+      "category": "vocabulary"
+    },
+    {
+      "id": 3,
+      "word": "expedient",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "If a business decision is described as 'expedient', what does it imply?",
+      "options": [
+        "It is morally wrong and unethical",
+        "It is time-consuming and overly thorough",
+        "It is convenient and practical, though perhaps lacking in principle",
+        "It is based purely on long-term historical data"
+      ],
+      "correct_answer": "It is convenient and practical, though perhaps lacking in principle",
+      "accepted_answers": [
+        "It is convenient and practical, though perhaps lacking in principle"
+      ],
+      "meaning": "Convenient and practical, although possibly improper or immoral.",
+      "explanation": "An expedient action is one that gets the job done quickly and effectively to achieve a specific goal, often at the expense of deeper moral considerations.",
+      "tenses": {
+        "Simple Present": "This expedient solution saves the company significant money.",
+        "Present Continuous": "Management is seeking an expedient way to resolve the supply chain crisis.",
+        "Present Perfect": "The board has chosen the most expedient path forward.",
+        "Present Perfect Continuous": "They have been focusing on expedient measures rather than sustainable ones.",
+        "Simple Past": "The CEO made an expedient decision to avoid a public scandal.",
+        "Past Continuous": "The team was prioritizing expedient fixes while the system was crashing.",
+        "Past Perfect": "We had calculated the expedient result before the audit began.",
+        "Past Perfect Continuous": "He had been favoring expedient strategies throughout his tenure.",
+        "Simple Future": "The new policy will be an expedient fix for the current deficit.",
+        "Future Continuous": "The committee will be debating the most expedient approach tomorrow.",
+        "Future Perfect": "By the deadline, the firm will have implemented an expedient plan.",
+        "Future Perfect Continuous": "They will have been seeking expedient solutions for several months by the time we arrive."
+      },
+      "category": "vocabulary"
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Manumission",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What is the meaning of the word 'manumission' in historical contexts?",
+      "options": [
+        "The formal act of freeing a slave",
+        "A tax levied on imported grain",
+        "The construction of military fortifications",
+        "A decree excommunicating a heretic"
+      ],
+      "correct_answer": "The formal act of freeing a slave",
+      "accepted_answers": [
+        "The formal act of freeing a slave"
+      ],
+      "meaning": "The act of a slave owner releasing their slaves; liberation or emancipation.",
+      "explanation": "Manumission refers specifically to the legal or voluntary granting of freedom to an enslaved person, a significant concept in social and legal history.",
+      "tenses": {
+        "Simple Present": "Historians study manumission documents from ancient civilizations.",
+        "Present Continuous": "The archivist is examining a rare manumission decree from the eighteenth century.",
+        "Present Perfect": "Researchers have discovered numerous manumission records in the regional archives.",
+        "Present Perfect Continuous": "Scholarly groups have been analyzing manumission patterns across the empire for decades.",
+        "Simple Past": "The Roman master granted manumission to his loyal servant yesterday.",
+        "Past Continuous": "The historian was reviewing manumission papers when the library closed.",
+        "Past Perfect": "The family had secured manumission for their bondsman before the new laws took effect.",
+        "Past Perfect Continuous": "Legal experts had been debating the clauses of manumission for months prior to the vote.",
+        "Simple Future": "The museum will display a collection of authentic manumission certificates next month.",
+        "Future Continuous": "Specialists will be studying manumission trends throughout the symposium tomorrow.",
+        "Future Perfect": "By next year, the foundation will have digitized every recorded manumission document.",
+        "Future Perfect Continuous": "By the end of the decade, researchers will have been investigating historical manumission practices for twenty years."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Palimpsest",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best describes a 'palimpsest'?",
+      "options": [
+        "A manuscript material where original writing has been scraped off to make room for new text",
+        "A curved architectural vault supporting a heavy dome",
+        "A specialized tool used for precision glass-cutting",
+        "An intricate mechanical clockwork mechanism"
+      ],
+      "correct_answer": "A manuscript material where original writing has been scraped off to make room for new text",
+      "accepted_answers": [
+        "A manuscript material where original writing has been scraped off to make room for new text"
+      ],
+      "meaning": "A manuscript or piece of writing material on which the original writing has been effaced to make room for later writing, but of which traces remain.",
+      "explanation": "A palimpsest historically refers to parchment reused multiple times, where older faded layers can often be recovered using modern imaging technology.",
+      "tenses": {
+        "Simple Present": "The medievalist examines a delicate palimpsest under ultraviolet light.",
+        "Present Continuous": "The conservationist is restoring a centuries-old palimpsest in the laboratory.",
+        "Present Perfect": "Scientists have uncovered hidden text beneath the surface of the palimpsest.",
+        "Present Perfect Continuous": "Researchers have been studying this palimpsest to reveal its original writings.",
+        "Simple Past": "The monk prepared a palimpsest when writing supplies became scarce.",
+        "Past Continuous": "The scholar was reading the palimpsest when the electricity failed.",
+        "Past Perfect": "Someone had scraped the original ink from the palimpsest before the new text was added.",
+        "Past Perfect Continuous": "Experts had been analyzing the palimpsest for hours before they spotted the faint letters.",
+        "Simple Future": "The university library will exhibit the rare palimpsest next spring.",
+        "Future Continuous": "Technicians will be scanning the palimpsest throughout the upcoming conference.",
+        "Future Perfect": "By next week, the team will have deciphered the hidden layers of the palimpsest.",
+        "Future Perfect Continuous": "By then, conservators will have been preserving the fragile palimpsest for nearly a year."
+      }
+    },
+    {
+      "id": 6,
+      "word": "judicious",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "A person who is 'judicious' in their behavior is best described as:",
+      "options": [
+        "Highly emotional and prone to outbursts",
+        "Having or showing good judgment and sense",
+        "Extremely shy and reluctant to speak",
+        "Careless with details and prone to errors"
+      ],
+      "correct_answer": "Having or showing good judgment and sense",
+      "accepted_answers": [
+        "Having or showing good judgment and sense"
+      ],
+      "meaning": "Having, showing, or done with good judgment or sense.",
+      "explanation": "A judicious individual weighs the consequences and benefits of their actions carefully, reflecting wisdom and sound decision-making.",
+      "tenses": {
+        "Simple Present": "A judicious leader always considers the long-term impact of their choices.",
+        "Present Continuous": "The committee is being judicious in its selection process.",
+        "Present Perfect": "The advisor has provided judicious counsel throughout the crisis.",
+        "Present Perfect Continuous": "She has been acting in a judicious manner since she took office.",
+        "Simple Past": "The manager made a judicious choice when hiring the new staff.",
+        "Past Continuous": "He was being very judicious while reviewing the confidential files.",
+        "Past Perfect": "They had applied a judicious approach to the budget cuts.",
+        "Past Perfect Continuous": "The board had been waiting for a more judicious time to announce the merger.",
+        "Simple Future": "Your judicious handling of this matter will be appreciated.",
+        "Future Continuous": "The judge will be making judicious decisions throughout the trial.",
+        "Future Perfect": "By next week, the team will have completed a judicious review of the project.",
+        "Future Perfect Continuous": "They will have been exercising judicious caution for several days by then."
+      },
+      "category": "vocabulary"
+    },
+    {
+      "id": 7,
+      "word": "pacific",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which situation best characterizes a 'pacific' approach to diplomacy?",
+      "options": [
+        "Aggressive posturing to intimidate an opponent",
+        "Seeking to maintain peace and avoid conflict",
+        "Demanding immediate concessions through threats",
+        "Ignoring international laws to gain an advantage"
+      ],
+      "correct_answer": "Seeking to maintain peace and avoid conflict",
+      "accepted_answers": [
+        "Seeking to maintain peace and avoid conflict"
+      ],
+      "meaning": "Tending to lessen conflict; peaceable.",
+      "explanation": "A pacific approach is defined by a desire for tranquility and the resolution of issues through non-violent, diplomatic means.",
+      "tenses": {
+        "Simple Present": "The envoy promotes a pacific resolution to the border dispute.",
+        "Present Continuous": "The government is taking a pacific stance to de-escalate tensions.",
+        "Present Perfect": "The organization has fostered a pacific environment for decades.",
+        "Present Perfect Continuous": "They have been maintaining a pacific dialogue since the treaty was signed.",
+        "Simple Past": "The diplomat offered a pacific gesture during the summit.",
+        "Past Continuous": "Both nations were pursuing pacific goals before the incident occurred.",
+        "Past Perfect": "The mediator had proposed a pacific agreement before the hostilities escalated.",
+        "Past Perfect Continuous": "The council had been advocating for a pacific settlement for months.",
+        "Simple Future": "The new treaty will encourage a more pacific relationship between the states.",
+        "Future Continuous": "The delegates will be exploring pacific options for the duration of the meeting.",
+        "Future Perfect": "By the end of the year, both sides will have established a pacific framework.",
+        "Future Perfect Continuous": "The diplomats will have been working toward a pacific future for years by the time the plan succeeds."
+      },
+      "category": "vocabulary"
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Dysphagia",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Choose the medical condition that corresponds to 'dysphagia'.",
+      "options": [
+        "Difficulty or discomfort in swallowing",
+        "A chronic ringing or buzzing in the ears",
+        "Involuntary tremors of the upper limbs",
+        "Extreme sensitivity to bright lights"
+      ],
+      "correct_answer": "Difficulty or discomfort in swallowing",
+      "accepted_answers": [
+        "Difficulty or discomfort in swallowing"
+      ],
+      "meaning": "Difficulty or discomfort in swallowing, as a symptom of a disease.",
+      "explanation": "Dysphagia is a clinical term used in medicine and gastroenterology to describe issues that impair a patient's ability to swallow food or liquids safely.",
+      "tenses": {
+        "Simple Present": "Dysphagia affects many elderly patients following a stroke.",
+        "Present Continuous": "The clinical team is evaluating the patient's severe dysphagia.",
+        "Present Perfect": "The speech therapist has treated several cases of dysphagia this week.",
+        "Present Perfect Continuous": "Medical specialists have been researching new therapies for chronic dysphagia.",
+        "Simple Past": "The patient developed acute dysphagia after the surgical procedure.",
+        "Past Continuous": "The nurse was monitoring the patient while dysphagia symptoms worsened.",
+        "Past Perfect": "The physician had diagnosed the underlying cause of the dysphagia prior to treatment.",
+        "Past Perfect Continuous": "The patient had been experiencing intermittent dysphagia for months before seeking help.",
+        "Simple Future": "The specialist will assess the severity of the dysphagia tomorrow morning.",
+        "Future Continuous": "The medical staff will be tracking the patient's dysphagia symptoms throughout the day.",
+        "Future Perfect": "By next month, the therapy program will have alleviated the patient's dysphagia.",
+        "Future Perfect Continuous": "By the end of the trial, researchers will have been studying dysphagia treatments for five years."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Expropriation",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the legal term 'expropriation' mean?",
+      "options": [
+        "The action of a state or authority taking property from its owner for public use or benefit",
+        "The formal transfer of copyright to a commercial publisher",
+        "The legal annulment of a binding corporate contract",
+        "The expulsion of a diplomat from a foreign country"
+      ],
+      "correct_answer": "The action of a state or authority taking property from its owner for public use or benefit",
+      "accepted_answers": [
+        "The action of a state or authority taking property from its owner for public use or benefit"
+      ],
+      "meaning": "The action by the state or an authority of taking property from its owner for public use or public interest.",
+      "explanation": "Expropriation involves sovereign power seizing private assets, typically accompanied by compensation, for infrastructure projects or public welfare.",
+      "tenses": {
+        "Simple Present": "The government initiates expropriation proceedings when building new highways.",
+        "Present Continuous": "The municipality is planning the expropriation of several abandoned plots.",
+        "Present Perfect": "The state has authorized the expropriation of land for the railway extension.",
+        "Present Perfect Continuous": "Legal scholars have been debating the ethics of property expropriation for years.",
+        "Simple Past": "The council enacted expropriation measures to expand the public park last year.",
+        "Past Continuous": "The lawyers were contesting the expropriation order while construction paused.",
+        "Past Perfect": "The agency had completed the expropriation process before the lawsuit was filed.",
+        "Past Perfect Continuous": "The affected citizens had been fighting the expropriation decision for months.",
+        "Simple Future": "The administration will announce the expropriation details next Tuesday.",
+        "Future Continuous": "The committee will be reviewing expropriation claims throughout the afternoon.",
+        "Future Perfect": "By next month, the state will have finalized the expropriation of the disputed territory.",
+        "Future Perfect Continuous": "By then, the courts will have been hearing expropriation appeals for a full year."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Acerbic",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which of the following describes someone with an 'acerbic' attitude or tone?",
+      "options": [
+        "Sharp and forthright, often featuring biting or cynical wit",
+        "Excessively cheerful and easily excitable",
+        "Deeply remorseful and seeking penance",
+        "Hesitant and lacking in self-confidence"
+      ],
+      "correct_answer": "Sharp and forthright, often featuring biting or cynical wit",
+      "accepted_answers": [
+        "Sharp and forthright, often featuring biting or cynical wit"
+      ],
+      "meaning": "Of a comment or speaking style: sharp and forthright; sour or bitter in taste.",
+      "explanation": "Acerbic describes a harsh, cutting, yet often clever demeanor or critique that leaves little room for sugarcoating.",
+      "tenses": {
+        "Simple Present": "The critic delivers acerbic reviews that often sting authors.",
+        "Present Continuous": "She is adopting an acerbic tone during the political debate.",
+        "Present Perfect": "The columnist has maintained an acerbic writing style throughout her career.",
+        "Present Perfect Continuous": "Critics have been using acerbic language to describe the new film.",
+        "Simple Past": "His acerbic remark silenced everyone in the conference room.",
+        "Past Continuous": "The commentator was making acerbic jokes about the corporate bailout.",
+        "Past Perfect": "She had offered an acerbic critique before anyone else could speak.",
+        "Past Perfect Continuous": "He had been displaying an acerbic attitude all evening long.",
+        "Simple Future": "The reviewer will likely publish an acerbic commentary on the performance.",
+        "Future Continuous": "The satirist will be delivering acerbic punchlines during the broadcast.",
+        "Future Perfect": "By the end of the season, the host will have offended many with her acerbic wit.",
+        "Future Perfect Continuous": "By next year, he will have been writing acerbic essays for two decades."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "Keystone",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Keystone\"?",
+      "options": [
+        "Cornerstone",
+        "Foundation",
+        "Structure",
+        "Architrave"
+      ],
+      "correct_answer": "Cornerstone",
+      "accepted_answers": [
+        "Cornerstone"
+      ],
+      "meaning": "The central principle or part on which all else depends.",
+      "explanation": "A keystone is the central wedge in an arch that locks others in place; 'cornerstone' similarly denotes the essential foundation of a system."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "Belief",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Belief\"?",
+      "options": [
+        "Conviction",
+        "Hypothesis",
+        "Assumption",
+        "Precept"
+      ],
+      "correct_answer": "Conviction",
+      "accepted_answers": [
+        "Conviction"
+      ],
+      "meaning": "An acceptance that a statement is true or that something exists.",
+      "explanation": "Conviction is a firm persuasion or belief. The other options refer to unproven ideas or rules rather than the state of belief itself."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "Nuance",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Nuance\"?",
+      "options": [
+        "Subtlety",
+        "Precision",
+        "Clarity",
+        "Emphasis"
+      ],
+      "correct_answer": "Subtlety",
+      "accepted_answers": [
+        "Subtlety"
+      ],
+      "meaning": "A subtle difference in or shade of meaning, expression, or sound.",
+      "explanation": "Nuance refers to a fine, delicate distinction; 'subtlety' is the closest synonym because it denotes a lack of obviousness."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "Covenant",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Covenant\"?",
+      "options": [
+        "Compact",
+        "Decree",
+        "Charter",
+        "Statute"
+      ],
+      "correct_answer": "Compact",
+      "accepted_answers": [
+        "Compact"
+      ],
+      "meaning": "An agreement, usually formal, between two or more parties.",
+      "explanation": "A covenant is a solemn promise or agreement, synonymous with a compact. The others refer to legal mandates or organizational documents."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "Imprimatur",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Imprimatur\"?",
+      "options": [
+        "Sanction",
+        "Directive",
+        "Mandate",
+        "Statute"
+      ],
+      "correct_answer": "Sanction",
+      "accepted_answers": [
+        "Sanction"
+      ],
+      "meaning": "An official license or permission to print or publish, or general approval.",
+      "explanation": "Imprimatur implies formal approval or endorsement; 'sanction' in its positive sense serves as an exact synonym."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: collective-nouns",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The committee are meeting today to discuss the proposal.\"",
+      "options": [
+        "The committee",
+        "are meeting",
+        "today to discuss",
+        "the proposal."
+      ],
+      "correct_answer": "are meeting",
+      "accepted_answers": [
+        "are meeting"
+      ],
+      "meaning": "Corrected: The committee is meeting today to discuss the proposal.",
+      "explanation": "Collective nouns like 'committee' take a singular verb when the group acts as a single unit. 'Are' should be 'is'."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: neither-nor",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Neither the manager nor the employees has arrived yet.\"",
+      "options": [
+        "Neither the manager",
+        "nor the employees",
+        "has arrived",
+        "yet."
+      ],
+      "correct_answer": "has arrived",
+      "accepted_answers": [
+        "has arrived"
+      ],
+      "meaning": "Corrected: Neither the manager nor the employees have arrived yet.",
+      "explanation": "In neither/nor constructions, the verb must agree with the closer subject. Since 'employees' is plural, the verb must be 'have'."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "pronoun-case: whom",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The person who I selected for the position is very capable.\"",
+      "options": [
+        "The person",
+        "who I",
+        "selected for the",
+        "position is very capable."
+      ],
+      "correct_answer": "who I",
+      "accepted_answers": [
+        "who I"
+      ],
+      "meaning": "Corrected: The person whom I selected for the position is very capable.",
+      "explanation": "The relative pronoun functions as the object of the verb 'selected', so the objective case 'whom' is required."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "conditional: mixed-tense",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"If he had studied harder, he will have passed the exam.\"",
+      "options": [
+        "If he had studied",
+        "harder,",
+        "he will have passed",
+        "the exam."
+      ],
+      "correct_answer": "he will have passed",
+      "accepted_answers": [
+        "he will have passed"
+      ],
+      "meaning": "Corrected: If he had studied harder, he would have passed the exam.",
+      "explanation": "This is a third conditional sentence; the 'if' clause uses the past perfect, so the main clause must use 'would have' + past participle."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "determiner: fewer-less",
+      "part_of_speech": "Grammar • Determiners",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"There were less students in the library today than yesterday.\"",
+      "options": [
+        "There were",
+        "less students",
+        "in the library",
+        "today than yesterday."
+      ],
+      "correct_answer": "less students",
+      "accepted_answers": [
+        "less students"
+      ],
+      "meaning": "Corrected: There were fewer students in the library today than yesterday.",
+      "explanation": "'Fewer' is used for countable nouns (students), while 'less' is used for uncountable quantities. 'Fewer' is the correct choice here."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Liquidity",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The degree to which an asset or security can be quickly bought or sold in the market without affecting its price.\"",
+      "options": [
+        "Liquidity",
+        "Levy",
+        "Liability",
+        "Lien"
+      ],
+      "correct_answer": "Liquidity",
+      "accepted_answers": [
+        "Liquidity"
+      ],
+      "meaning": "The ease with which an asset can be converted into cash.",
+      "explanation": "Liquidity refers to market efficiency in converting assets. Liability is a debt, a levy is a tax, and a lien is a legal claim."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "Hyperbole",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"An extravagant statement or figure of speech not intended to be taken literally.\"",
+      "options": [
+        "Homily",
+        "Hyperbole",
+        "Harridan",
+        "Heuristic"
+      ],
+      "correct_answer": "Hyperbole",
+      "accepted_answers": [
+        "Hyperbole"
+      ],
+      "meaning": "Exaggerated statements not meant to be literal.",
+      "explanation": "Hyperbole is a rhetorical device for emphasis. Homily is a sermon, harridan is a scolding woman, and heuristic is a problem-solving approach."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Geotropism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The growth of the parts of plants with respect to the force of gravity.\"",
+      "options": [
+        "Geotropism",
+        "Gradiometer",
+        "Geodesy",
+        "Glaciation"
+      ],
+      "correct_answer": "Geotropism",
+      "accepted_answers": [
+        "Geotropism"
+      ],
+      "meaning": "Plant growth response to gravitational fields.",
+      "explanation": "Geotropism is a biological phenomenon in botany. Geodesy is earth measurement, gradiometer measures field variations, and glaciation is ice coverage."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Hematoma",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A localized swelling that is filled with blood caused by a break in the wall of a blood vessel.\"",
+      "options": [
+        "Hematoma",
+        "Hemoglobin",
+        "Hemorrhage",
+        "Hemostasis"
+      ],
+      "correct_answer": "Hematoma",
+      "accepted_answers": [
+        "Hematoma"
+      ],
+      "meaning": "A collection of blood outside of blood vessels, often resulting from injury.",
+      "explanation": "A hematoma is specifically the mass of clotted blood within a tissue. Hemoglobin refers to a protein, hemorrhage refers to the flow of blood, and hemostasis is the process of stopping bleeding."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Suzerainty",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A situation in which a powerful state controls the foreign policy and international relations of a tributary state while allowing internal autonomy.\"",
+      "options": [
+        "Suzerainty",
+        "Sovereignty",
+        "Superordination",
+        "Syndication"
+      ],
+      "correct_answer": "Suzerainty",
+      "accepted_answers": [
+        "Suzerainty"
+      ],
+      "meaning": "The relationship between a dominant state and a dependent one where the latter has limited self-rule but lacks independent foreign power.",
+      "explanation": "Suzerainty describes a specific hierarchical geopolitical arrangement. It differs from sovereignty, which implies absolute independence, and superordination, which is a general term for rank."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "turn the corner",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"turn the corner\"",
+      "options": [
+        "To lose one's way",
+        "To pass the critical point",
+        "To ignore a problem",
+        "To rotate an object"
+      ],
+      "correct_answer": "To pass the critical point",
+      "accepted_answers": [
+        "To pass the critical point"
+      ],
+      "meaning": "To begin to improve after a period of difficulty.",
+      "explanation": "This idiom suggests moving past the worst phase of a situation. For example: 'After weeks of decline, the patient finally turned the corner.'"
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "bury the hatchet",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"bury the hatchet\"",
+      "options": [
+        "To hide evidence",
+        "To end a conflict",
+        "To build a fort",
+        "To prepare for war"
+      ],
+      "correct_answer": "To end a conflict",
+      "accepted_answers": [
+        "To end a conflict"
+      ],
+      "meaning": "To stop arguing and become friendly.",
+      "explanation": "It refers to the historical act of ceasing hostilities. Example: 'It is time for both parties to bury the hatchet and collaborate.'"
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "draw a line in the sand",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"draw a line in the sand\"",
+      "options": [
+        "To create an artistic boundary",
+        "To set a final limit",
+        "To retreat from a position",
+        "To measure a territory"
+      ],
+      "correct_answer": "To set a final limit",
+      "accepted_answers": [
+        "To set a final limit"
+      ],
+      "meaning": "To establish a boundary that cannot be crossed.",
+      "explanation": "This signals a point beyond which no further compromise is possible. Example: 'The union drew a line in the sand regarding wage cuts.'"
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "cook the books",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"cook the books\"",
+      "options": [
+        "To study accounting",
+        "To falsify financial records",
+        "To prepare a budget",
+        "To write a textbook"
+      ],
+      "correct_answer": "To falsify financial records",
+      "accepted_answers": [
+        "To falsify financial records"
+      ],
+      "meaning": "To manipulate financial data to hide fraud.",
+      "explanation": "This idiom is used in business to describe dishonest accounting practices. Example: 'The firm went bankrupt after the CEO was caught cooking the books.'"
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "the calm before the storm",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"the calm before the storm\"",
+      "options": [
+        "A period of unusual tranquility preceding upheaval",
+        "A weather forecast report",
+        "The end of a long struggle",
+        "An unexpected peaceful discovery"
+      ],
+      "correct_answer": "A period of unusual tranquility preceding upheaval",
+      "accepted_answers": [
+        "A period of unusual tranquility preceding upheaval"
+      ],
+      "meaning": "A quiet time before a chaotic event.",
+      "explanation": "This reflects the deceptive silence often observed before major disturbances. Example: 'The quiet morning was just the calm before the storm of the election results.'"
+    }
+  ]
+}

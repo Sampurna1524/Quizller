@@ -169,6 +169,40 @@
     "diurnal",
     "gantry",
     "apriorism",
-    "reification"
+    "reification",
+    "utterance",
+    "regimen",
+    "expedient",
+    "Manumission",
+    "Palimpsest",
+    "judicious",
+    "pacific",
+    "Dysphagia",
+    "Expropriation",
+    "Acerbic",
+    "Keystone",
+    "Belief",
+    "Nuance",
+    "Covenant",
+    "Imprimatur",
+    "Liquidity",
+    "Hyperbole",
+    "Geotropism",
+    "Hematoma",
+    "Suzerainty"
+  ],
+  "used_idioms": [
+    "turn the corner",
+    "bury the hatchet",
+    "draw a line in the sand",
+    "cook the books",
+    "the calm before the storm"
+  ],
+  "used_error_spotting": [
+    "subject-verb-agreement: collective-nouns",
+    "subject-verb-agreement: neither-nor",
+    "pronoun-case: whom",
+    "conditional: mixed-tense",
+    "determiner: fewer-less"
   ]
 }
