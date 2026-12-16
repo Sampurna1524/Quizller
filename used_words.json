@@ -189,20 +189,50 @@
     "Hyperbole",
     "Geotropism",
     "Hematoma",
-    "Suzerainty"
+    "Suzerainty",
+    "Homeostasis",
+    "Syllogism",
+    "Caste",
+    "Ullage",
+    "Haggling",
+    "Vaporization",
+    "Warmonger",
+    "Junto",
+    "Fundament",
+    "Maudlin",
+    "negotiation",
+    "codify",
+    "latent",
+    "eloquence",
+    "penchant",
+    "Truce",
+    "Obelisk",
+    "Paranoia",
+    "Perjury",
+    "Tensegrity"
   ],
   "used_idioms": [
     "turn the corner",
     "bury the hatchet",
     "draw a line in the sand",
     "cook the books",
-    "the calm before the storm"
+    "the calm before the storm",
+    "weather the storm",
+    "cast in stone",
+    "hold all the aces",
+    "split hairs",
+    "watershed moment"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
     "subject-verb-agreement: neither-nor",
     "pronoun-case: whom",
     "conditional: mixed-tense",
-    "determiner: fewer-less"
+    "determiner: fewer-less",
+    "pronoun-case: relative-whom",
+    "verb-tense: consistency",
+    "modifier: dangling-modifier",
+    "conditional-past-perfect: had-known",
+    "conditional: past-subjunctive"
   ]
 }

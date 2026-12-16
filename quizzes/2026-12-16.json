@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-16",
+  "title": "Daily 30-Question English Challenge — 2026-12-16",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Homeostasis",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the biological term 'homeostasis' refer to?",
+      "options": [
+        "The tendency toward a relatively stable equilibrium between interdependent elements",
+        "The rapid uncontrolled division of abnormal cells in the body",
+        "The breakdown of complex food molecules into simpler energy forms",
+        "The genetic mutation rate over multiple generations"
+      ],
+      "correct_answer": "The tendency toward a relatively stable equilibrium between interdependent elements",
+      "accepted_answers": [
+        "The tendency toward a relatively stable equilibrium between interdependent elements"
+      ],
+      "meaning": "The ability or tendency of a living organism, cell, or group to maintain internal equilibrium by adjusting its physiological processes.",
+      "explanation": "Homeostasis comes from Greek roots meaning 'same' and 'steady', describing how biological systems regulate internal conditions to maintain stability.",
+      "tenses": {
+        "Simple Present": "The human body maintains homeostasis despite external temperature fluctuations.",
+        "Present Continuous": "The biological system is actively regulating homeostasis to keep the patient stable.",
+        "Present Perfect": "Researchers have documented how the organism has preserved homeostasis under stress.",
+        "Present Perfect Continuous": "The medical team has been monitoring how the patient's body has been maintaining homeostasis.",
+        "Simple Past": "The clinical trial demonstrated how the drug restored homeostasis in mice.",
+        "Past Continuous": "The biological mechanism was maintaining homeostasis while the fever spiked.",
+        "Past Perfect": "By the time treatment began, the body had lost its natural homeostasis.",
+        "Past Perfect Continuous": "The cellular system had been striving to achieve homeostasis before the intervention failed.",
+        "Simple Future": "This therapy will help the patient's cells maintain homeostasis.",
+        "Future Continuous": "The monitoring equipment will be tracking how the body is maintaining homeostasis.",
+        "Future Perfect": "By tomorrow, the recovery process will have restored full homeostasis.",
+        "Future Perfect Continuous": "The biological pathways will have been regulating homeostasis continuously for forty-eight hours."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Syllogism",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines a 'syllogism' in rhetoric and logic?",
+      "options": [
+        "An instance of rhetorical repetition at the beginning of successive sentences",
+        "A formal argument consisting of a major premise, a minor premise, and a conclusion",
+        "An emotionally charged appeal intended to distract from the core debate",
+        "A deliberate exaggeration used for dramatic rhetorical effect"
+      ],
+      "correct_answer": "A formal argument consisting of a major premise, a minor premise, and a conclusion",
+      "accepted_answers": [
+        "A formal argument consisting of a major premise, a minor premise, and a conclusion"
+      ],
+      "meaning": "A structured deductive argument where a conclusion is drawn from two given or assumed propositions.",
+      "explanation": "A syllogism is a fundamental tool in formal logic and rhetoric, establishing a conclusion through deductive reasoning from established premises.",
+      "tenses": {
+        "Simple Present": "A classic syllogism connects a broad premise to a specific conclusion.",
+        "Present Continuous": "The professor is explaining how a syllogism works in classical rhetoric.",
+        "Present Perfect": "Logicians have analyzed this complex syllogism for centuries.",
+        "Present Perfect Continuous": "The students have been studying logical syllogisms all semester.",
+        "Simple Past": "Aristotle formulated the foundational rules of the syllogism.",
+        "Past Continuous": "The rhetorician was constructing a clever syllogism during the debate.",
+        "Past Perfect": "The speaker had already introduced the primary syllogism before the audience interrupted.",
+        "Past Perfect Continuous": "The philosophers had been debating the validity of that syllogism for hours.",
+        "Simple Future": "The textbook will illustrate each step of the syllogism.",
+        "Future Continuous": "The lecturer will be breaking down a famous syllogism tomorrow.",
+        "Future Perfect": "By the end of the course, students will have mastered the syllogism.",
+        "Future Perfect Continuous": "The research team will have been examining rhetorical syllogisms for a year by next spring."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Caste",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the historical and sociological term 'caste' refer to?",
+      "options": [
+        "A hereditary social class distinguished by relative degrees of status and rigid cultural boundaries",
+        "An ancient nomadic tribal alliance formed for mutual military defense",
+        "A seasonal agricultural festival celebrating the harvest of staple grains",
+        "A regional administrative district governed by elected elders"
+      ],
+      "correct_answer": "A hereditary social class distinguished by relative degrees of status and rigid cultural boundaries",
+      "accepted_answers": [
+        "A hereditary social class distinguished by relative degrees of status and rigid cultural boundaries"
+      ],
+      "meaning": "Any of the hereditary social classes in traditional societies that restrict the occupation of their members and their association with other classes.",
+      "explanation": "Caste systems have historically structured various ancient and modern societies, heavily influencing social stratification, marriage, and occupation.",
+      "tenses": {
+        "Simple Present": "A rigid caste system shapes social interactions in several historical texts.",
+        "Present Continuous": "Sociologists are examining how modern economic shifts are altering traditional caste boundaries.",
+        "Present Perfect": "Modern legislation has dismantled many formal caste restrictions.",
+        "Present Perfect Continuous": "Historians have been studying ancient caste structures for decades.",
+        "Simple Past": "The ancient society maintained a strict caste hierarchy for centuries.",
+        "Past Continuous": "The community was slowly overcoming strict caste divisions during the reform period.",
+        "Past Perfect": "Before the revolution, the ruling caste had dominated all political offices.",
+        "Past Perfect Continuous": "The anthropologist had been researching local caste dynamics prior to the policy changes.",
+        "Simple Future": "Future historical analyses will continue to evaluate the impact of caste systems.",
+        "Future Continuous": "Researchers will be tracking how social mobility affects traditional caste identities.",
+        "Future Perfect": "By next decade, legal reforms will have reshaped traditional caste limitations.",
+        "Future Perfect Continuous": "Sociologists will have been investigating caste evolution for generations by the time the archive opens."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Ullage",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What is the primary definition of the architectural and storage term 'ullage'?",
+      "options": [
+        "The unfilled space in a container, cask, or tank above the liquid",
+        "A decorative stonework framing around a medieval arched doorway",
+        "The structural reinforcement beams used in high-altitude masonry",
+        "A specialized sealant applied to wooden timber joints to prevent rot"
+      ],
+      "correct_answer": "The unfilled space in a container, cask, or tank above the liquid",
+      "accepted_answers": [
+        "The unfilled space in a container, cask, or tank above the liquid"
+      ],
+      "meaning": "The amount by which a container falls short of being full, especially the empty space left in a barrel or tank.",
+      "explanation": "Ullage refers to the headspace inside a vessel containing liquid, a critical concept in both industrial storage technology and traditional craft brewing or winemaking.",
+      "tenses": {
+        "Simple Present": "The cooper measures the ullage in each oak cask.",
+        "Present Continuous": "The technician is calculating the exact ullage of the chemical tank.",
+        "Present Perfect": "The winery has reduced the ullage to prevent oxidation.",
+        "Present Perfect Continuous": "They have been monitoring the ullage levels for several hours.",
+        "Simple Past": "The inspector checked the ullage of the barrel yesterday.",
+        "Past Continuous": "The apprentice was recording the ullage when the valve leaked.",
+        "Past Perfect": "The vessel had maintained a stable ullage before the temperature rose.",
+        "Past Perfect Continuous": "The engineers had been tracking the ullage fluctuations all morning.",
+        "Simple Future": "The manager will verify the ullage tomorrow morning.",
+        "Future Continuous": "The sensors will be tracking the ullage throughout the brewing process.",
+        "Future Perfect": "By next week, the team will have corrected the ullage issues in all tanks.",
+        "Future Perfect Continuous": "By tomorrow, the system will have been measuring ullage for twenty-four hours."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Haggling",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best defines 'haggling' in an economic context?",
+      "options": [
+        "Disputing or bargaining persistently over the terms of a purchase or price",
+        "Silently hoarding rare assets to manipulate market liquidity",
+        "Deliberately undervaluing a competitor's stock to force a buyout",
+        "Regulating international trade tariffs through formal treaties"
+      ],
+      "correct_answer": "Disputing or bargaining persistently over the terms of a purchase or price",
+      "accepted_answers": [
+        "Disputing or bargaining persistently over the terms of a purchase or price"
+      ],
+      "meaning": "Fierce or persistent bargaining over the price of something.",
+      "explanation": "Haggling is a traditional market strategy where buyer and seller negotiate back and forth to reach a mutually agreeable transaction price.",
+      "tenses": {
+        "Simple Present": "Market vendors dislike haggling over small sums of money.",
+        "Present Continuous": "The merchant is haggling with a tourist over the antique rug.",
+        "Present Perfect": "They have finished haggling and finally agreed on a price.",
+        "Present Perfect Continuous": "The traders have been haggling since the market opened at dawn.",
+        "Simple Past": "She successfully haggled for a lower price on the textile.",
+        "Past Continuous": "He was haggling over the interest rate when the loan officer interrupted.",
+        "Past Perfect": "They had completed their haggling before the shop closed for lunch.",
+        "Past Perfect Continuous": "The businessmen had been haggling for hours before reaching a compromise.",
+        "Simple Future": "The buyer will begin haggling once the seller names his price.",
+        "Future Continuous": "The dealers will be haggling over wholesale rates throughout the afternoon.",
+        "Future Perfect": "By noon, they will have finished haggling over the property value.",
+        "Future Perfect Continuous": "By tomorrow, the committee will have been haggling over trade terms for three days."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Vaporization",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which scientific phenomenon is described by the term 'vaporization'?",
+      "options": [
+        "The direct transition of a substance from a solid state into a gas without passing through a liquid phase",
+        "The phase transition of a substance from a liquid or solid phase into a gaseous phase",
+        "The accumulation of moisture droplets on a surface due to temperature drops",
+        "The absorption of light energy by chemical molecules in the upper atmosphere"
+      ],
+      "correct_answer": "The phase transition of a substance from a liquid or solid phase into a gaseous phase",
+      "accepted_answers": [
+        "The phase transition of a substance from a liquid or solid phase into a gaseous phase"
+      ],
+      "meaning": "The phase transition of a substance from the liquid or solid state into the gas or vapor state.",
+      "explanation": "Vaporization encompasses both boiling and evaporation, representing the physical process where molecules gain enough kinetic energy to enter the gas phase.",
+      "tenses": {
+        "Simple Present": "Extreme heat causes the rapid vaporization of surface water.",
+        "Present Continuous": "The laboratory equipment is measuring the vaporization rate of the volatile solvent.",
+        "Present Perfect": "Solar energy has driven the vaporization of millions of gallons of seawater.",
+        "Present Perfect Continuous": "Engineers have been monitoring the vaporization process inside the boiler system.",
+        "Simple Past": "The intense laser pulse caused instant vaporization of the metal coating.",
+        "Past Continuous": "The liquid was undergoing vaporization as the burner heated the flask.",
+        "Past Perfect": "By noon, complete vaporization of the morning dew had occurred.",
+        "Past Perfect Continuous": "The reactor had been sustaining high-temperature vaporization for hours before the shutdown.",
+        "Simple Future": "Increased atmospheric temperatures will accelerate the vaporization of lakes and reservoirs.",
+        "Future Continuous": "The sensor will be recording the vaporization rate throughout the experiment.",
+        "Future Perfect": "By tomorrow morning, total vaporization of the volatile compound will have finished.",
+        "Future Perfect Continuous": "The cooling system will have been managing the fluid vaporization cycle continuously for a week."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Warmonger",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What does the pejorative term 'warmonger' signify in political discourse?",
+      "options": [
+        "A diplomat who negotiates peace treaties during prolonged international crises",
+        "A military veteran who advocates for peaceful veteran reintegration programs",
+        "A political leader or activist who encourages or advocates for war or military conflict",
+        "A strategist who specializes in defensive fortifications and urban protection"
+      ],
+      "correct_answer": "A political leader or activist who encourages or advocates for war or military conflict",
+      "accepted_answers": [
+        "A political leader or activist who encourages or advocates for war or military conflict"
+      ],
+      "meaning": "A person who encourages or advocates aggression or warfare, especially a political leader.",
+      "explanation": "Warmonger is a critical label applied to individuals perceived as eager to start or promote military hostilities rather than pursuing diplomatic solutions.",
+      "tenses": {
+        "Simple Present": "The opposition party labels any aggressive leader a warmonger.",
+        "Present Continuous": "Political commentators are denouncing the pundit as a dangerous warmonger.",
+        "Present Perfect": "History has condemned several infamous warmongers for triggering global devastation.",
+        "Present Perfect Continuous": "Peace activists have been protesting against known warmongers outside the summit.",
+        "Simple Past": "The fiery speech exposed the senator as an unrepentant warmonger.",
+        "Past Continuous": "The media was painting the foreign minister as a warmonger during the crisis.",
+        "Past Perfect": "Before the peace accord was signed, the notorious warmonger had fled the country.",
+        "Past Perfect Continuous": "Critics had been accusing the regime's chief advisor of acting as a warmonger for months.",
+        "Simple Future": "Historians will judge whether that political figure was truly a warmonger.",
+        "Future Continuous": "Editorialists will be debating the influence of the modern warmonger in upcoming columns.",
+        "Future Perfect": "By the end of the inquiry, investigators will have exposed every covert warmonger.",
+        "Future Perfect Continuous": "Political scientists will have been studying the rhetoric of the warmonger for decades."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Junto",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the historical and sociological term 'junto' signify?",
+      "options": [
+        "A small group of people who secretly unite for political intrigue or governmental control",
+        "An ancient societal caste system based on hereditary craft guilds",
+        "A public assembly dedicated to the peaceful resolution of community disputes",
+        "A formal charter outlining cultural traditions in an indigenous tribe"
+      ],
+      "correct_answer": "A small group of people who secretly unite for political intrigue or governmental control",
+      "accepted_answers": [
+        "A small group of people who secretly unite for political intrigue or governmental control"
+      ],
+      "meaning": "A small group united in political intrigue or a secret cabal.",
+      "explanation": "A junto (often associated with political factions in history) refers to a clique or faction that conspires behind the scenes to steer societal or governmental affairs.",
+      "tenses": {
+        "Simple Present": "A secretive junto exerts immense influence over the local parliament.",
+        "Present Continuous": "The ruling junto is planning its next strategic political maneuver.",
+        "Present Perfect": "The powerful junto has overthrown the previous administration.",
+        "Present Perfect Continuous": "The conspiratorial junto has been operating in the shadows for months.",
+        "Simple Past": "A notorious junto ruled the province during the eighteenth century.",
+        "Past Continuous": "The rebel junto was meeting in secret when the guards arrived.",
+        "Past Perfect": "The political junto had seized power before the populace realized.",
+        "Past Perfect Continuous": "The cabal had been functioning as an unofficial junto for over a decade.",
+        "Simple Future": "A new political junto will likely emerge after the upcoming elections.",
+        "Future Continuous": "The underground junto will be plotting their strategy throughout the winter.",
+        "Future Perfect": "By next year, the hidden junto will have consolidated total control.",
+        "Future Perfect Continuous": "By the time the inquiry begins, the junto will have been operating undetected for years."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Fundament",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In philosophical and abstract reasoning, what does 'fundament' denote?",
+      "options": [
+        "The foundational basis, bedrock principle, or underlying base of a system",
+        "An elaborate counter-argument used to dismantle metaphysical theories",
+        "The sudden transition from abstract logic to empirical observation",
+        "A cyclical pattern recurring throughout intellectual history"
+      ],
+      "correct_answer": "The foundational basis, bedrock principle, or underlying base of a system",
+      "accepted_answers": [
+        "The foundational basis, bedrock principle, or underlying base of a system"
+      ],
+      "meaning": "An underlying principle, base, or foundation upon which a larger structure or theory rests.",
+      "explanation": "Fundament refers to the deep structural base or core axiom that supports philosophical frameworks or abstract arguments.",
+      "tenses": {
+        "Simple Present": "Logic serves as the fundamental basis of mathematical philosophy.",
+        "Present Continuous": "The philosopher is examining the core fundament of human consciousness.",
+        "Present Perfect": "Scholars have debated this epistemological fundament for centuries.",
+        "Present Perfect Continuous": "Thinkers have been questioning the traditional fundament of ethics for decades.",
+        "Simple Past": "Descartes established a new fundament for modern philosophical inquiry.",
+        "Past Continuous": "The professor was questioning the conceptual fundament during the lecture.",
+        "Past Perfect": "The thinker had dismantled the old fundament before introducing his own system.",
+        "Past Perfect Continuous": "Academics had been analyzing that metaphysical fundament long before its publication.",
+        "Simple Future": "Future epistemologists will examine the fundament of artificial reasoning.",
+        "Future Continuous": "Researchers will be testing the theoretical fundament throughout the project.",
+        "Future Perfect": "By next decade, science will have reshaped the fundament of our reality.",
+        "Future Perfect Continuous": "By then, philosophers will have been debating this fundament for over a hundred years."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Maudlin",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "How is the rhetorical and psychological term 'maudlin' best characterized in communication?",
+      "options": [
+        "Self-pityingly or tearfully sentimental, often through excessive emotionalism",
+        "Crisp, precise, and entirely devoid of emotional coloring",
+        "Aggressively persuasive and argumentative in public discourse",
+        "Sarcastic and biting in tone, designed to mock an opponent"
+      ],
+      "correct_answer": "Self-pityingly or tearfully sentimental, often through excessive emotionalism",
+      "accepted_answers": [
+        "Self-pityingly or tearfully sentimental, often through excessive emotionalism"
+      ],
+      "meaning": "Tearfully or weakly emotional; overly sentimental, often as a result of intoxication or self-pity.",
+      "explanation": "Maudlin describes speech or rhetoric that relies on exaggerated, sickly-sweet, or weeping sentimentality rather than genuine feeling or rational argument.",
+      "tenses": {
+        "Simple Present": "He often becomes maudlin when discussing his past regrets.",
+        "Present Continuous": "The speaker is growing increasingly maudlin during his closing remarks.",
+        "Present Perfect": "Her poetry has become rather maudlin in recent years.",
+        "Present Perfect Continuous": "The novelist has been adopting a maudlin tone throughout the narrative.",
+        "Simple Past": "His farewell speech turned maudlin toward the end of the evening.",
+        "Past Continuous": "The actor was delivering his lines in a maudlin fashion.",
+        "Past Perfect": "The character had grown maudlin after drinking too much wine.",
+        "Past Perfect Continuous": "He had been acting maudlin all night, wearying his friends.",
+        "Simple Future": "If he dwells on the past, his speech will become maudlin.",
+        "Future Continuous": "The critics will be calling the performance maudlin tomorrow.",
+        "Future Perfect": "By the end of the play, the protagonist will have grown thoroughly maudlin.",
+        "Future Perfect Continuous": "By midnight, he will have been lamenting in a maudlin way for hours."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "negotiation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"negotiation\"?",
+      "options": [
+        "bargaining",
+        "posturing",
+        "stalemate",
+        "veto"
+      ],
+      "correct_answer": "bargaining",
+      "accepted_answers": [
+        "bargaining"
+      ],
+      "meaning": "Discussion aimed at reaching an agreement.",
+      "explanation": "Bargaining directly shares the core concept of mutual discussion and compromise. Posturing, stalemate, and veto refer to adversarial stances rather than the collaborative exchange itself."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "codify",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"codify\"?",
+      "options": [
+        "systematize",
+        "repeal",
+        "obviate",
+        "nullify"
+      ],
+      "correct_answer": "systematize",
+      "accepted_answers": [
+        "systematize"
+      ],
+      "meaning": "To arrange laws or rules into a systematic code.",
+      "explanation": "Systematize means to organize according to a system, which aligns with codifying laws into a structured framework. Repeal, obviate, and nullify denote dismantling or avoiding rules rather than organizing them."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "latent",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"latent\"?",
+      "options": [
+        "dormant",
+        "manifest",
+        "tangible",
+        "explicit"
+      ],
+      "correct_answer": "dormant",
+      "accepted_answers": [
+        "dormant"
+      ],
+      "meaning": "Existing but not yet developed or manifest; hidden or concealed.",
+      "explanation": "Dormant shares the abstract quality of lying hidden or inactive until activated. Manifest, tangible, and explicit all point to overt, observable existence."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "eloquence",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"eloquence\"?",
+      "options": [
+        "fluency",
+        "brevity",
+        "murmur",
+        "stammer"
+      ],
+      "correct_answer": "fluency",
+      "accepted_answers": [
+        "fluency"
+      ],
+      "meaning": "Fluent or persuasive speaking or writing.",
+      "explanation": "Fluency captures the smooth and expressive command of language inherent to eloquence. Brevity refers only to shortness, while murmur and stammer represent impeded or subdued vocal delivery."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "penchant",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"penchant\"?",
+      "options": [
+        "predilection",
+        "aversion",
+        "repulsion",
+        "detachment"
+      ],
+      "correct_answer": "predilection",
+      "accepted_answers": [
+        "predilection"
+      ],
+      "meaning": "A strong or habitual liking for something or tendency to do something.",
+      "explanation": "Predilection is a formal synonym denoting a strong preference or bias toward something. Aversion, repulsion, and detachment represent negative or distant attitudes."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "pronoun-case: relative-whom",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The committee selected the candidate who the board interviewed last Friday.\"",
+      "options": [
+        "The committee selected",
+        "the candidate",
+        "who the board",
+        "interviewed last Friday."
+      ],
+      "correct_answer": "who the board",
+      "accepted_answers": [
+        "who the board"
+      ],
+      "meaning": "Corrected: The committee selected the candidate whom the board interviewed last Friday.",
+      "explanation": "The relative pronoun functions as the object of the verb 'interviewed' ('the board interviewed whom'), so the objective case 'whom' must be used instead of 'who'."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "verb-tense: consistency",
+      "part_of_speech": "Grammar • Tenses",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"When the diplomat arrived at the summit, she announces her country's new policy.\"",
+      "options": [
+        "When the diplomat",
+        "arrived at the summit,",
+        "she announces",
+        "her country's new policy."
+      ],
+      "correct_answer": "she announces",
+      "accepted_answers": [
+        "she announces"
+      ],
+      "meaning": "Corrected: When the diplomat arrived at the summit, she announced her country's new policy.",
+      "explanation": "The narrative takes place in the past, established by 'arrived'. The verb 'announces' improperly shifts to the present tense and should be past tense 'announced'."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "modifier: dangling-modifier",
+      "part_of_speech": "Grammar • Modifiers",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Walking through the historic district, the magnificent architecture astonished the visiting delegation.\"",
+      "options": [
+        "Walking through",
+        "the historic district,",
+        "the magnificent architecture",
+        "astonished the visiting delegation."
+      ],
+      "correct_answer": "Walking through",
+      "accepted_answers": [
+        "Walking through"
+      ],
+      "meaning": "Corrected: Walking through the historic district, the visiting delegation was astonished by the magnificent architecture.",
+      "explanation": "The participial phrase 'Walking through the historic district' dangles because the subject of the main clause is 'the magnificent architecture', which cannot walk. A human subject must perform the action."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "conditional-past-perfect: had-known",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"If the management would have anticipated the market crash, they would have diversified the portfolio sooner.\"",
+      "options": [
+        "If the management",
+        "would have anticipated",
+        "the market crash,",
+        "they would have diversified the portfolio sooner."
+      ],
+      "correct_answer": "would have anticipated",
+      "accepted_answers": [
+        "would have anticipated"
+      ],
+      "meaning": "Corrected: \"If the management had anticipated the market crash, they would have diversified the portfolio sooner.\"",
+      "explanation": "In third conditional clauses expressing a counterfactual past, the 'if' clause must use the past perfect tense ('had anticipated'), not the modal 'would have'."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "conditional: past-subjunctive",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Had the negotiators anticipated the gridlock, they will have modified their strategy beforehand.\"",
+      "options": [
+        "Had the negotiators anticipated",
+        "the gridlock,",
+        "they will have modified",
+        "their strategy beforehand."
+      ],
+      "correct_answer": "they will have modified",
+      "accepted_answers": [
+        "they will have modified"
+      ],
+      "meaning": "Corrected: Had the negotiators anticipated the gridlock, they would have modified their strategy beforehand.",
+      "explanation": "This is a third-conditional structure inverted without 'if'. The main clause requires 'would have' plus the past participle, not 'will have'."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Truce",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"An agreement between enemies or opponents to stop fighting or arguing for a certain time.\"",
+      "options": [
+        "Treaty",
+        "Truce",
+        "Tension",
+        "Turnover"
+      ],
+      "correct_answer": "Truce",
+      "accepted_answers": [
+        "Truce"
+      ],
+      "meaning": "An official cessation of hostilities for a specified period.",
+      "explanation": "A truce specifically denotes a temporary cessation of combat, whereas a treaty is a formal permanent settlement. Tension and turnover do not denote a ceasefire agreement."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "Obelisk",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A stone pillar, typically having a square or rectangular cross-section and a pyramidal top, set up as a monument or landmark.\"",
+      "options": [
+        "Overhang",
+        "Obelisk",
+        "Outwork",
+        "Octagon"
+      ],
+      "correct_answer": "Obelisk",
+      "accepted_answers": [
+        "Obelisk"
+      ],
+      "meaning": "A tall, four-sided, narrow tapering monument which ends in a pyramid-like shape at the top.",
+      "explanation": "An obelisk is a classical architectural monument matching this precise geometry. Overhang, outwork, and octagon refer to entirely different architectural features."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Paranoia",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A mental condition characterized by delusions of persecution, unwarranted jealousy, or exaggerated self-importance, typically worked into an organized system.\"",
+      "options": [
+        "Phobia",
+        "Panic",
+        "Paranoia",
+        "Paresis"
+      ],
+      "correct_answer": "Paranoia",
+      "accepted_answers": [
+        "Paranoia"
+      ],
+      "meaning": "A psychological state marked by intense and irrational mistrust or suspicion of others.",
+      "explanation": "Paranoia directly addresses systematic delusions of persecution. Phobia involves specific irrational fears, panic is an acute anxiety spike, and paresis is a muscular weakness condition."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Perjury",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The offense of willfully telling an untruth in a court after having taken an oath or affirmation.\"",
+      "options": [
+        "Pillage",
+        "Piracy",
+        "Perjury",
+        "Plagiarism"
+      ],
+      "correct_answer": "Perjury",
+      "accepted_answers": [
+        "Perjury"
+      ],
+      "meaning": "The crime of lying under oath during a legal proceeding.",
+      "explanation": "Perjury is specifically tied to false testimony under legal oath. Pillage refers to looting, piracy to unauthorized marine seizure, and plagiarism to intellectual theft."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Tensegrity",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The characteristic property of a structure that employs continuous tension members and discontinuous compression struts in a spatial network.\"",
+      "options": [
+        "Topology",
+        "Technology",
+        "Tectonics",
+        "Tensegrity"
+      ],
+      "correct_answer": "Tensegrity",
+      "accepted_answers": [
+        "Tensegrity"
+      ],
+      "meaning": "An architectural and structural principle combining tensional integrity and compression components.",
+      "explanation": "Tensegrity is the exact architectural portmanteau describing structures stabilized by balanced tension and compression. Topology, technology, and tectonics are broader academic or engineering domains."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "weather the storm",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"weather the storm\"",
+      "options": [
+        "To successfully survive a difficult period or crisis",
+        "To build a shelter before a heavy downpour begins",
+        "To analyze meteorological patterns for navigation",
+        "To cause intentional disruption in a calm environment"
+      ],
+      "correct_answer": "To successfully survive a difficult period or crisis",
+      "accepted_answers": [
+        "To successfully survive a difficult period or crisis"
+      ],
+      "meaning": "To endure a period of severe difficulty successfully.",
+      "explanation": "Derived from natural weather survival, the idiom metaphorically describes enduring hard times. For example: 'The company managed to weather the storm during the financial downturn.'"
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "cast in stone",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"cast in stone\"",
+      "options": [
+        "To carve decorative patterns on architectural facades",
+        "To be permanent, unalterable, or firmly decided",
+        "To bury building materials underground for foundations",
+        "To test structural integrity using heavy mineral blocks"
+      ],
+      "correct_answer": "To be permanent, unalterable, or firmly decided",
+      "accepted_answers": [
+        "To be permanent, unalterable, or firmly decided"
+      ],
+      "meaning": "Permanent and impossible to change.",
+      "explanation": "Drawing from the permanence of stone inscriptions, it means a plan cannot be modified. For example: 'Our schedule is flexible, so nothing is cast in stone yet.'"
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "hold all the aces",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"hold all the aces\"",
+      "options": [
+        "To dominate a negotiation or possess every advantage",
+        "To deceive opponents during high-stakes diplomatic talks",
+        "To distribute leadership roles evenly among all members",
+        "To conceal confidential documents from rival factions"
+      ],
+      "correct_answer": "To dominate a negotiation or possess every advantage",
+      "accepted_answers": [
+        "To dominate a negotiation or possess every advantage"
+      ],
+      "meaning": "To be in a position of complete control or supreme advantage.",
+      "explanation": "Originating from card games, it signifies having superior leverage. For example: 'Going into the summit with robust supply chains, the delegation held all the aces.'"
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "split hairs",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"split hairs\"",
+      "options": [
+        "To argue about extremely fine or trivial distinctions",
+        "To divide complex philosophical theories into fragments",
+        "To perform precise surgical operations on tissue samples",
+        "To simplify abstract reasoning for general audiences"
+      ],
+      "correct_answer": "To argue about extremely fine or trivial distinctions",
+      "accepted_answers": [
+        "To argue about extremely fine or trivial distinctions"
+      ],
+      "meaning": "To make petty distinctions that are unimportant.",
+      "explanation": "It refers to over-analyzing minor details in an argument. For example: 'Let's not split hairs over minor wording differences in the philosophical treatise.'"
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "watershed moment",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"watershed moment\"",
+      "options": [
+        "A heavy rainfall that disrupts outdoor scientific experiments",
+        "An inflection point marking a complete shift in a course of events",
+        "A natural geographical boundary separating river basins",
+        "An unexpected ecological disaster caused by climate variance"
+      ],
+      "correct_answer": "An inflection point marking a complete shift in a course of events",
+      "accepted_answers": [
+        "An inflection point marking a complete shift in a course of events"
+      ],
+      "meaning": "A turning point that changes the course of history or a situation.",
+      "explanation": "Based on a hydrological divide where water flows in a new direction, it denotes profound change. For example: 'The laboratory breakthrough proved to be a watershed moment in genetic research.'"
+    }
+  ]
+}
