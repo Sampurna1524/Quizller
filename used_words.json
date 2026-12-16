@@ -209,7 +209,27 @@
     "Obelisk",
     "Paranoia",
     "Perjury",
-    "Tensegrity"
+    "Tensegrity",
+    "Leukocyte",
+    "Upstream",
+    "Neutralize",
+    "vernacular",
+    "Homily",
+    "Surrender",
+    "Subsidy",
+    "tort",
+    "internecine",
+    "Undercroft",
+    "accretion",
+    "guild",
+    "proclivity",
+    "captious",
+    "jargon",
+    "Rafter",
+    "nepotism",
+    "Architrave",
+    "Bombast",
+    "Intermediation"
   ],
   "used_idioms": [
     "turn the corner",
@@ -221,7 +241,12 @@
     "cast in stone",
     "hold all the aces",
     "split hairs",
-    "watershed moment"
+    "watershed moment",
+    "cross the Rubicon",
+    "read between the lines",
+    "grasp at straws",
+    "beat around the bush",
+    "wear one's heart on one's sleeve"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -233,6 +258,11 @@
     "verb-tense: consistency",
     "modifier: dangling-modifier",
     "conditional-past-perfect: had-known",
-    "conditional: past-subjunctive"
+    "conditional: past-subjunctive",
+    "dangling-modifier: walking",
+    "determiners: fewer-less",
+    "compound-pluralization: sister-in-law",
+    "quantifier-error: little-vs-few",
+    "compound-pluralization: passer-by"
   ]
 }

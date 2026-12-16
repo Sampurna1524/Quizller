@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-17",
+  "title": "Daily 30-Question English Challenge — 2026-12-17",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Leukocyte",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following terms refers to a colorless cell of the immune system that circulates in the blood and body fluids, protecting the body against infectious disease and foreign invaders?",
+      "options": [
+        "Leukocyte",
+        "Erythrocyte",
+        "Platelet",
+        "Neuron"
+      ],
+      "correct_answer": "Leukocyte",
+      "accepted_answers": [
+        "Leukocyte"
+      ],
+      "meaning": "A white blood cell that fights infection.",
+      "explanation": "A leukocyte is a white blood cell essential for the immune system. Other cells like erythrocytes carry oxygen, platelets help clotting, and neurons transmit nerve signals.",
+      "tenses": {
+        "Simple Present": "A leukocyte protects the body against pathogens.",
+        "Present Continuous": "The laboratory technician is examining a leukocyte under the microscope.",
+        "Present Perfect": "The medical team has identified an elevated leukocyte count in the blood test.",
+        "Present Perfect Continuous": "Researchers have been studying how a leukocyte responds to infection for several hours.",
+        "Simple Past": "The doctor observed a high leukocyte level in yesterday's sample.",
+        "Past Continuous": "The physician was checking the leukocyte count when the patient arrived.",
+        "Past Perfect": "The body had produced extra leukocyte cells before the medication was administered.",
+        "Past Perfect Continuous": "The bone marrow had been generating new leukocyte cells rapidly prior to treatment.",
+        "Simple Future": "The hematologist will test your leukocyte levels tomorrow.",
+        "Future Continuous": "The laboratory will be analyzing leukocyte samples throughout the afternoon.",
+        "Future Perfect": "By next week, the patient will have produced enough new leukocyte cells to fight off the illness.",
+        "Future Perfect Continuous": "By tomorrow morning, the immune system will have been deploying leukocyte defenses for three days."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Upstream",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In business and supply chain strategy, which term describes activities, processes, or suppliers that occur earlier in the production cycle, closer to raw material sourcing?",
+      "options": [
+        "Upstream",
+        "Downstream",
+        "Retail",
+        "Logistics"
+      ],
+      "correct_answer": "Upstream",
+      "accepted_answers": [
+        "Upstream"
+      ],
+      "meaning": "Relating to the earlier stages in a supply chain or production process, closer to raw materials.",
+      "explanation": "Upstream refers to the beginning of a supply chain process involving raw materials, whereas downstream refers to processes closer to the end consumer.",
+      "tenses": {
+        "Simple Present": "Upstream suppliers provide the raw materials for manufacturing.",
+        "Present Continuous": "The company is currently negotiating with upstream partners for better pricing.",
+        "Present Perfect": "Management has restructured its upstream supply chain to reduce costs.",
+        "Present Perfect Continuous": "Economists have been analyzing upstream market trends for months.",
+        "Simple Past": "The firm acquired an upstream supplier last year.",
+        "Past Continuous": "Executives were reviewing upstream logistics when the market shifted.",
+        "Past Perfect": "The enterprise had secured upstream contracts before prices rose.",
+        "Past Perfect Continuous": "They had been managing upstream operations inefficiently until the audit.",
+        "Simple Future": "The corporation will invest in upstream technology next quarter.",
+        "Future Continuous": "The board will be discussing upstream integration at the upcoming meeting.",
+        "Future Perfect": "By the end of the year, the business will have consolidated all upstream vendors.",
+        "Future Perfect Continuous": "By next month, the strategy team will have been evaluating upstream vulnerabilities for six weeks."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Neutralize",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best describes the action of a diplomat who acts to counteract, balance, or render ineffective a hostile political threat?",
+      "options": [
+        "Neutralize",
+        "Provoke",
+        "Eskalate",
+        "Fabricate"
+      ],
+      "correct_answer": "Neutralize",
+      "accepted_answers": [
+        "Neutralize"
+      ],
+      "meaning": "To render something ineffective or harmless by counterbalancing it.",
+      "explanation": "To neutralize means to stop something from having an effect or to counterbalance a threat, which is a key diplomatic strategy during conflicts.",
+      "tenses": {
+        "Simple Present": "Skilled diplomats neutralize hostile rhetoric with calm dialogue.",
+        "Present Continuous": "The envoy is trying to neutralize the diplomatic crisis.",
+        "Present Perfect": "The ambassador has successfully neutralized the potential conflict.",
+        "Present Perfect Continuous": "Negotiators have been working to neutralize tensions for weeks.",
+        "Simple Past": "The treaty neutralized the threat of border skirmishes.",
+        "Past Continuous": "The mediator was trying to neutralize the disagreement when the delegates walked out.",
+        "Past Perfect": "The delegation had neutralized the dispute before the summit began.",
+        "Past Perfect Continuous": "Diplomats had been striving to neutralize the friction for months before a breakthrough occurred.",
+        "Simple Future": "The new policy will neutralize future disagreements between the nations.",
+        "Future Continuous": "The committee will be meeting to neutralize security threats tomorrow.",
+        "Future Perfect": "By next week, the envoy will have neutralized the crisis entirely.",
+        "Future Perfect Continuous": "By the end of the summit, officials will have been working to neutralize the propaganda for days."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "vernacular",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the literary term 'vernacular'?",
+      "options": [
+        "The language or dialect spoken by the ordinary people of a particular country or region",
+        "A highly formal, archaic style of poetry reserved exclusively for aristocratic courts",
+        "The use of exaggerated metaphors to describe fictional landscapes",
+        "An intricate rhyming scheme utilized in classical epic dramas"
+      ],
+      "correct_answer": "The language or dialect spoken by the ordinary people of a particular country or region",
+      "accepted_answers": [
+        "The language or dialect spoken by the ordinary people of a particular country or region"
+      ],
+      "meaning": "The everyday language spoken by people in a particular region or country.",
+      "explanation": "Vernacular refers to common, native speech as opposed to literary or official standards. Authors often use it to give dialogue a realistic, regional flavor.",
+      "tenses": {
+        "Simple Present": "The author writes dialogue in the regional vernacular.",
+        "Present Continuous": "The playwright is incorporating local vernacular into the script.",
+        "Present Perfect": "The novelist has successfully captured the vernacular of the rural community.",
+        "Present Perfect Continuous": "Scholars have been studying this dialectal vernacular for decades.",
+        "Simple Past": "The poet employed authentic vernacular in her early works.",
+        "Past Continuous": "The critics were analyzing how the vernacular shaped the character's identity.",
+        "Past Perfect": "The writer had established a distinct vernacular before moving to the city.",
+        "Past Perfect Continuous": "They had been researching the regional vernacular prior to the publication.",
+        "Simple Future": "The editor will examine how the vernacular affects the narrative flow.",
+        "Future Continuous": "The linguists will be documenting the shifting vernacular next year.",
+        "Future Perfect": "By next month, the translators will have adapted the vernacular into English.",
+        "Future Perfect Continuous": "By the end of the project, researchers will have been collecting vernacular expressions for five years."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Homily",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following words refers to a sermon or an earnest discourse delivered to offer moral or spiritual guidance?",
+      "options": [
+        "Homily",
+        "Panegyric",
+        "Diatribe",
+        "Philippic"
+      ],
+      "correct_answer": "Homily",
+      "accepted_answers": [
+        "Homily"
+      ],
+      "meaning": "A sermon or lecture delivered to provide moral or spiritual guidance.",
+      "explanation": "'Homily' refers to an inspirational discourse or ethical speech, commonly given in religious or moral contexts. While a panegyric praises and a diatribe criticizes, a homily aims to instruct ethically.",
+      "tenses": {
+        "Simple Present": "The pastor delivers a thoughtful homily every Sunday morning.",
+        "Present Continuous": "The priest is delivering an inspiring homily on compassion.",
+        "Present Perfect": "She has delivered a moving homily that touched everyone in the hall.",
+        "Present Perfect Continuous": "The guest speaker has been delivering a homily on civic duty for over twenty minutes.",
+        "Simple Past": "The minister delivered a brief homily before the service concluded.",
+        "Past Continuous": "The deacon was reciting a traditional homily when the church bells rang.",
+        "Past Perfect": "The congregation had listened to the entire homily before the choir began to sing.",
+        "Past Perfect Continuous": "The bishop had been preaching a passionate homily until a power outage interrupted the gathering.",
+        "Simple Future": "The chaplain will deliver a short homily during tomorrow's memorial service.",
+        "Future Continuous": "At noon tomorrow, the reverend will be delivering a televised homily.",
+        "Future Perfect": "By the time the liturgy ends, the priest will have delivered his holiday homily.",
+        "Future Perfect Continuous": "By the end of this month, the visiting scholar will have been giving a weekly homily at the chapel for an entire semester."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Surrender",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In diplomatic and military negotiations, which term means to cease resistance to an enemy or opponent and submit to their authority?",
+      "options": [
+        "Surrender",
+        "Aggress",
+        "Provoke",
+        "Retaliate"
+      ],
+      "correct_answer": "Surrender",
+      "accepted_answers": [
+        "Surrender"
+      ],
+      "meaning": "To stop fighting an opponent and admit defeat, or to give up possession of something under duress.",
+      "explanation": "In conflict and leadership, to surrender is a critical decision to yield authority, territory, or arms to a victor, often formalized through treaties.",
+      "tenses": {
+        "Simple Present": "The besieged garrison refuses to surrender unconditionally.",
+        "Present Continuous": "The opposing generals are negotiating terms as they surrender.",
+        "Present Perfect": "The rebel faction has decided to surrender its weapons.",
+        "Present Perfect Continuous": "Diplomats have been urging the regime to surrender peacefully.",
+        "Simple Past": "The enemy forces surrendered after a lengthy siege.",
+        "Past Continuous": "The troops were preparing to surrender when orders changed.",
+        "Past Perfect": "The city had already surrendered before reinforcements arrived.",
+        "Past Perfect Continuous": "They had been considering whether to surrender for days.",
+        "Simple Future": "The beleaguered leaders will surrender when out of supplies.",
+        "Future Continuous": "The remaining units will be surrendering throughout the morning.",
+        "Future Perfect": "By sunset, the defenders will have surrendered the citadel.",
+        "Future Perfect Continuous": "By next week, the diplomats will have been negotiating the surrender terms for an age."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Subsidy",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In economic strategy and trade policy, what is a direct or indirect payment made by the government to support a domestic industry or business?",
+      "options": [
+        "Subsidy",
+        "Tariff",
+        "Embargo",
+        "Monopoly"
+      ],
+      "correct_answer": "Subsidy",
+      "accepted_answers": [
+        "Subsidy"
+      ],
+      "meaning": "A sum of money granted by the government or a public body to assist an industry or business so that the price of a commodity or service may remain low or competitive.",
+      "explanation": "A subsidy is a strategic economic tool used by governments to boost domestic production, encourage sustainable practices, or protect specific markets from international competition.",
+      "tenses": {
+        "Simple Present": "The government provides a generous subsidy to renewable energy firms.",
+        "Present Continuous": "The ministry is currently granting a new subsidy to farmers.",
+        "Present Perfect": "The state has introduced a crucial subsidy for electric vehicles.",
+        "Present Perfect Continuous": "Economists have been debating the impact of this subsidy for months.",
+        "Simple Past": "The administration approved a major agricultural subsidy last year.",
+        "Past Continuous": "Lawmakers were discussing the export subsidy during the assembly.",
+        "Past Perfect": "The council had already cut the transport subsidy before the protest.",
+        "Past Perfect Continuous": "They had been reviewing the housing subsidy scheme for weeks.",
+        "Simple Future": "The parliament will vote on a new industrial subsidy tomorrow.",
+        "Future Continuous": "Officials will be distributing the subsidy checks throughout next week.",
+        "Future Perfect": "By next fiscal year, the state will have allocated millions in subsidies.",
+        "Future Perfect Continuous": "By the decade's end, the government will have been maintaining this subsidy for twenty years."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "tort",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Within the framework of civil law and ethics, what is a 'tort'?",
+      "options": [
+        "A civil wrong that causes someone to suffer loss or harm, resulting in legal liability",
+        "A formal amendment added to a national constitution",
+        "An official agreement between two sovereign nations",
+        "A legislative tax levied on imported corporate assets"
+      ],
+      "correct_answer": "A civil wrong that causes someone to suffer loss or harm, resulting in legal liability",
+      "accepted_answers": [
+        "A civil wrong that causes someone to suffer loss or harm, resulting in legal liability"
+      ],
+      "meaning": "A wrongful act or an infringement of a right (other than under contract) leading to civil legal liability.",
+      "explanation": "A tort involves a breach of a duty imposed by law, allowing the injured party to seek compensation in a civil court.",
+      "tenses": {
+        "Simple Present": "A civil tort constitutes a breach of legal duty.",
+        "Present Continuous": "The law firm is litigating a complex tort case this semester.",
+        "Present Perfect": "The plaintiff has filed a major tort claim against the corporation.",
+        "Present Perfect Continuous": "Legal scholars have been debating this particular tort reform for years.",
+        "Simple Past": "The judge dismissed the tort lawsuit last Friday.",
+        "Past Continuous": "The attorneys were reviewing the tort regulations during the hearing.",
+        "Past Perfect": "The court had established a precedent for that tort prior to the appeal.",
+        "Past Perfect Continuous": "They had been pursuing tort damages for months before reaching a settlement.",
+        "Simple Future": "The professor will lecture on tort law tomorrow morning.",
+        "Future Continuous": "The legal team will be examining tort liability throughout the trial.",
+        "Future Perfect": "By next term, the students will have studied every major tort concept.",
+        "Future Perfect Continuous": "By next year, the committee will have been reviewing tort legislation for a full decade."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "internecine",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "When analyzing political conflicts and diplomatic breakdowns, what does 'internecine' describe?",
+      "options": [
+        "Destructive to both sides in a conflict; pertaining to internal struggles within a group",
+        "Characterized by peaceful mediation and mutual diplomatic concessions",
+        "Relating to covert espionage carried out by foreign mercenaries",
+        "Pertaining to swift, decisive military victories over external invaders"
+      ],
+      "correct_answer": "Destructive to both sides in a conflict; pertaining to internal struggles within a group",
+      "accepted_answers": [
+        "Destructive to both sides in a conflict; pertaining to internal struggles within a group"
+      ],
+      "meaning": "Destructive to both sides in a conflict, or characterized by inner strife within an organization or group.",
+      "explanation": "Internecine describes bitter, mutually destructive conflicts that occur among members of the same organization, party, or nation.",
+      "tenses": {
+        "Simple Present": "The political party suffers from internecine warfare.",
+        "Present Continuous": "Factional leaders are engaging in internecine conflict right now.",
+        "Present Perfect": "The coalition has experienced severe internecine disputes.",
+        "Present Perfect Continuous": "The committee has been suffering from internecine strife all session.",
+        "Simple Past": "An internecine battle destroyed the ruling alliance last year.",
+        "Past Continuous": "The allies were fighting an internecine war behind closed doors.",
+        "Past Perfect": "Internecine feuds had crippled the organization before the summit.",
+        "Past Perfect Continuous": "They had been waging internecine campaigns for months prior to the truce.",
+        "Simple Future": "Further disagreements will spark internecine violence within the cabinet.",
+        "Future Continuous": "The delegates will be managing internecine tensions during the conference.",
+        "Future Perfect": "By next month, internecine rivalries will have ruined the merger.",
+        "Future Perfect Continuous": "For years, the factions will have been enduring exhausting internecine struggles."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Undercroft",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In architectural terminology, what name is given to a vaulted subterranean chamber or cellar, traditionally built beneath a church or castle?",
+      "options": [
+        "Undercroft",
+        "Transept",
+        "Clerestory",
+        "Narthex"
+      ],
+      "correct_answer": "Undercroft",
+      "accepted_answers": [
+        "Undercroft"
+      ],
+      "meaning": "A vaulted cellar or underground room, especially one beneath a church or medieval building.",
+      "explanation": "An 'undercroft' is a subterranean vaulted room frequently found under medieval churches, castle halls, or monastic houses, historically serving as secure storage or sacred space.",
+      "tenses": {
+        "Simple Present": "The ancient cathedral features an ornate undercroft beneath the central nave.",
+        "Present Continuous": "Archaeologists are excavating an unexplored undercroft discovered beneath the ruined abbey.",
+        "Present Perfect": "The restoration team has secured the vaulted undercroft against seasonal flooding.",
+        "Present Perfect Continuous": "Conservators have been restoring the medieval undercroft throughout the past year.",
+        "Simple Past": "Monks used the vaulted undercroft to store winter provisions and sacred manuscripts.",
+        "Past Continuous": "Seepage water was pooling in the lower undercroft during the violent midnight storm.",
+        "Past Perfect": "Masons had reinforced the stone undercroft before erecting the grand hall above.",
+        "Past Perfect Continuous": "Scholars had been surveying the forgotten undercroft for weeks before identifying its builder.",
+        "Simple Future": "The museum will convert the historic undercroft into an interactive gallery.",
+        "Future Continuous": "Specialists will be inspecting the stone arches of the undercroft all afternoon tomorrow.",
+        "Future Perfect": "By next autumn, engineers will have stabilized the foundational pillars of the undercroft.",
+        "Future Perfect Continuous": "By December, the conservation team will have been monitoring environmental conditions in the undercroft for an entire year."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "accretion",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"accretion\"?",
+      "options": [
+        "accumulation",
+        "erosion",
+        "dispersion",
+        "reduction"
+      ],
+      "correct_answer": "accumulation",
+      "accepted_answers": [
+        "accumulation"
+      ],
+      "meaning": "The process of growth or increase, typically by the gradual accumulation of additional layers or matter.",
+      "explanation": "\"Accumulation\" is the direct synonym of \"accretion,\" as both describe a gradual build-up over time. The other options refer to breaking down, spreading out, or decreasing."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "guild",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"guild\"?",
+      "options": [
+        "association",
+        "outcast",
+        "solitary",
+        "rebel"
+      ],
+      "correct_answer": "association",
+      "accepted_answers": [
+        "association"
+      ],
+      "meaning": "A medieval association of craftsmen or merchants, often having considerable power.",
+      "explanation": "\"Association\" shares the core meaning of an organized group of people with common goals, fitting the historical role of a guild. The other options describe individuals acting independently or outside a group."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "proclivity",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"proclivity\"?",
+      "options": [
+        "predilection",
+        "aversion",
+        "hesitation",
+        "reluctance"
+      ],
+      "correct_answer": "predilection",
+      "accepted_answers": [
+        "predilection"
+      ],
+      "meaning": "A tendency to choose or do something regularly; an inclination or predisposition toward a particular thing.",
+      "explanation": "\"Predilection\" means a liking or bias towards something, making it a strong synonym for \"proclivity.\" Distractors like aversion or reluctance represent opposite behavioral tendencies."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "captious",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"captious\"?",
+      "options": [
+        "carping",
+        "complaisant",
+        "tolerant",
+        "approving"
+      ],
+      "correct_answer": "carping",
+      "accepted_answers": [
+        "carping"
+      ],
+      "meaning": "Tending to find fault or raise petty objections.",
+      "explanation": "\"Carping\" refers to persistent petty fault-finding, perfectly aligning with \"captious.\" The other words imply accommodation, agreement, or general acceptance."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "jargon",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"jargon\"?",
+      "options": [
+        "argot",
+        "vernacular",
+        "clarity",
+        "simplicity"
+      ],
+      "correct_answer": "argot",
+      "accepted_answers": [
+        "argot"
+      ],
+      "meaning": "Special words or expressions used by a particular profession or group that are difficult for others to understand.",
+      "explanation": "\"Argot\" refers to the specialized slang or secret vocabulary used by a particular group, synonymous with technical jargon. Clarity and simplicity represent the exact opposites of obscure specialized language."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "dangling-modifier: walking",
+      "part_of_speech": "Grammar • Modifiers",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Walking through the dense forest, / the towering ancient trees / provided a marvelous canopy / for our afternoon hike.\"",
+      "options": [
+        "Walking through the dense forest,",
+        "the towering ancient trees",
+        "provided a marvelous canopy",
+        "for our afternoon hike."
+      ],
+      "correct_answer": "Walking through the dense forest,",
+      "accepted_answers": [
+        "Walking through the dense forest,"
+      ],
+      "meaning": "Corrected: While we were walking through the dense forest, the towering ancient trees provided a marvelous canopy for our afternoon hike.",
+      "explanation": "This sentence contains a dangling modifier. \"Walking through the dense forest\" modifies the subject immediately following it, which here is \"the towering ancient trees\" rather than the people hiking."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "determiners: fewer-less",
+      "part_of_speech": "Grammar • Determiners",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Due to the recent budget cuts, / the department was forced to hire / less interns / than they had originally planned.\"",
+      "options": [
+        "Due to the recent budget cuts,",
+        "the department was forced to hire",
+        "less interns",
+        "than they had originally planned."
+      ],
+      "correct_answer": "less interns",
+      "accepted_answers": [
+        "less interns"
+      ],
+      "meaning": "Corrected: Due to the recent budget cuts, the department was forced to hire fewer interns than they had originally planned.",
+      "explanation": "\"Interns\" are countable nouns, so the modifier \"fewer\" must be used instead of \"less,\" which is reserved for uncountable, continuous quantities."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "compound-pluralization: sister-in-law",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"During the annual family reunion, / all of my three sisters-in-laws / brought their signature desserts / for everyone to share.\"",
+      "options": [
+        "During the annual family reunion,",
+        "all of my three sisters-in-laws",
+        "brought their signature desserts",
+        "for everyone to share."
+      ],
+      "correct_answer": "all of my three sisters-in-laws",
+      "accepted_answers": [
+        "all of my three sisters-in-laws"
+      ],
+      "meaning": "Corrected: During the annual family reunion, all of my three sisters-in-law brought their signature desserts for everyone to share.",
+      "explanation": "In compound nouns formed with a noun plus a modifier phrase, the plural marker attaches to the primary noun headword ('sisters'), not the trailing prepositional modifier ('-in-law'). Thus, \"sisters-in-laws\" is incorrect."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "quantifier-error: little-vs-few",
+      "part_of_speech": "Grammar • Quantifiers",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Due to the sudden budget cuts last quarter, / there were noticeably little resources / available for the new research initiative / to properly start on time.\"",
+      "options": [
+        "Due to the sudden budget cuts last quarter,",
+        "there were noticeably little resources",
+        "available for the new research initiative",
+        "to properly start on time."
+      ],
+      "correct_answer": "there were noticeably little resources",
+      "accepted_answers": [
+        "there were noticeably little resources"
+      ],
+      "meaning": "Corrected: Due to the sudden budget cuts last quarter, there were noticeably few resources available for the new research initiative to properly start on time.",
+      "explanation": "The noun 'resources' is countable, so the quantifier 'few' must be used instead of 'little', which is reserved for uncountable nouns."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "compound-pluralization: passer-by",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Several curious passers-bys stopped / to watch the street performers / as they juggled fiery torches / in the bustling plaza.\"",
+      "options": [
+        "Several curious passers-bys stopped",
+        "to watch the street performers",
+        "as they juggled fiery torches",
+        "in the bustling plaza."
+      ],
+      "correct_answer": "Several curious passers-bys stopped",
+      "accepted_answers": [
+        "Several curious passers-bys stopped"
+      ],
+      "meaning": "Corrected: Several curious passers-by stopped to watch the street performers as they juggled fiery torches in the bustling plaza.",
+      "explanation": "The plural form of \"passer-by\" modifies the base noun head rather than the adverbial tail; therefore, the correct plural is \"passers-by,\" not \"passers-bys.\""
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Rafter",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"One of a series of sloped timbers that support a roof.\"",
+      "options": [
+        "Rafter",
+        "Rivet",
+        "Reamer",
+        "Router"
+      ],
+      "correct_answer": "Rafter",
+      "accepted_answers": [
+        "Rafter"
+      ],
+      "meaning": "An internal beam supporting a roof structure.",
+      "explanation": "Rafter specifically names the sloped structural timber. Rivet, reamer, and router are fasteners or tools rather than roof support timbers."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "nepotism",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The practice among those with power or influence of favoring relatives or friends, especially by giving them jobs.\"",
+      "options": [
+        "nepotism",
+        "nominalism",
+        "nullification",
+        "normativism"
+      ],
+      "correct_answer": "nepotism",
+      "accepted_answers": [
+        "nepotism"
+      ],
+      "meaning": "The practice of bestowing favors, jobs, or appointments on relatives or close friends.",
+      "explanation": "Nepotism specifically targets undue favoritism shown to family members within professional or political spheres. Distractors like nominalism, nullification, and normativism pertain to philosophy, law, and sociology respectively."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Architrave",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A molded frame around a doorway or window, or the lower beam of an entablature spanning columns.\"",
+      "options": [
+        "Architrave",
+        "Acrolith",
+        "Abutment",
+        "Ambulatory"
+      ],
+      "correct_answer": "Architrave",
+      "accepted_answers": [
+        "Architrave"
+      ],
+      "meaning": "The lintel or molded frame surrounding an architectural opening or resting directly on columns.",
+      "explanation": "Architrave directly designates this architectural framing element. Acrolith, abutment, and ambulatory refer to a composite statue, a masonry support, and a covered walkway, respectively."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Bombast",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"High-sounding language with little meaning, used to impress people.\"",
+      "options": [
+        "Bombast",
+        "Banter",
+        "Brouhaha",
+        "Bucolic"
+      ],
+      "correct_answer": "Bombast",
+      "accepted_answers": [
+        "Bombast"
+      ],
+      "meaning": "Pompous or pretentious speech or writing.",
+      "explanation": "Bombast matches inflated, empty rhetoric. Banter, brouhaha, and bucolic denote playful teasing, a noisy commotion, and rural charm, respectively."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Intermediation",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The act of acting as a go-between or middleman in commercial or financial transactions between parties.\"",
+      "options": [
+        "Intermediation",
+        "Indexation",
+        "Immobilization",
+        "Insolvency"
+      ],
+      "correct_answer": "Intermediation",
+      "accepted_answers": [
+        "Intermediation"
+      ],
+      "meaning": "Financial or commercial channeling of funds or services through a middleman entity.",
+      "explanation": "Intermediation describes financial brokering between savers and borrowers. Indexation, immobilization, and insolvency involve adjusting to inflation, locking assets, and bankruptcy."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "cross the Rubicon",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"cross the Rubicon\"",
+      "options": [
+        "To pass a point of no return by making a fateful, decisive commitment",
+        "To travel across a dangerous river during military campaigns",
+        "To change one's political alliance for personal financial gain",
+        "To sign a historic peace treaty after a prolonged territorial war"
+      ],
+      "correct_answer": "To pass a point of no return by making a fateful, decisive commitment",
+      "accepted_answers": [
+        "To pass a point of no return by making a fateful, decisive commitment"
+      ],
+      "meaning": "To take an irreversible step, originating from Julius Caesar's march across the Italian river.",
+      "explanation": "Crossing the Rubicon means committing irrevocably to a course of action. For example, resigning from a secure job to start a company is crossing the Rubicon."
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "read between the lines",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"read between the lines\"",
+      "options": [
+        "To understand the hidden meaning or underlying intent of a text or statement",
+        "To carefully examine a manuscript for typographical errors and formatting flaws",
+        "To follow musical sheet notation without needing an instrument",
+        "To translate foreign literature word-for-word into the native language"
+      ],
+      "correct_answer": "To understand the hidden meaning or underlying intent of a text or statement",
+      "accepted_answers": [
+        "To understand the hidden meaning or underlying intent of a text or statement"
+      ],
+      "meaning": "To discern what is implied rather than explicitly stated.",
+      "explanation": "Reading between the lines helps uncover unspoken truths. For instance, when the critic praised the play's lighting, she was reading between the lines about its weak script."
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "grasp at straws",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"grasp at straws\"",
+      "options": [
+        "To make desperate, futile attempts to find a solution when in a hopeless situation",
+        "To harvest delicate agricultural crops during an unexpected drought",
+        "To construct fragile temporary shelters from natural grassland materials",
+        "To win a trivial argument through overly meticulous debate"
+      ],
+      "correct_answer": "To make desperate, futile attempts to find a solution when in a hopeless situation",
+      "accepted_answers": [
+        "To make desperate, futile attempts to find a solution when in a hopeless situation"
+      ],
+      "meaning": "To act desperately when facing disaster with no real hope of success.",
+      "explanation": "Grasping at straws illustrates panic-driven actions. When his defense failed, the lawyer began grasping at straws by questioning the weather on the night of the crime."
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "beat around the bush",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"beat around the bush\"",
+      "options": [
+        "To avoid addressing the main topic directly by talking about irrelevant matters",
+        "To flush out hidden wildlife during a traditional forest hunt",
+        "To violently prune overgrown garden foliage with heavy iron tools",
+        "To aggressively criticize an opponent during a public debate"
+      ],
+      "correct_answer": "To avoid addressing the main topic directly by talking about irrelevant matters",
+      "accepted_answers": [
+        "To avoid addressing the main topic directly by talking about irrelevant matters"
+      ],
+      "meaning": "To approach a subject circuitously or evasively without getting to the point.",
+      "explanation": "Beating around the bush wastes time during critical discussions. Stop beating around the bush and tell me whether you approve of the budget."
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "wear one's heart on one's sleeve",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"wear one's heart on one's sleeve\"",
+      "options": [
+        "To openly and transparently display one's innermost feelings and emotions without concealment",
+        "To sew ornamental embroidery onto medieval garments to signal romantic availability",
+        "To carry physical medical mementos attached to outer clothing as a sign of grief",
+        "To stubbornly conceal true intentions behind an aloof and arrogant demeanor"
+      ],
+      "correct_answer": "To openly and transparently display one's innermost feelings and emotions without concealment",
+      "accepted_answers": [
+        "To openly and transparently display one's innermost feelings and emotions without concealment"
+      ],
+      "meaning": "To make one's feelings obvious to everyone.",
+      "explanation": "Wearing one's heart on one's sleeve signifies complete emotional openness. Because he wears his heart on his sleeve, everyone instantly knows when he is upset."
+    }
+  ]
+}
