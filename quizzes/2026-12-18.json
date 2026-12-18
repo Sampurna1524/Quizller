@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-18",
+  "title": "Daily 30-Question English Challenge — 2026-12-18",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Estrangement",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What is the primary meaning of the noun 'estrangement' in the context of human behavior and relationships?",
+      "options": [
+        "The complete breaking off of affectionate or friendly relations",
+        "A sudden, temporary bout of overwhelming anxiety",
+        "The psychological process of learning a new culture",
+        "An intense emotional attachment to a physical object"
+      ],
+      "correct_answer": "The complete breaking off of affectionate or friendly relations",
+      "accepted_answers": [
+        "The complete breaking off of affectionate or friendly relations"
+      ],
+      "meaning": "The state of being emotionally alienated or separated from someone previously close.",
+      "explanation": "Estrangement describes the drifting apart or severing of personal bonds, resulting in distance between individuals.",
+      "tenses": {
+        "Simple Present": "Their prolonged estrangement causes deep sadness within the wider family.",
+        "Present Continuous": "The siblings are experiencing a painful estrangement after the disagreement.",
+        "Present Perfect": "A deep estrangement has developed between the former business partners.",
+        "Present Perfect Continuous": "They have been dealing with family estrangement for nearly a decade.",
+        "Simple Past": "The sudden estrangement surprised everyone who knew the couple well.",
+        "Past Continuous": "An unspoken estrangement was growing between them during those difficult months.",
+        "Past Perfect": "A quiet estrangement had set in before they finally decided to speak.",
+        "Past Perfect Continuous": "They had been living in mutual estrangement for years prior to the reconciliation.",
+        "Simple Future": "Further miscommunication will deepen the estrangement between the colleagues.",
+        "Future Continuous": "The family will be navigating this estrangement throughout the holiday season.",
+        "Future Perfect": "By next year, the estrangement will have lasted longer than their marriage.",
+        "Future Perfect Continuous": "They will have been maintaining this strict estrangement for five years by December."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Mediation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines 'mediation' in a diplomatic or conflict-resolution context?",
+      "options": [
+        "Intervention by a third party to help disputing parties reach an agreement",
+        "The unilateral imposition of military sanctions on a hostile nation",
+        "A formal declaration of war following failed talks",
+        "The secretive transfer of funds to influence foreign elections"
+      ],
+      "correct_answer": "Intervention by a third party to help disputing parties reach an agreement",
+      "accepted_answers": [
+        "Intervention by a third party to help disputing parties reach an agreement"
+      ],
+      "meaning": "The intervention of a neutral third person to resolve a dispute between conflicting sides.",
+      "explanation": "Mediation involves a neutral facilitator assisting adversaries in negotiating a peaceful settlement without imposing a verdict.",
+      "tenses": {
+        "Simple Present": "Professional mediation helps resolve international trade disputes effectively.",
+        "Present Continuous": "The diplomat is currently providing mediation between the two warring factions.",
+        "Present Perfect": "Successful mediation has ended the months-long border conflict.",
+        "Present Perfect Continuous": "The organization has been offering mediation services to the region for weeks.",
+        "Simple Past": "Skilled mediation averted a major political crisis last spring.",
+        "Past Continuous": "The committee was facilitating mediation while the ceasefire held.",
+        "Past Perfect": "Effective mediation had restored peace before the summit commenced.",
+        "Past Perfect Continuous": "They had been pursuing quiet mediation for months prior to the public announcement.",
+        "Simple Future": "Experienced leaders will provide mediation in the upcoming peace talks.",
+        "Future Continuous": "A special envoy will be overseeing the mediation throughout the weekend.",
+        "Future Perfect": "By tomorrow afternoon, the mediation will have yielded a signed treaty.",
+        "Future Perfect Continuous": "The team will have been conducting mediation sessions for forty-eight hours straight."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Sequela",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In medicine and biology, what does the term 'sequela' refer to?",
+      "options": [
+        "A pathological condition resulting from a prior disease, injury, or trauma",
+        "The initial incubation period of a bacterial infection",
+        "A sudden, beneficial mutation in cellular DNA",
+        "The standard dosage recommended for a new pharmaceutical drug"
+      ],
+      "correct_answer": "A pathological condition resulting from a prior disease, injury, or trauma",
+      "accepted_answers": [
+        "A pathological condition resulting from a prior disease, injury, or trauma"
+      ],
+      "meaning": "A subsequent medical condition that is a consequence of a previous disease or injury.",
+      "explanation": "A sequela is a lingering medical issue or complication that follows an initial illness or physical trauma.",
+      "tenses": {
+        "Simple Present": "Chronic fatigue is a common sequela of this viral infection.",
+        "Present Continuous": "The patient is developing a neurological sequela from the head injury.",
+        "Present Perfect": "Mild joint stiffness has remained as a long-term sequela.",
+        "Present Perfect Continuous": "Researchers have been studying this particular sequela for several years.",
+        "Simple Past": "Temporary paralysis was a severe sequela of the rare illness.",
+        "Past Continuous": "The physician was tracking every adverse sequela following the surgery.",
+        "Past Perfect": "No dangerous sequela had manifested prior to the patient's discharge.",
+        "Past Perfect Continuous": "Doctors had been observing the unexpected sequela developing over weeks.",
+        "Simple Future": "Full recovery will occur without any permanent sequela.",
+        "Future Continuous": "The medical team will be monitoring the patient for any delayed sequela.",
+        "Future Perfect": "By next month, any minor sequela will have completely resolved.",
+        "Future Perfect Continuous": "Specialists will have been assessing the post-treatment sequela for over a year."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Unctuous",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which phrase best captures the advanced rhetorical meaning of 'unctuous' when describing a speaker's tone?",
+      "options": [
+        "Excessively smooth, suave, and insincerely flattering",
+        "Blunt, aggressive, and devoid of diplomacy",
+        "Loud, booming, and commanding immediate attention",
+        "Logical, precise, and purely academic in nature"
+      ],
+      "correct_answer": "Excessively smooth, suave, and insincerely flattering",
+      "accepted_answers": [
+        "Excessively smooth, suave, and insincerely flattering"
+      ],
+      "meaning": "Characterized by excessive, oily charm or affected piousness intended to deceive or flatter.",
+      "explanation": "An unctuous person uses overly flattering, slippery language that feels fake and manipulative rather than genuinely warm.",
+      "tenses": {
+        "Simple Present": "His unctuous manner immediately puts potential clients on edge.",
+        "Present Continuous": "The salesman is acting particularly unctuous while pitching the luxury car.",
+        "Present Perfect": "The politician has adopted an unctuous tone to win over the skeptical crowd.",
+        "Present Perfect Continuous": "She has been sounding unctuous throughout the entire networking event.",
+        "Simple Past": "The manager delivered an unctuous speech praising the failing project.",
+        "Past Continuous": "The consultant was using unctuous flattery to secure the contract.",
+        "Past Perfect": "He had maintained an unctuous facade before dropping his polite demeanor.",
+        "Past Perfect Continuous": "They had been deploying unctuous rhetoric for hours during the negotiation.",
+        "Simple Future": "His unctuous explanations will alienate the board members.",
+        "Future Continuous": "The spokesperson will be using unctuous phrasing to deflect hard questions.",
+        "Future Perfect": "By the end of the interview, his unctuous charm will have worn thin.",
+        "Future Perfect Continuous": "He will have been projecting an unctuous persona all evening by then."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Trussed",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In an architectural, engineering, or structural craft context, what does 'trussed' describe?",
+      "options": [
+        "Supported or braced using a rigid framework of triangular units",
+        "Constructed entirely out of poured reinforced concrete",
+        "Coated with a waterproof chemical sealant to prevent erosion",
+        "Designed with flexible joints to withstand severe earthquakes"
+      ],
+      "correct_answer": "Supported or braced using a rigid framework of triangular units",
+      "accepted_answers": [
+        "Supported or braced using a rigid framework of triangular units"
+      ],
+      "meaning": "Tied, bound, or structurally supported by a framework of beams forming triangles.",
+      "explanation": "A trussed structure utilizes interconnected triangles to distribute weight and provide rigid support for roofs or bridges.",
+      "tenses": {
+        "Simple Present": "The engineering firm designs trussed bridges capable of heavy rail loads.",
+        "Present Continuous": "The construction crew is building a trussed roof over the auditorium.",
+        "Present Perfect": "Builders have successfully installed the trussed framework above the atrium.",
+        "Present Perfect Continuous": "The builders have been erecting trussed sections since early morning.",
+        "Simple Past": "The carpenter securely trussed the wooden rafters before winter arrived.",
+        "Past Continuous": "Workers were fastening the trussed beams when the inspection began.",
+        "Past Perfect": "Engineers had already trussed the ceiling before adding the heavy insulation.",
+        "Past Perfect Continuous": "They had been stabilizing the roof with trussed supports for three days.",
+        "Simple Future": "The architecture team will design a heavily trussed canopy for the station.",
+        "Future Continuous": "Crews will be assembling trussed supports throughout the next phase.",
+        "Future Perfect": "By next week, the builders will have finished the trussed ceiling structure.",
+        "Future Perfect Continuous": "The crew will have been positioning trussed elements for a full fortnight by Friday."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Fulguration",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What is the primary scientific definition of 'fulguration'?",
+      "options": [
+        "The process of lightning striking a surface",
+        "The cooling of magma into basalt",
+        "The rapid vibration of tectonic plates",
+        "The condensation of atmospheric water vapor"
+      ],
+      "correct_answer": "The process of lightning striking a surface",
+      "accepted_answers": [
+        "The process of lightning striking a surface"
+      ],
+      "meaning": "The act of flashing like lightning or the damage caused by a lightning strike.",
+      "explanation": "Fulguration specifically refers to the sudden and intense discharge of electricity, often resulting in physical markings on the ground or objects.",
+      "tenses": {
+        "Simple Present": "The fulguration leaves a unique pattern on the sand.",
+        "Present Continuous": "The storm is causing fulguration across the open plain.",
+        "Present Perfect": "The geologist has studied the recent fulguration.",
+        "Present Perfect Continuous": "The lightning has been causing fulguration throughout the night.",
+        "Simple Past": "A massive fulguration occurred during the storm.",
+        "Past Continuous": "The sky was producing constant fulguration during the event.",
+        "Past Perfect": "The ground had undergone fulguration before the rain began.",
+        "Past Perfect Continuous": "The sky had been manifesting fulguration for hours.",
+        "Simple Future": "The storm will produce fulguration in the valley.",
+        "Future Continuous": "The researchers will be monitoring the fulguration.",
+        "Future Perfect": "The lightning will have caused fulguration by dawn.",
+        "Future Perfect Continuous": "The sky will have been creating fulguration for days."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Adjudicate",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which scenario best demonstrates the act of 'adjudicate'?",
+      "options": [
+        "A leader secretly planning a surprise maneuver",
+        "A judge formally resolving a dispute between two parties",
+        "A diplomat refusing to speak with an opponent",
+        "A soldier training for a difficult mission"
+      ],
+      "correct_answer": "A judge formally resolving a dispute between two parties",
+      "accepted_answers": [
+        "A judge formally resolving a dispute between two parties"
+      ],
+      "meaning": "To make a formal judgment or decision about a problem or disputed matter.",
+      "explanation": "Adjudicate implies a structured, often legal or official, process of settling a disagreement.",
+      "tenses": {
+        "Simple Present": "The committee adjudicates all labor disputes.",
+        "Present Continuous": "The board is adjudicating the current claim.",
+        "Present Perfect": "The panel has adjudicated the case already.",
+        "Present Perfect Continuous": "They have been adjudicating these matters for weeks.",
+        "Simple Past": "The arbitrator adjudicated the conflict last month.",
+        "Past Continuous": "The judge was adjudicating when the fire alarm rang.",
+        "Past Perfect": "The board had adjudicated the issue before the meeting.",
+        "Past Perfect Continuous": "The team had been adjudicating the claims until noon.",
+        "Simple Future": "The court will adjudicate the appeal next week.",
+        "Future Continuous": "The tribunal will be adjudicating the case all day.",
+        "Future Perfect": "They will have adjudicated the matter by Friday.",
+        "Future Perfect Continuous": "The council will have been adjudicating for months."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Consuetude",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In a historical or cultural context, what does 'consuetude' refer to?",
+      "options": [
+        "A long-standing custom or habitual practice",
+        "A formal declaration of war",
+        "A secret society meeting",
+        "A period of economic decline"
+      ],
+      "correct_answer": "A long-standing custom or habitual practice",
+      "accepted_answers": [
+        "A long-standing custom or habitual practice"
+      ],
+      "meaning": "A social custom or habitual practice that has the force of law.",
+      "explanation": "Consuetude describes traditions so ingrained in a society that they function as unwritten rules.",
+      "tenses": {
+        "Simple Present": "The community values its ancient consuetude.",
+        "Present Continuous": "The village is maintaining its traditional consuetude.",
+        "Present Perfect": "The tribe has preserved this consuetude for ages.",
+        "Present Perfect Continuous": "They have been following this consuetude for generations.",
+        "Simple Past": "The elder spoke about the local consuetude.",
+        "Past Continuous": "The people were observing their consuetude during the festival.",
+        "Past Perfect": "The clan had respected that consuetude for centuries.",
+        "Past Perfect Continuous": "The group had been practicing that consuetude since birth.",
+        "Simple Future": "The heirs will uphold the family consuetude.",
+        "Future Continuous": "The town will be honoring the consuetude next year.",
+        "Future Perfect": "The society will have codified the consuetude by then.",
+        "Future Perfect Continuous": "The culture will have been celebrating that consuetude for years."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Usufruct",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which definition most accurately reflects the economic concept of 'usufruct'?",
+      "options": [
+        "The right to use and enjoy the profits of property owned by another",
+        "The act of selling goods at a price below market value",
+        "The strategic hoarding of resources during a crisis",
+        "The process of merging two competing companies"
+      ],
+      "correct_answer": "The right to use and enjoy the profits of property owned by another",
+      "accepted_answers": [
+        "The right to use and enjoy the profits of property owned by another"
+      ],
+      "meaning": "The legal right to use and derive profit from another person's property, provided it is not damaged.",
+      "explanation": "Usufruct is a specific legal and economic term regarding the temporary use of assets that belong to someone else.",
+      "tenses": {
+        "Simple Present": "He holds the usufruct of the orchard.",
+        "Present Continuous": "The farmer is exercising his usufruct on the land.",
+        "Present Perfect": "She has enjoyed the usufruct for many years.",
+        "Present Perfect Continuous": "They have been utilizing the usufruct since the agreement.",
+        "Simple Past": "The tenant claimed the usufruct last winter.",
+        "Past Continuous": "He was enjoying the usufruct when the owner returned.",
+        "Past Perfect": "The family had held the usufruct for decades.",
+        "Past Perfect Continuous": "They had been claiming the usufruct before the sale.",
+        "Simple Future": "The heir will inherit the usufruct.",
+        "Future Continuous": "The resident will be exercising the usufruct tomorrow.",
+        "Future Perfect": "He will have maintained the usufruct for ten years.",
+        "Future Perfect Continuous": "The family will have been holding the usufruct for ages."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Nuncupative",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the term 'nuncupative' describe in the context of rhetoric and law?",
+      "options": [
+        "Something delivered orally rather than written",
+        "A highly complex and obfuscated argument",
+        "A written contract signed by multiple parties",
+        "A speech intended to deceive the audience"
+      ],
+      "correct_answer": "Something delivered orally rather than written",
+      "accepted_answers": [
+        "Something delivered orally rather than written"
+      ],
+      "meaning": "Spoken or verbal, rather than written, especially in legal wills.",
+      "explanation": "Nuncupative refers to oral declarations, often used in historical legal contexts where a spoken will was considered valid.",
+      "tenses": {
+        "Simple Present": "The witness provides a nuncupative testimony.",
+        "Present Continuous": "The lawyer is documenting the nuncupative request.",
+        "Present Perfect": "The client has made a nuncupative declaration.",
+        "Present Perfect Continuous": "The court has been reviewing the nuncupative evidence.",
+        "Simple Past": "The judge accepted the nuncupative will.",
+        "Past Continuous": "The clerk was recording the nuncupative statement.",
+        "Past Perfect": "The dying man had given a nuncupative order.",
+        "Past Perfect Continuous": "They had been discussing the nuncupative terms for hours.",
+        "Simple Future": "The attorney will introduce the nuncupative statement.",
+        "Future Continuous": "The judge will be evaluating the nuncupative testimony.",
+        "Future Perfect": "The court will have validated the nuncupative will.",
+        "Future Perfect Continuous": "The experts will have been analyzing the nuncupative claim."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "Testimony",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Testimony\"?",
+      "options": [
+        "Affidavit",
+        "Decree",
+        "Statute",
+        "Verdict"
+      ],
+      "correct_answer": "Affidavit",
+      "accepted_answers": [
+        "Affidavit"
+      ],
+      "meaning": "A formal written statement made under oath.",
+      "explanation": "An affidavit is a sworn statement of fact, which is a form of testimony. The other terms refer to legal rulings or laws."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "anachronism",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"anachronism\"?",
+      "options": [
+        "misplacement",
+        "continuity",
+        "precision",
+        "heritage"
+      ],
+      "correct_answer": "misplacement",
+      "accepted_answers": [
+        "misplacement"
+      ],
+      "meaning": "A thing belonging or appropriate to a period other than that in which it exists.",
+      "explanation": "Anachronism refers to something out of its proper chronological time, making 'misplacement' the closest synonym. The other terms denote sequence, accuracy, or cultural legacy, which are conceptually distinct."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "Bravado",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Bravado\"?",
+      "options": [
+        "Bluster",
+        "Benevolence",
+        "Blandishment",
+        "Bravura"
+      ],
+      "correct_answer": "Bluster",
+      "accepted_answers": [
+        "Bluster"
+      ],
+      "meaning": "A bold manner or a show of boldness intended to impress or intimidate.",
+      "explanation": "Bluster refers to noisy, boastful talk meant to intimidate, sharing the core quality of bravado. Bravura refers to technical skill, not attitude."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "Heuristic",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Heuristic\"?",
+      "options": [
+        "Empirical",
+        "Hypothetical",
+        "Hollow",
+        "Heedful"
+      ],
+      "correct_answer": "Empirical",
+      "accepted_answers": [
+        "Empirical"
+      ],
+      "meaning": "Enabling a person to learn something for themselves, often through trial and error.",
+      "explanation": "Heuristic methods rely on practical experience and trial-and-error, closely aligning with empirical approaches. Hypothetical is purely theoretical."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "Propensity",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Propensity\"?",
+      "options": [
+        "Predisposition",
+        "Pretension",
+        "Proclivity",
+        "Prudence"
+      ],
+      "correct_answer": "Predisposition",
+      "accepted_answers": [
+        "Predisposition"
+      ],
+      "meaning": "An inclination or natural tendency to behave in a particular way.",
+      "explanation": "Predisposition is a strong synonym for propensity, describing an inherent tendency. Proclivity is an alternative synonym, but Predisposition is the most precise fit for this specific set."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "inversion: seldom",
+      "part_of_speech": "Grammar • Inversion",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Seldom she has seen such a beautiful sunset during her travels.\"",
+      "options": [
+        "Seldom she has seen",
+        "such a beautiful sunset",
+        "during her",
+        "travels."
+      ],
+      "correct_answer": "Seldom she has seen",
+      "accepted_answers": [
+        "Seldom she has seen"
+      ],
+      "meaning": "Corrected: Seldom has she seen such a beautiful sunset during her travels.",
+      "explanation": "When a sentence starts with a negative adverbial like 'seldom', the auxiliary verb must precede the subject."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "compound-noun-plural: runners-up",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"All the runners-up was awarded medals during the local ceremony.\"",
+      "options": [
+        "All the",
+        "runners-up",
+        "was awarded",
+        "medals during the local ceremony."
+      ],
+      "correct_answer": "was awarded",
+      "accepted_answers": [
+        "was awarded"
+      ],
+      "meaning": "Corrected: All the runners-up were awarded medals during the local ceremony.",
+      "explanation": "The subject 'runners-up' is plural, requiring the plural verb 'were'. The compound noun 'runners-up' is correctly pluralized by modifying the main noun."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "compound-plural: mothers-in-law",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Both my mother-in-laws visited the office today to discuss the new policy.\"",
+      "options": [
+        "Both my",
+        "mother-in-laws",
+        "visited the office",
+        "today to discuss the new policy."
+      ],
+      "correct_answer": "mother-in-laws",
+      "accepted_answers": [
+        "mother-in-laws"
+      ],
+      "meaning": "Corrected: Both my mothers-in-law visited the office today to discuss the new policy.",
+      "explanation": "In compound nouns like 'mother-in-law', the pluralization applies to the head noun, not the final word."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "modifier: parallel-structure-error",
+      "part_of_speech": "Grammar • Parallelism",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Walking through the dense forest, the ancient trees were observed, the birds sang melodic tunes, and to hike along the river was refreshing.\"",
+      "options": [
+        "Walking through the dense forest,",
+        "the ancient trees were observed,",
+        "the birds sang melodic tunes,",
+        "and to hike along the river was refreshing."
+      ],
+      "correct_answer": "the ancient trees were observed,",
+      "accepted_answers": [
+        "the ancient trees were observed,"
+      ],
+      "meaning": "Corrected: Walking through the dense forest, we observed the ancient trees, heard the birds singing, and hiked along the refreshing river.",
+      "explanation": "The original sentence contains a dangling modifier because 'Walking' does not describe 'the ancient trees'. Furthermore, the list lacks parallel structure, as it mixes a passive clause ('trees were observed') with independent clauses and an infinitive phrase."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "determiner: little-vs-a-little",
+      "part_of_speech": "Grammar • Determiners",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"There is little hope for improvement, so we should expect a positive outcome.\"",
+      "options": [
+        "There is",
+        "little hope",
+        "for improvement,",
+        "so we should expect a positive outcome."
+      ],
+      "correct_answer": "so we should expect a positive outcome.",
+      "accepted_answers": [
+        "so we should expect a positive outcome."
+      ],
+      "meaning": "Corrected: There is little hope for improvement, so we should not expect a positive outcome.",
+      "explanation": "'Little' (without 'a') has a negative connotation, implying almost none; thus, concluding with a positive expectation creates a logical contradiction."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Tectonic",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Relating to the structure of the earth's crust and the large-scale processes that take place within it.\"",
+      "options": [
+        "Thermal",
+        "Tectonic",
+        "Tidal",
+        "Turbulent"
+      ],
+      "correct_answer": "Tectonic",
+      "accepted_answers": [
+        "Tectonic"
+      ],
+      "meaning": "Relating to the structure and movements of the earth's crust.",
+      "explanation": "Tectonic specifically pertains to geological structural changes, whereas thermal, tidal, and turbulent refer to heat, water motion, and fluid disturbance respectively."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "Inflation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A general increase in prices and fall in the purchasing value of money over a given period.\"",
+      "options": [
+        "Impairment",
+        "Inflation",
+        "Impoundment",
+        "Insolvency"
+      ],
+      "correct_answer": "Inflation",
+      "accepted_answers": [
+        "Inflation"
+      ],
+      "meaning": "The general increase in prices and fall in purchasing power.",
+      "explanation": "Inflation is the standard economic term for expanding price levels. Impairment, impoundment, and insolvency denote damage, confiscation, and bankruptcy respectively."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Balkanization",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The division of a region or state into smaller regions or states that are often hostile or uncooperative with one another.\"",
+      "options": [
+        "Bureaucratization",
+        "Balkanization",
+        "Bourgeoisification",
+        "Brutalization"
+      ],
+      "correct_answer": "Balkanization",
+      "accepted_answers": [
+        "Balkanization"
+      ],
+      "meaning": "Division of a region into smaller, hostile geopolitical units.",
+      "explanation": "Balkanization derives from the geopolitical history of the Balkan Peninsula. Bureaucratization, bourgeoisification, and brutalization describe administrative growth, class adoption, and violence."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Eutrophication",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The process whereby a body of water becomes overly enriched with minerals and nutrients, inducing excessive growth of plants and algae.\"",
+      "options": [
+        "Evaporation",
+        "Erosion",
+        "Eutrophication",
+        "Estuary"
+      ],
+      "correct_answer": "Eutrophication",
+      "accepted_answers": [
+        "Eutrophication"
+      ],
+      "meaning": "Nutrient enrichment of water leading to excessive algae growth and oxygen depletion.",
+      "explanation": "Eutrophication is the precise ecological term for this process. Evaporation, erosion, and estuary represent phase change, land wearing away, and tidal river mouths."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "cartel",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"An association of manufacturers or suppliers with the purpose of maintaining prices at a high level and restricting competition.\"",
+      "options": [
+        "cabal",
+        "cartel",
+        "cachet",
+        "cadence"
+      ],
+      "correct_answer": "cartel",
+      "accepted_answers": [
+        "cartel"
+      ],
+      "meaning": "A group of independent market participants who collude with each other to improve their profits and dominate the market.",
+      "explanation": "A 'cartel' explicitly refers to the economic strategy of price-fixing and market control. 'Cabal' refers to a secret political clique, while 'cachet' and 'cadence' refer to prestige and rhythm, respectively."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "plato's cave",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"plato's cave\"",
+      "options": [
+        "A situation where people mistake mere appearances for reality",
+        "A place for deep meditation and isolation",
+        "The physical remains of an ancient philosophical school",
+        "An underground shelter used by scholars during wartime"
+      ],
+      "correct_answer": "A situation where people mistake mere appearances for reality",
+      "accepted_answers": [
+        "A situation where people mistake mere appearances for reality"
+      ],
+      "meaning": "An allegory used to illustrate the difference between belief and knowledge.",
+      "explanation": "The idiom refers to the allegory in The Republic where prisoners believe shadows on a wall are the only truth. It is used to describe those who remain ignorant of higher truths."
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "the butterfly effect",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"the butterfly effect\"",
+      "options": [
+        "Small initial differences leading to vast unforeseen consequences",
+        "The migration patterns of rare insects in changing climates",
+        "The tendency of fragile systems to collapse under pressure",
+        "The visual beauty of natural patterns in chaos theory"
+      ],
+      "correct_answer": "Small initial differences leading to vast unforeseen consequences",
+      "accepted_answers": [
+        "Small initial differences leading to vast unforeseen consequences"
+      ],
+      "meaning": "A phenomenon where a minor event causes a chain reaction resulting in a large-scale outcome.",
+      "explanation": "Originating in chaos theory, it suggests that a butterfly flapping its wings could theoretically influence the path of a tornado weeks later."
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "hold the reins",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"hold the reins\"",
+      "options": [
+        "To maintain control and exercise authority over a situation",
+        "To allow others to lead while remaining in the background",
+        "To be prepared to abandon a failing project immediately",
+        "To wait for instructions before taking any decisive action"
+      ],
+      "correct_answer": "To maintain control and exercise authority over a situation",
+      "accepted_answers": [
+        "To maintain control and exercise authority over a situation"
+      ],
+      "meaning": "To have the power to make decisions and guide the direction of an organization.",
+      "explanation": "Derived from horse riding, the person holding the reins dictates the animal's movement, symbolizing leadership and governance."
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "the sword of Damocles",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"the sword of Damocles\"",
+      "options": [
+        "An imminent and ever-present danger or threat",
+        "A powerful weapon used to enforce legal judgments",
+        "The burden of making a difficult ethical choice",
+        "A symbol of absolute justice in a court of law"
+      ],
+      "correct_answer": "An imminent and ever-present danger or threat",
+      "accepted_answers": [
+        "An imminent and ever-present danger or threat"
+      ],
+      "meaning": "A situation where a person faces constant risk or potential disaster.",
+      "explanation": "Based on the legend of a sword suspended by a horse hair over a courtier, it represents the precarious nature of power and the constant threat of downfall."
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "a paper tiger",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"a paper tiger\"",
+      "options": [
+        "Something that appears threatening but is actually harmless",
+        "A fragile piece of art that requires careful curation",
+        "An intellectual critique that lacks substantial evidence",
+        "A diplomatic agreement that is easily broken"
+      ],
+      "correct_answer": "Something that appears threatening but is actually harmless",
+      "accepted_answers": [
+        "Something that appears threatening but is actually harmless"
+      ],
+      "meaning": "A person or organization that acts powerful but lacks real substance or ability to act.",
+      "explanation": "It describes a situation where a threat or authority figure is revealed to be weak or ineffective upon closer inspection or challenge."
+    }
+  ]
+}

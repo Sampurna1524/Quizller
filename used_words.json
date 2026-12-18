@@ -229,7 +229,27 @@
     "nepotism",
     "Architrave",
     "Bombast",
-    "Intermediation"
+    "Intermediation",
+    "Estrangement",
+    "Mediation",
+    "Sequela",
+    "Unctuous",
+    "Trussed",
+    "Fulguration",
+    "Adjudicate",
+    "Consuetude",
+    "Usufruct",
+    "Nuncupative",
+    "Testimony",
+    "anachronism",
+    "Bravado",
+    "Heuristic",
+    "Propensity",
+    "Tectonic",
+    "Inflation",
+    "Balkanization",
+    "Eutrophication",
+    "cartel"
   ],
   "used_idioms": [
     "turn the corner",
@@ -246,7 +266,12 @@
     "read between the lines",
     "grasp at straws",
     "beat around the bush",
-    "wear one's heart on one's sleeve"
+    "wear one's heart on one's sleeve",
+    "plato's cave",
+    "the butterfly effect",
+    "hold the reins",
+    "the sword of Damocles",
+    "a paper tiger"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -263,6 +288,11 @@
     "determiners: fewer-less",
     "compound-pluralization: sister-in-law",
     "quantifier-error: little-vs-few",
-    "compound-pluralization: passer-by"
+    "compound-pluralization: passer-by",
+    "inversion: seldom",
+    "compound-noun-plural: runners-up",
+    "compound-plural: mothers-in-law",
+    "modifier: parallel-structure-error",
+    "determiner: little-vs-a-little"
   ]
 }
