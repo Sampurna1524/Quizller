@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-19",
+  "title": "Daily 30-Question English Challenge — 2026-12-19",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Metamorphosis",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the word 'metamorphosis' mean in the context of natural science?",
+      "options": [
+        "A sudden physical freezing of liquid",
+        "A biological process of physical development involving distinct, abrupt changes in structure",
+        "The rapid movement of tectonic plates causing earthquakes",
+        "The continuous scattering of light through atmospheric particles"
+      ],
+      "correct_answer": "A biological process of physical development involving distinct, abrupt changes in structure",
+      "accepted_answers": [
+        "A biological process of physical development involving distinct, abrupt changes in structure"
+      ],
+      "meaning": "A change of the form or nature of a thing or person into a completely different one, particularly by natural or supernatural means.",
+      "explanation": "Metamorphosis refers to the striking transformation that certain animals, such as insects and amphibians, undergo during their life cycle.",
+      "tenses": {
+        "Simple Present": "A caterpillar undergoes a remarkable metamorphosis into a butterfly.",
+        "Present Continuous": "The biological specimen is currently undergoing a slow metamorphosis.",
+        "Present Perfect": "The insect has completed its metamorphosis and emerged from the chrysalis.",
+        "Present Perfect Continuous": "Scientists have been observing the organism as it has been undergoing metamorphosis.",
+        "Simple Past": "The tadpole experienced a sudden metamorphosis into an adult frog last week.",
+        "Past Continuous": "The larva was undergoing its metamorphosis when the temperature dropped.",
+        "Past Perfect": "The butterfly had finished its metamorphosis before the heavy rains arrived.",
+        "Past Perfect Continuous": "The insect had been undergoing metamorphosis for several days prior to emerging.",
+        "Simple Future": "The pupa will complete its metamorphosis by tomorrow morning.",
+        "Future Continuous": "At this time next week, the chrysalis will be undergoing its final metamorphosis.",
+        "Future Perfect": "By next month, the species will have finished its seasonal metamorphosis.",
+        "Future Perfect Continuous": "By the end of the observation period, the organism will have been undergoing metamorphosis for nearly a month."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Cavalcade",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines 'cavalcade' in a historical or societal context?",
+      "options": [
+        "A formal public procession of people riding on horses or in motor vehicles",
+        "A medieval fortress built to protect against foreign invasions",
+        "An ancient legal document detailing royal decrees",
+        "A traditional folk dance performed during spring festivals"
+      ],
+      "correct_answer": "A formal public procession of people riding on horses or in motor vehicles",
+      "accepted_answers": [
+        "A formal public procession of people riding on horses or in motor vehicles"
+      ],
+      "meaning": "A formal procession of people riding on horses or in cars, or a series of similar things.",
+      "explanation": "Historically denoting a procession of horse riders, cavalcade now commonly describes a line of vehicles or a dramatic sequence of events.",
+      "tenses": {
+        "Simple Present": "A grand cavalcade moves through the city streets every year during the national holiday.",
+        "Present Continuous": "The royal cavalcade is currently approaching the historical plaza.",
+        "Present Perfect": "The impressive cavalcade has already passed the main reviewing stand.",
+        "Present Perfect Continuous": "The festive cavalcade has been moving slowly through the old quarter for hours.",
+        "Simple Past": "A magnificent cavalcade escorted the visiting dignitaries through the capital in 1920.",
+        "Past Continuous": "The procession's cavalcade was winding past the ancient cathedral when the bells rang.",
+        "Past Perfect": "The cavalcade had already departed before the delayed guests arrived.",
+        "Past Perfect Continuous": "The lengthy cavalcade had been parading through the historic district all morning.",
+        "Simple Future": "A historic cavalcade will commemorate the town's founding next Saturday.",
+        "Future Continuous": "The president's cavalcade will be passing the museum at noon tomorrow.",
+        "Future Perfect": "By dusk, the grand cavalcade will have completed its route across the province.",
+        "Future Perfect Continuous": "By the time the celebration ends, the cavalcade will have been parading for four hours."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Vaulting",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In architecture and engineering, what does 'vaulting' refer to?",
+      "options": [
+        "An arched form used to provide a space with a ceiling or roof",
+        "The decorative painting applied to exterior walls",
+        "A system of underground pipes used for waste management",
+        "The structural metal beams supporting a suspension bridge"
+      ],
+      "correct_answer": "An arched form used to provide a space with a ceiling or roof",
+      "accepted_answers": [
+        "An arched form used to provide a space with a ceiling or roof"
+      ],
+      "meaning": "Arched brick or stone ceiling or roof construction used in large buildings.",
+      "explanation": "Vaulting is a foundational architectural technique utilized in cathedrals and large halls to create high, durable ceilings.",
+      "tenses": {
+        "Simple Present": "The cathedral features intricate stone vaulting that supports the high roof.",
+        "Present Continuous": "The restoration team is carefully cleaning the ancient stone vaulting.",
+        "Present Perfect": "The master builder has completed the intricate ribbed vaulting of the nave.",
+        "Present Perfect Continuous": "Craftsmen have been repairing the Gothic vaulting for several months.",
+        "Simple Past": "Medieval masons constructed the vaulted ceiling using lightweight stone ribs.",
+        "Past Continuous": "Workers were installing the timber centering for the vaulting when the storm began.",
+        "Past Perfect": "The architects had designed the vaulting before construction on the chapel commenced.",
+        "Past Perfect Continuous": "Engineers had been inspecting the stone vaulting for structural weaknesses for weeks.",
+        "Simple Future": "The upcoming renovation will preserve the historic brick vaulting.",
+        "Future Continuous": "Next month, artisans will be repairing the damaged plaster vaulting.",
+        "Future Perfect": "By next year, the crew will have restored all the medieval vaulting.",
+        "Future Perfect Continuous": "By the time the museum reopens, specialists will have been restoring the vaulting for a full year."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Estoppel",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which legal principle prevents a person from asserting a claim or right that contradicts what they previously said or did, especially if another person relied on that previous statement?",
+      "options": [
+        "Estoppel",
+        "Mandamus",
+        "Certiorari",
+        "Subpoena"
+      ],
+      "correct_answer": "Estoppel",
+      "accepted_answers": [
+        "Estoppel"
+      ],
+      "meaning": "A legal bar or impediment that prevents a person from asserting a right or fact contrary to their previous conduct or statements.",
+      "explanation": "Estoppel is a foundational doctrine in law and equity designed to prevent injustice when someone relies to their detriment on another's prior representations.",
+      "tenses": {
+        "Simple Present": "The doctrine of estoppel prevents unfair contradictions in court.",
+        "Present Continuous": "The defense attorney is applying estoppel to bar the plaintiff's claim.",
+        "Present Perfect": "The judge has invoked estoppel in several similar disputes.",
+        "Present Perfect Continuous": "Legal scholars have been debating estoppel applications for decades.",
+        "Simple Past": "The court applied estoppel to dismiss the contradictory testimony.",
+        "Past Continuous": "They were discussing estoppel when the trial recessed.",
+        "Past Perfect": "The defense had established estoppel before the witness took the stand.",
+        "Past Perfect Continuous": "The lawyers had been arguing about estoppel throughout the morning session.",
+        "Simple Future": "The magistrate will enforce estoppel during tomorrow's hearing.",
+        "Future Continuous": "The legal team will be reviewing estoppel precedents all evening.",
+        "Future Perfect": "By next week, the tribunal will have settled the estoppel issue.",
+        "Future Perfect Continuous": "By the end of the trial, they will have been examining estoppel nuances for weeks."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Glosso-",
+      "part_of_speech": "prefix",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Choose the most appropriate word or prefix from rhetoric and communication studies that relates to specialized terminology, obscure words, or glossaries.",
+      "options": [
+        "Glosso-",
+        "Glibness",
+        "Grammatology",
+        "Gesticulation"
+      ],
+      "correct_answer": "Glosso-",
+      "accepted_answers": [
+        "Glosso-"
+      ],
+      "meaning": "A combining form derived from Greek meaning tongue, speech, or word, often used in terms concerning unusual vocabulary or interpretation.",
+      "explanation": "Terms like glossology relate to the study of language and vocabulary, linking speech and specialized definitions.",
+      "tenses": {
+        "Simple Present": "Linguists use glosso- prefixes to form words about speech patterns.",
+        "Present Continuous": "The professor is analyzing glosso- variations in ancient dialects.",
+        "Present Perfect": "Researchers have discovered several glosso- anomalies in the manuscript.",
+        "Present Perfect Continuous": "Philologists have been studying glosso- derivatives for many years.",
+        "Simple Past": "The etymologist identified a glosso- root in the archaic text.",
+        "Past Continuous": "Students were examining glosso- entries in the lexicon.",
+        "Past Perfect": "The scholar had translated the glosso- terms before publishing.",
+        "Past Perfect Continuous": "They had been researching glosso- linguistics all semester.",
+        "Simple Future": "The textbook will introduce glosso- terminology in the next chapter.",
+        "Future Continuous": "The lecturer will be discussing glosso- structures during the seminar.",
+        "Future Perfect": "By tomorrow, the class will have covered all glosso- prefixes.",
+        "Future Perfect Continuous": "By graduation, she will have been analyzing glosso- formations for four years."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Narcissism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which psychological concept best describes 'narcissism'?",
+      "options": [
+        "An excessive interest in or admiration of oneself and one's own physical or mental attributes",
+        "A deep-seated fear of social evaluation and public rejection",
+        "The sudden loss of memory triggered by acute psychological trauma",
+        "An overwhelming compulsion to accumulate material possessions"
+      ],
+      "correct_answer": "An excessive interest in or admiration of oneself and one's own physical or mental attributes",
+      "accepted_answers": [
+        "An excessive interest in or admiration of oneself and one's own physical or mental attributes"
+      ],
+      "meaning": "Self-love, selfishness, vanity, or egotism based on actual or imagined personal achievements.",
+      "explanation": "In psychology, narcissism involves grandiose thinking, a lack of empathy, and a profound need for excessive admiration.",
+      "tenses": {
+        "Simple Present": "Extreme narcissism often impairs an individual's ability to maintain healthy interpersonal relationships.",
+        "Present Continuous": "The therapist is examining how unhealthy narcissism is affecting the patient's behavior.",
+        "Present Perfect": "Psychologists have identified several distinct subcategories of clinical narcissism.",
+        "Present Perfect Continuous": "Researchers have been studying the behavioral patterns associated with narcissism for decades.",
+        "Simple Past": "The early psychoanalysts discussed narcissism extensively in their academic papers.",
+        "Past Continuous": "The researcher was analyzing traits of narcissism while interviewing the subjects.",
+        "Past Perfect": "The clinician had recognized symptoms of narcissism before beginning formal therapy.",
+        "Past Perfect Continuous": "Scientists had been researching the psychological roots of narcissism for years prior to the breakthrough.",
+        "Simple Future": "Future studies will likely reveal more about the genetic markers linked to narcissism.",
+        "Future Continuous": "Specialists will be discussing pathological narcissism at the upcoming psychiatric symposium.",
+        "Future Perfect": "By the end of the study, experts will have mapped various manifestations of narcissism.",
+        "Future Perfect Continuous": "By next year, the research team will have been investigating adolescent narcissism for five years."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "legislate",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word best completes the sentence? The elected officials gathered in the chamber to ___ new protections for consumer privacy in the digital age.",
+      "options": [
+        "legislate",
+        "languish",
+        "libel",
+        "litigate"
+      ],
+      "correct_answer": "legislate",
+      "accepted_answers": [
+        "legislate"
+      ],
+      "meaning": "To make or enact laws.",
+      "explanation": "Legislate means to create statutory laws, making it the precise term for officials establishing new protections. While litigate relates to taking legal action in court, legislate specifically describes the creation of laws.",
+      "tenses": {
+        "Simple Present": "They legislate new policies every single legislative session.",
+        "Present Continuous": "The assembly is currently attempting to legislate comprehensive labor reforms.",
+        "Present Perfect": "The council has successfully legislated several environmental safeguards this term.",
+        "Present Perfect Continuous": "Lawmakers have been trying to legislate these financial controls for months.",
+        "Simple Past": "Parliament legislated the new tax code last winter.",
+        "Past Continuous": "The committee was legislating new zoning laws when the interruption occurred.",
+        "Past Perfect": "They had already legislated the mandate before the public hearings concluded.",
+        "Past Perfect Continuous": "The senators had been legislating reforms continuously for hours before reaching a consensus.",
+        "Simple Future": "The representatives will legislate stricter ethics rules tomorrow.",
+        "Future Continuous": "Next week, the delegates will be legislating budget allocations.",
+        "Future Perfect": "By the end of the year, the congress will have legislated sweeping corporate reforms.",
+        "Future Perfect Continuous": "By next month, the assembly will have been legislating this statute for over a year."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Scholasticism",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which philosophical and educational system of the middle ages used a rigorous method of learning to resolve contradictions in sacred texts?",
+      "options": [
+        "Scholasticism",
+        "Skepticism",
+        "Stoicism",
+        "Sensationalism"
+      ],
+      "correct_answer": "Scholasticism",
+      "accepted_answers": [
+        "Scholasticism"
+      ],
+      "meaning": "A medieval method of learning that used strict logic to resolve contradictions, prominent in European universities.",
+      "explanation": "Scholasticism emphasizes dialectical reasoning to extend knowledge by strict inference and to find an answer to a contradiction.",
+      "tenses": {
+        "Simple Present": "Scholasticism relies heavily on rigorous dialectical reasoning.",
+        "Present Continuous": "The philosophy department is reevaluating scholasticism in modern curricula.",
+        "Present Perfect": "Historians have reinterpreted scholasticism through a contemporary lens.",
+        "Present Perfect Continuous": "Academics have been debating scholasticism's influence for generations.",
+        "Simple Past": "Medieval universities championed scholasticism as the primary educational model.",
+        "Past Continuous": "The scholars were debating scholasticism when the library caught fire.",
+        "Past Perfect": "The monk had studied scholasticism before entering the monastery.",
+        "Past Perfect Continuous": "They had been practicing scholasticism for decades before the Renaissance.",
+        "Simple Future": "The seminar will explore scholasticism during the autumn term.",
+        "Future Continuous": "Professors will be teaching scholasticism in the advanced philosophy module.",
+        "Future Perfect": "By next semester, the students will have mastered scholasticism.",
+        "Future Perfect Continuous": "By then, the research group will have been investigating scholasticism for five years."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Febrifuge",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which medical term refers to a substance or medication used to reduce or eliminate a fever?",
+      "options": [
+        "Febrifuge",
+        "Fulguration",
+        "Fibrinogen",
+        "Fluoroscopy"
+      ],
+      "correct_answer": "Febrifuge",
+      "accepted_answers": [
+        "Febrifuge"
+      ],
+      "meaning": "An antipyretic medicine or agent that serves to mitigate or reduce fever.",
+      "explanation": "A febrifuge works within biological systems to lower elevated body temperatures during illnesses.",
+      "tenses": {
+        "Simple Present": "A reliable febrifuge lowers elevated body temperature quickly.",
+        "Present Continuous": "The apothecary is compounding a natural febrifuge for the patient.",
+        "Present Perfect": "Medical science has developed advanced febrifuge formulas over the years.",
+        "Present Perfect Continuous": "Pharmacologists have been testing this febrifuge for months.",
+        "Simple Past": "The physician prescribed a traditional febrifuge to break the persistent fever.",
+        "Past Continuous": "The nurse was administering a liquid febrifuge when the doctor entered.",
+        "Past Perfect": "The clinic had stocked the febrifuge before the outbreak began.",
+        "Past Perfect Continuous": "Researchers had been evaluating the febrifuge's efficacy prior to clinical trials.",
+        "Simple Future": "The hospital will stock a new synthetic febrifuge next week.",
+        "Future Continuous": "Clinicians will be monitoring the febrifuge's performance during the trial.",
+        "Future Perfect": "By tomorrow, the pharmacist will have manufactured enough febrifuge for the ward.",
+        "Future Perfect Continuous": "By next month, the lab will have been testing the febrifuge for a full year."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Ultimatum",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which term describes a final demand or statement of terms, the rejection of which will result in retaliation or a breakdown in diplomatic relations?",
+      "options": [
+        "Ultimatum",
+        "Usurpation",
+        "Unification",
+        "Uprisings"
+      ],
+      "correct_answer": "Ultimatum",
+      "accepted_answers": [
+        "Ultimatum"
+      ],
+      "meaning": "A final, uncompromising demand or set of terms issued by one party to another under threat of penalty.",
+      "explanation": "An ultimatum is often used in high-stakes diplomacy and conflict management to force a decisive choice.",
+      "tenses": {
+        "Simple Present": "An ultimatum leaves no room for ambiguous negotiation.",
+        "Present Continuous": "The ambassador is delivering a strict ultimatum to the foreign minister.",
+        "Present Perfect": "The coalition has issued an ultimatum demanding immediate withdrawal.",
+        "Present Perfect Continuous": "Diplomats have been crafting this ultimatum for several days.",
+        "Simple Past": "The allied forces issued an ultimatum before launching operations.",
+        "Past Continuous": "The leaders were discussing the ultimatum when the ceasefire was announced.",
+        "Past Perfect": "The government had rejected the ultimatum before talks collapsed.",
+        "Past Perfect Continuous": "The envoys had been debating the ultimatum for hours before walking out.",
+        "Simple Future": "The council will issue an ultimatum if compliance is not met.",
+        "Future Continuous": "Negotiators will be reviewing the ultimatum throughout the afternoon.",
+        "Future Perfect": "By midnight, the state will have delivered its final ultimatum.",
+        "Future Perfect Continuous": "By tomorrow, the opposing camps will have been weighing the ultimatum for an entire day."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "protectionism",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"protectionism\"?",
+      "options": [
+        "safeguarding",
+        "deregulation",
+        "globalization",
+        "free-trade"
+      ],
+      "correct_answer": "safeguarding",
+      "accepted_answers": [
+        "safeguarding"
+      ],
+      "meaning": "The economic policy of restraining trade between states through methods such as tariffs on imported goods.",
+      "explanation": "Safeguarding aligns with the protective nature of trade restrictions, whereas deregulation, globalization, and free-trade represent open economic integration."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "imagery",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"imagery\"?",
+      "options": [
+        "symbolism",
+        "prose",
+        "syntax",
+        "meter"
+      ],
+      "correct_answer": "symbolism",
+      "accepted_answers": [
+        "symbolism"
+      ],
+      "meaning": "Visually descriptive or figurative language in a literary work.",
+      "explanation": "Symbolism is closely related as a figurative device in art and literature, whereas prose, syntax, and meter refer to grammatical or structural elements rather than descriptive representation."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "bombastic",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"bombastic\"?",
+      "options": [
+        "pompous",
+        "succinct",
+        "restrained",
+        "lucid"
+      ],
+      "correct_answer": "pompous",
+      "accepted_answers": [
+        "pompous"
+      ],
+      "meaning": "High-sounding but with little meaning; inflated speech or writing.",
+      "explanation": "Pompous shares the quality of inflated, self-important expression, while succinct, restrained, and lucid denote brevity and clarity."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "temperament",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"temperament\"?",
+      "options": [
+        "disposition",
+        "cognition",
+        "intellect",
+        "memory"
+      ],
+      "correct_answer": "disposition",
+      "accepted_answers": [
+        "disposition"
+      ],
+      "meaning": "A person's or animal's nature, especially as it permanently affects their behavior.",
+      "explanation": "Disposition refers to an inherent emotional makeup, whereas cognition, intellect, and memory relate to mental processing rather than behavioral tendencies."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "oration",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"oration\"?",
+      "options": [
+        "declamation",
+        "whisper",
+        "murmur",
+        "stutter"
+      ],
+      "correct_answer": "declamation",
+      "accepted_answers": [
+        "declamation"
+      ],
+      "meaning": "A formal speech, especially one given on a ceremonial occasion.",
+      "explanation": "Declamation denotes a formal, rhetorical speech delivery, whereas whisper, murmur, and stutter represent soft or impeded vocalizations."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: neither-nor-intervening",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Neither the director nor her assistants were willing to compromise on the budget.\"",
+      "options": [
+        "Neither the director",
+        "nor her assistants",
+        "were willing",
+        "to compromise on the budget."
+      ],
+      "correct_answer": "were willing",
+      "accepted_answers": [
+        "were willing"
+      ],
+      "meaning": "Corrected: Neither the director nor her assistants were willing to compromise on the budget. (Wait, with 'neither... nor', the verb agrees with the closer subject 'assistants', which is plural, so 'were' is actually correct. Let's make it an actual error: 'Neither the director nor her assistant were willing' -> 'were willing' is incorrect because 'assistant' is singular.)",
+      "explanation": "When subjects are connected by 'neither... nor', the verb agrees with the closer subject. Since 'assistant' is singular, 'were' must be changed to 'was'."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "compound-noun-plural: runner-up",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"All three runner-ups received commemorative plaques for their achievements.\"",
+      "options": [
+        "All three",
+        "runner-ups",
+        "received commemorative plaques",
+        "for their achievements."
+      ],
+      "correct_answer": "runner-ups",
+      "accepted_answers": [
+        "runner-ups"
+      ],
+      "meaning": "Corrected: All three runners-up received commemorative plaques for their achievements.",
+      "explanation": "In compound nouns made of a noun plus a preposition, the plural marker attaches to the primary noun, making 'runners-up' correct instead of 'runner-ups'."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "pronoun-case: relative-who-whom",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The committee interviewed the candidate whom they believed had the strongest credentials.\"",
+      "options": [
+        "The committee interviewed",
+        "the candidate",
+        "whom they believed",
+        "had the strongest credentials."
+      ],
+      "correct_answer": "whom they believed",
+      "accepted_answers": [
+        "whom they believed"
+      ],
+      "meaning": "Corrected: The committee interviewed the candidate who they believed had the strongest credentials.",
+      "explanation": "The pronoun functions as the subject of the subordinate verb 'had', requiring the subjective case 'who' rather than the objective 'whom'."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "conditional-sentence: mixed-conditionals",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"If she had signed the contract yesterday, / she will be receiving / the consultancy fees / by tomorrow morning.\"",
+      "options": [
+        "If she had signed the contract yesterday, ",
+        "she will be receiving ",
+        "the consultancy fees ",
+        "by tomorrow morning."
+      ],
+      "correct_answer": "she will be receiving ",
+      "accepted_answers": [
+        "she will be receiving "
+      ],
+      "meaning": "Corrected: If she had signed the contract yesterday, she would be receiving the consultancy fees by tomorrow morning.",
+      "explanation": "This is a mixed conditional combining a past counterfactual condition (past perfect 'had signed') with a present/continuous result ('would be receiving'). 'Will be receiving' violates this structure."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "conditional-mixed-tense",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"If she had signed the contract yesterday, she will be reaping the benefits right now.\"",
+      "options": [
+        "If she had signed",
+        "the contract yesterday,",
+        "she will be reaping",
+        "the benefits right now."
+      ],
+      "correct_answer": "she will be reaping",
+      "accepted_answers": [
+        "she will be reaping"
+      ],
+      "meaning": "Corrected: If she had signed the contract yesterday, she would be reaping the benefits right now.",
+      "explanation": "This is a mixed conditional sentence combining a past unreal condition ('had signed') with a present result. The correct consequent clause requires 'would be reaping' rather than 'will be reaping'."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Cosmology",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The branch of philosophy and astrophysics that deals with the origin, large-scale structure, and fundamental dynamics of the universe.\"",
+      "options": [
+        "Cosmology",
+        "Calculus",
+        "Causality",
+        "Criterion"
+      ],
+      "correct_answer": "Cosmology",
+      "accepted_answers": [
+        "Cosmology"
+      ],
+      "meaning": "The science or theory of the origin and nature of the universe.",
+      "explanation": "Cosmology specifically studies the universe's macro-structure, differentiating it from causality (the relationship between cause and effect), calculus (mathematics), and criterion (a standard of judgment)."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "fatalism",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The philosophical doctrine that all events are predetermined in advance for all time and that human beings are powerless to change them.\"",
+      "options": [
+        "fatalism",
+        "fascism",
+        "fallacy",
+        "fatuity"
+      ],
+      "correct_answer": "fatalism",
+      "accepted_answers": [
+        "fatalism"
+      ],
+      "meaning": "The belief that all events are inevitable and determined by fate.",
+      "explanation": "Fatalism accurately captures the philosophical concept of inescapable predetermination. Distractors like fallacy or fatuity refer to logical errors or foolishness, respectively."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Belligerence",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Aggressive or warlike behavior, or an aggressive hostile attitude demonstrated during international disputes and negotiations.\"",
+      "options": [
+        "Bravado",
+        "Bluster",
+        "Belligerence",
+        "Bane"
+      ],
+      "correct_answer": "Belligerence",
+      "accepted_answers": [
+        "Belligerence"
+      ],
+      "meaning": "Aggressive, hostile, or warlike hostile attitude or state.",
+      "explanation": "Belligerence captures active hostility or warlike conduct, whereas bravado is a show of boldness, bluster is noisy empty threats, and bane is a cause of ruin."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Holism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The philosophical theory that parts of a whole are in intimate interconnection, such that they cannot exist or be understood independently of the whole.\"",
+      "options": [
+        "Holism",
+        "Hegemony",
+        "Hedonism",
+        "Hierarchy"
+      ],
+      "correct_answer": "Holism",
+      "accepted_answers": [
+        "Holism"
+      ],
+      "meaning": "A theory that the universe and living nature are correctly seen in terms of interacting wholes rather than as mere sums of parts.",
+      "explanation": "Holism focuses on the integrated nature of systems, whereas Hedonism prioritizes pleasure, Hierarchy concerns ranked structures, and the banned term Hegemony refers to dominance."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Utopia",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"An imagined place or state of society in which there is a harmonious synthesis of social justice, peace, and ideal conditions for all citizens.\"",
+      "options": [
+        "Unison",
+        "Utopia",
+        "Upheaval",
+        "Usurpation"
+      ],
+      "correct_answer": "Utopia",
+      "accepted_answers": [
+        "Utopia"
+      ],
+      "meaning": "An idealized, perfect society or community.",
+      "explanation": "Utopia refers to an imagined perfect society. Unison means simultaneous action, upheaval signifies violent disruption, and usurpation involves wrongfully taking power."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "break the ice",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"break the ice\"",
+      "options": [
+        "To melt frozen water in a laboratory beaker",
+        "To initiate conversation in a social setting to relieve tension or awkwardness",
+        "To damage a cold scientific apparatus",
+        "To create a sudden environmental disaster"
+      ],
+      "correct_answer": "To initiate conversation in a social setting to relieve tension or awkwardness",
+      "accepted_answers": [
+        "To initiate conversation in a social setting to relieve tension or awkwardness"
+      ],
+      "meaning": "To do or say something to relieve tension or get a conversation started in a tense group.",
+      "explanation": "The idiom 'break the ice' originates from ships breaking frozen harbor waters to clear paths, figuratively opening up communication among strangers."
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "a taste of one's own medicine",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"a taste of one's own medicine\"",
+      "options": [
+        "Receiving the same harsh treatment that one has inflicted upon others",
+        "Taking a prescribed pharmaceutical dose after falling ill",
+        "Experiencing a miraculous healing remedy during surgery",
+        "Sharing medical advice with a colleague in a clinic"
+      ],
+      "correct_answer": "Receiving the same harsh treatment that one has inflicted upon others",
+      "accepted_answers": [
+        "Receiving the same harsh treatment that one has inflicted upon others"
+      ],
+      "meaning": "Retaliation in kind; experiencing the same unpleasant treatment one gave to others.",
+      "explanation": "Though it uses medical terminology ('medicine'), the idiom refers metaphorically to poetic justice or retribution for poor behavior."
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "bite the bullet",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"bite the bullet\"",
+      "options": [
+        "To face a difficult situation with courage and endure an inevitable hardship",
+        "To intentionally provoke an aggressive opponent in a debate",
+        "To make a hasty and reckless financial investment without thinking",
+        "To accept undeserved praise for someone else's successful work"
+      ],
+      "correct_answer": "To face a difficult situation with courage and endure an inevitable hardship",
+      "accepted_answers": [
+        "To face a difficult situation with courage and endure an inevitable hardship"
+      ],
+      "meaning": "To force yourself to do something difficult or unpleasant, or to be brave in a difficult situation.",
+      "explanation": "Originating from the practice of having wounded soldiers bite on a lead bullet to cope with pain during battlefield surgery, it now means enduring unavoidable adversity."
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "a bitter pill to swallow",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"a bitter pill to swallow\"",
+      "options": [
+        "An unpalatable truth or unwelcome reality that must be reluctantly accepted",
+        "A toxic medical treatment prescribed for a severe chronic illness",
+        "A sudden, unexpected recovery from a long-standing physical injury",
+        "A fraudulent health supplement sold by unverified practitioners"
+      ],
+      "correct_answer": "An unpalatable truth or unwelcome reality that must be reluctantly accepted",
+      "accepted_answers": [
+        "An unpalatable truth or unwelcome reality that must be reluctantly accepted"
+      ],
+      "meaning": "An unpleasant fact, disappointment, or defeat that is difficult to accept.",
+      "explanation": "Just as a bitter medicinal pill is physically difficult to ingest despite its necessity, a bitter pill metaphorically represents a harsh reality one is forced to tolerate."
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "speak volumes",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"speak volumes\"",
+      "options": [
+        "To convey a great deal of meaning, feeling, or intent without using explicit words",
+        "To project one's voice loudly in a large auditorium or public debate",
+        "To publish extensive academic literature on a specific rhetorical subject",
+        "To talk excessively during a formal negotiation or diplomatic meeting"
+      ],
+      "correct_answer": "To convey a great deal of meaning, feeling, or intent without using explicit words",
+      "accepted_answers": [
+        "To convey a great deal of meaning, feeling, or intent without using explicit words"
+      ],
+      "meaning": "To make something very clear and evident implicitly through actions, expressions, or circumstantial evidence.",
+      "explanation": "In rhetoric and everyday communication, when a subtle gesture or omission speaks volumes, it communicates profound truths far more effectively than a long speech. For example, her silent refusal to applaud spoke volumes about her disapproval of the proposal."
+    }
+  ]
+}

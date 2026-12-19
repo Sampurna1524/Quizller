@@ -249,7 +249,27 @@
     "Inflation",
     "Balkanization",
     "Eutrophication",
-    "cartel"
+    "cartel",
+    "Metamorphosis",
+    "Cavalcade",
+    "Vaulting",
+    "Estoppel",
+    "Glosso-",
+    "Narcissism",
+    "legislate",
+    "Scholasticism",
+    "Febrifuge",
+    "Ultimatum",
+    "protectionism",
+    "imagery",
+    "bombastic",
+    "temperament",
+    "oration",
+    "Cosmology",
+    "fatalism",
+    "Belligerence",
+    "Holism",
+    "Utopia"
   ],
   "used_idioms": [
     "turn the corner",
@@ -271,7 +291,12 @@
     "the butterfly effect",
     "hold the reins",
     "the sword of Damocles",
-    "a paper tiger"
+    "a paper tiger",
+    "break the ice",
+    "a taste of one's own medicine",
+    "bite the bullet",
+    "a bitter pill to swallow",
+    "speak volumes"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -293,6 +318,11 @@
     "compound-noun-plural: runners-up",
     "compound-plural: mothers-in-law",
     "modifier: parallel-structure-error",
-    "determiner: little-vs-a-little"
+    "determiner: little-vs-a-little",
+    "subject-verb-agreement: neither-nor-intervening",
+    "compound-noun-plural: runner-up",
+    "pronoun-case: relative-who-whom",
+    "conditional-sentence: mixed-conditionals",
+    "conditional-mixed-tense"
   ]
 }
