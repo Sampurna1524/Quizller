@@ -269,7 +269,27 @@
     "fatalism",
     "Belligerence",
     "Holism",
-    "Utopia"
+    "Utopia",
+    "Inoculation",
+    "Retrofit",
+    "Halation",
+    "Banter",
+    "Subduction",
+    "Usury",
+    "Lachrymatory",
+    "Arbitrage",
+    "Withdrawal",
+    "Bioluminescence",
+    "jeopardy",
+    "obstinate",
+    "unlettered",
+    "Mores",
+    "exacerbate",
+    "Libido",
+    "Catharsis",
+    "Axiology",
+    "Etiology",
+    "Diegesis"
   ],
   "used_idioms": [
     "turn the corner",
@@ -296,7 +316,12 @@
     "a taste of one's own medicine",
     "bite the bullet",
     "a bitter pill to swallow",
-    "speak volumes"
+    "speak volumes",
+    "ship of Theseus",
+    "cognitive dissonance",
+    "cash cow",
+    "ride roughshod over",
+    "procrustean bed"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -323,6 +348,11 @@
     "compound-noun-plural: runner-up",
     "pronoun-case: relative-who-whom",
     "conditional-sentence: mixed-conditionals",
-    "conditional-mixed-tense"
+    "conditional-mixed-tense",
+    "comparatives-superlatives: less-fewer",
+    "prepositional-collocation: insist-on",
+    "phrasal-verb: result-in",
+    "compound-noun-plural: commander-in-chief",
+    "prepositional-collocation: comply-with"
   ]
 }
