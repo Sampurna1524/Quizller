@@ -289,7 +289,27 @@
     "Catharsis",
     "Axiology",
     "Etiology",
-    "Diegesis"
+    "Diegesis",
+    "Limitation",
+    "Emissarial",
+    "Enactment",
+    "Infraspecific",
+    "Underconsumption",
+    "Spandrel",
+    "Resolute",
+    "Genocide",
+    "Obsessive",
+    "Vituperative",
+    "discourse",
+    "necrosis",
+    "metaphysics",
+    "witticism",
+    "bibliography",
+    "amnesia",
+    "compunction",
+    "inflammation",
+    "Drywall",
+    "armistice"
   ],
   "used_idioms": [
     "turn the corner",
@@ -321,7 +341,12 @@
     "cognitive dissonance",
     "cash cow",
     "ride roughshod over",
-    "procrustean bed"
+    "procrustean bed",
+    "speak off the cuff",
+    "wear the pants",
+    "lay the foundations",
+    "reach a verdict",
+    "turn back the clock"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -353,6 +378,11 @@
     "prepositional-collocation: insist-on",
     "phrasal-verb: result-in",
     "compound-noun-plural: commander-in-chief",
-    "prepositional-collocation: comply-with"
+    "prepositional-collocation: comply-with",
+    "comparatives-superlatives: fewer-vs-less",
+    "pronoun-case: relative-pronouns",
+    "compound-noun-plural: attorney-at-law",
+    "pronoun-case: relative-pronoun-whom",
+    "conditional-past-subjunctive: inverted"
   ]
 }

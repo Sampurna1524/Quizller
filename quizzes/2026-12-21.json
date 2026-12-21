@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-21",
+  "title": "Daily 30-Question English Challenge — 2026-12-21",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Limitation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the word 'limitation' in the context of philosophy and abstract reasoning?",
+      "options": [
+        "A restriction or boundary that defines the scope of a concept or ability",
+        "An absolute truth that requires no further empirical proof",
+        "A sudden realization of infinite potential and capability",
+        "The complete absence of rules or structured thought"
+      ],
+      "correct_answer": "A restriction or boundary that defines the scope of a concept or ability",
+      "accepted_answers": [
+        "A restriction or boundary that defines the scope of a concept or ability"
+      ],
+      "meaning": "A limiting rule, condition, or boundary.",
+      "explanation": "In philosophical discourse, recognizing a limitation involves understanding the precise boundaries or constraints within which an argument or epistemology operates.",
+      "tenses": {
+        "Simple Present": "Every philosophical framework has a limitation.",
+        "Present Continuous": "The researcher is currently examining the limitation of human perception.",
+        "Present Perfect": "philosophers have acknowledged this limitation for centuries.",
+        "Present Perfect Continuous": "Scholars have been debating each limitation since the seminar began.",
+        "Simple Past": "The essay highlighted a major limitation in the theory.",
+        "Past Continuous": "She was discussing a conceptual limitation when the bell rang.",
+        "Past Perfect": "They had identified the limitation before publishing the thesis.",
+        "Past Perfect Continuous": "We had been evaluating that limitation for hours before reaching a consensus.",
+        "Simple Future": "The next chapter will outline every potential limitation.",
+        "Future Continuous": "The committee will be reviewing the limitation policy tomorrow afternoon.",
+        "Future Perfect": "By next week, the team will have addressed every limitation.",
+        "Future Perfect Continuous": "By the end of the project, they will have been analyzing this limitation for six months."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Emissarial",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following sentences correctly utilizes the adjective 'emissarial'?",
+      "options": [
+        "The diplomat undertook an emissarial mission to negotiate peace between the two rival factions.",
+        "The heavy machinery functioned with emissarial precision across the factory floor.",
+        "Her emissarial painting style captured the brilliant colors of the autumn landscape.",
+        "The chef prepared an emissarial meal featuring exotic spices and herbs."
+      ],
+      "correct_answer": "The diplomat undertook an emissarial mission to negotiate peace between the two rival factions.",
+      "accepted_answers": [
+        "The diplomat undertook an emissarial mission to negotiate peace between the two rival factions."
+      ],
+      "meaning": "Relating to an emissary or diplomatic mission; serving to convey messages or represent a leader.",
+      "explanation": "The word 'emissarial' pertains to the duties and missions carried out by an emissary in a diplomatic or leadership context.",
+      "tenses": {
+        "Simple Present": "His role is strictly emissarial during foreign negotiations.",
+        "Present Continuous": "The ambassador is currently conducting emissarial duties abroad.",
+        "Present Perfect": "She has completed several emissarial assignments this year.",
+        "Present Perfect Continuous": "They have been undertaking emissarial tasks throughout the crisis.",
+        "Simple Past": "The envoy carried out an emissarial duty with great tact.",
+        "Past Continuous": "He was fulfilling an emissarial role when the treaty was signed.",
+        "Past Perfect": "She had finished her emissarial assignment prior to the summit.",
+        "Past Perfect Continuous": "They had been pursuing emissarial channels for weeks before the breakthrough.",
+        "Simple Future": "The delegate will undertake an emissarial tour next month.",
+        "Future Continuous": "The team will be handling emissarial affairs during the transition.",
+        "Future Perfect": "By next year, he will have completed his emissarial obligations.",
+        "Future Perfect Continuous": "She will have been serving in an emissarial capacity for a decade by then."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Enactment",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the word 'enactment' mean within the context of law, ethics, and governance?",
+      "options": [
+        "The process of making a bill into law or putting a rule into action",
+        "The complete cancellation of an established legal precedent",
+        "An informal agreement made between citizens without governmental oversight",
+        "A theoretical debate concerning moral philosophy"
+      ],
+      "correct_answer": "The process of making a bill into law or putting a rule into action",
+      "accepted_answers": [
+        "The process of making a bill into law or putting a rule into action"
+      ],
+      "meaning": "The act of making something law, or the formal process of putting a policy or legislation into effect.",
+      "explanation": "In governance and law, enactment refers to the official procedure through which a legislative body passes a statute or law.",
+      "tenses": {
+        "Simple Present": "The parliament ensures the rapid enactment of crucial legislation.",
+        "Present Continuous": "Lawmakers are currently overseeing the enactment of the new charter.",
+        "Present Perfect": "The committee has successfully secured the enactment of several reforms.",
+        "Present Perfect Continuous": "Politicians have been pushing for the enactment of this bill all session.",
+        "Simple Past": "The president signed the enactment into law last Friday.",
+        "Past Continuous": "The assembly was debating the enactment when the quorum was lost.",
+        "Past Perfect": "They had celebrated the enactment before the final amendments were filed.",
+        "Past Perfect Continuous": "Activists had been campaigning for the enactment for over a decade.",
+        "Simple Future": "The council will announce the enactment of the new ordinance tomorrow.",
+        "Future Continuous": "Legal experts will be monitoring the enactment process next week.",
+        "Future Perfect": "By the end of the term, the senate will have achieved the enactment of the policy.",
+        "Future Perfect Continuous": "By next year, lawmakers will have been pursuing this enactment for three years."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Infraspecific",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In biological science, what does the term 'infraspecific' describe?",
+      "options": [
+        "Variations occurring within a single biological species, such as subspecies or varieties",
+        "Mutations that occur deep within the internal cellular structure of an organelle",
+        "Evolutionary changes that take place over millions of years across different kingdoms",
+        "Ecological interactions between completely unrelated animal families"
+      ],
+      "correct_answer": "Variations occurring within a single biological species, such as subspecies or varieties",
+      "accepted_answers": [
+        "Variations occurring within a single biological species, such as subspecies or varieties"
+      ],
+      "meaning": "Existing or occurring within a species; taxonomic divisions below the level of species.",
+      "explanation": "In biology and taxonomy, 'infraspecific' refers to categorizations or variations—like subspecies, races, or varieties—that rank below the species level.",
+      "tenses": {
+        "Simple Present": "This classification system includes infraspecific variations.",
+        "Present Continuous": "Biologists are currently analyzing infraspecific diversity in the regional flora.",
+        "Present Perfect": "Researchers have documented numerous infraspecific adaptations in the bird population.",
+        "Present Perfect Continuous": "Scientists have been studying infraspecific relationships for several years.",
+        "Simple Past": "The monograph detailed several infraspecific traits among the insects.",
+        "Past Continuous": "The ecologist was evaluating infraspecific competition during the field study.",
+        "Past Perfect": "They had identified an infraspecific mutation before publishing the paper.",
+        "Past Perfect Continuous": "The lab had been testing infraspecific variations for months prior to the breakthrough.",
+        "Simple Future": "Geneticists will investigate infraspecific divergence in the next phase.",
+        "Future Continuous": "The team will be measuring infraspecific differences across different habitats.",
+        "Future Perfect": "By next season, researchers will have cataloged every infraspecific variant.",
+        "Future Perfect Continuous": "By then, the institute will have been tracking infraspecific changes for a decade."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Underconsumption",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "How is 'underconsumption' typically understood in economic theory and trade strategy?",
+      "options": [
+        "A state where the purchasing power of consumers is too low to buy all the goods produced",
+        "An intentional government policy to restrict natural resource extraction",
+        "A sudden surplus of monetary savings that drives inflation upward",
+        "The complete depletion of raw materials in international supply chains"
+      ],
+      "correct_answer": "A state where the purchasing power of consumers is too low to buy all the goods produced",
+      "accepted_answers": [
+        "A state where the purchasing power of consumers is too low to buy all the goods produced"
+      ],
+      "meaning": "The purchasing of goods and services at a lower level than that of their production.",
+      "explanation": "In economics, underconsumption theory suggests that economic recessions can occur when the aggregate demand falls short of the aggregate productive capacity.",
+      "tenses": {
+        "Simple Present": "Economic instability often triggers widespread underconsumption.",
+        "Present Continuous": "Market analysts are currently warning about potential underconsumption in the retail sector.",
+        "Present Perfect": "The nation has experienced chronic underconsumption for several quarters.",
+        "Present Perfect Continuous": "Economists have been debating the causes of underconsumption throughout the recession.",
+        "Simple Past": "The crisis of the 1930s highlighted the dangers of severe underconsumption.",
+        "Past Continuous": "Financial experts were discussing underconsumption when the stock index fell.",
+        "Past Perfect": "The market had suffered from underconsumption before the stimulus package took effect.",
+        "Past Perfect Continuous": "Analysts had been tracking rising underconsumption for months prior to the crash.",
+        "Simple Future": "Without intervention, the new tariffs will likely cause underconsumption.",
+        "Future Continuous": "Policy makers will be monitoring consumer spending to prevent underconsumption.",
+        "Future Perfect": "By next year, the fiscal reforms will have resolved the underconsumption issue.",
+        "Future Perfect Continuous": "By the end of the decade, economists will have been studying this underconsumption trend for years."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Spandrel",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In architecture, what does the term 'spandrel' refer to?",
+      "options": [
+        "The triangular space between the exterior curves of two adjacent arches",
+        "A decorative capstone placed at the very top of a pillar",
+        "The horizontal timber beam supporting a floor framework",
+        "A structural cable used to stabilize suspension bridges"
+      ],
+      "correct_answer": "The triangular space between the exterior curves of two adjacent arches",
+      "accepted_answers": [
+        "The triangular space between the exterior curves of two adjacent arches"
+      ],
+      "meaning": "The roughly triangular space between the curves of two adjacent arches and a rectangular frame.",
+      "explanation": "A spandrel is a classic architectural element found in masonry arches and bridges, often utilized for decorative relief or structural support.",
+      "tenses": {
+        "Simple Present": "The architect designs a detailed spandrel for the cathedral facade.",
+        "Present Continuous": "The stonemason is carving a decorative spandrel right now.",
+        "Present Perfect": "Engineers have inspected the spandrel for any signs of cracking.",
+        "Present Perfect Continuous": "The restoration team has been repairing that damaged spandrel all morning.",
+        "Simple Past": "The builder installed the stone spandrel yesterday afternoon.",
+        "Past Continuous": "Workers were measuring the spandrel when the inspector arrived.",
+        "Past Perfect": "They had already completed the spandrel before the rain started.",
+        "Past Perfect Continuous": "The crew had been reinforcing the spandrel for weeks before the failure occurred.",
+        "Simple Future": "The contractor will replace the worn spandrel next week.",
+        "Future Continuous": "The team will be installing the new spandrel tomorrow morning.",
+        "Future Perfect": "By next month, they will have finished restoring every spandrel.",
+        "Future Perfect Continuous": "By next year, the masons will have been crafting intricate spandrels for a decade."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Resolute",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best describes someone who is 'resolute'?",
+      "options": [
+        "Showing great determination, purpose, and unwavering commitment",
+        "Prone to sudden, unpredictable changes in mood or behavior",
+        "Easily frightened or hesitant in the face of conflict",
+        "Lacking clarity or precision in thought and expression"
+      ],
+      "correct_answer": "Showing great determination, purpose, and unwavering commitment",
+      "accepted_answers": [
+        "Showing great determination, purpose, and unwavering commitment"
+      ],
+      "meaning": "Admirably purposeful, determined, and unwavering.",
+      "explanation": "To be resolute is to remain firm in your convictions and goals despite obstacles or opposition.",
+      "tenses": {
+        "Simple Present": "She remains resolute in her pursuit of academic excellence.",
+        "Present Continuous": "The community is being resolute in defending its rights.",
+        "Present Perfect": "He has proven resolute throughout this difficult ordeal.",
+        "Present Perfect Continuous": "They have been staying resolute despite constant criticism.",
+        "Simple Past": "The leader remained resolute during the crisis.",
+        "Past Continuous": "The committee was being resolute when the pressure mounted.",
+        "Past Perfect": "She had stayed resolute before the compromise was reached.",
+        "Past Perfect Continuous": "They had been acting resolute throughout the entire negotiation process.",
+        "Simple Future": "The board will remain resolute in enforcing the new policy.",
+        "Future Continuous": "They will be staying resolute as the trial progresses.",
+        "Future Perfect": "By next year, the group will have remained resolute for a full decade.",
+        "Future Perfect Continuous": "By then, she will have been remaining resolute against all odds."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Genocide",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the historical and sociological term 'genocide' explicitly denote?",
+      "options": [
+        "The deliberate and systematic destruction of a national, ethnic, racial, or religious group",
+        "A civil war fought exclusively between economic classes within a single state",
+        "The forced migration of rural populations into industrialized urban centers",
+        "The complete eradication of a specific language from regional education systems"
+      ],
+      "correct_answer": "The deliberate and systematic destruction of a national, ethnic, racial, or religious group",
+      "accepted_answers": [
+        "The deliberate and systematic destruction of a national, ethnic, racial, or religious group"
+      ],
+      "meaning": "The deliberate killing of a large number of people from a particular nation or ethnic group with the aim of destroying that nation or group.",
+      "explanation": "Genocide is a grave crime under international law, defined by the systematic attempt to annihilate a specific group of people.",
+      "tenses": {
+        "Simple Present": "Historians study how genocide impacts human civilization.",
+        "Present Continuous": "International courts are prosecuting perpetrators of genocide today.",
+        "Present Perfect": "Humanity has witnessed devastating acts of genocide in the past century.",
+        "Present Perfect Continuous": "Scholars have been documenting genocide and its precursors for decades.",
+        "Simple Past": "The tribunal condemned the genocide that occurred during the conflict.",
+        "Past Continuous": "Observers were reporting on the genocide as it unfolded.",
+        "Past Perfect": "The regime had planned the genocide before international forces intervened.",
+        "Past Perfect Continuous": "Activists had been warning about potential genocide for months before the violence escalated.",
+        "Simple Future": "Future generations will condemn any form of genocide.",
+        "Future Continuous": "Global organizations will be monitoring regions to prevent genocide.",
+        "Future Perfect": "By the end of the century, humanity will have enacted stricter laws against genocide.",
+        "Future Perfect Continuous": "Legal experts will have been fighting genocide impunity for many years."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Obsessive",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "How is an 'obsessive' behavioral pattern typically characterized in psychology?",
+      "options": [
+        "Being preoccupied with a single recurring thought, idea, or urge to an excessive degree",
+        "Exhibiting extreme generosity and altruism toward total strangers",
+        "Displaying spontaneous and carefree reactions to unexpected changes",
+        "Demonstrating total indifference to social norms and peer opinions"
+      ],
+      "correct_answer": "Being preoccupied with a single recurring thought, idea, or urge to an excessive degree",
+      "accepted_answers": [
+        "Being preoccupied with a single recurring thought, idea, or urge to an excessive degree"
+      ],
+      "meaning": "Relating to, characterized by, or denoting an obsession; excessively preoccupied with something.",
+      "explanation": "An obsessive tendency involves persistent, intrusive thoughts or behaviors that dominate an individual's focus, often causing distress.",
+      "tenses": {
+        "Simple Present": "He displays obsessive habits when organizing his workspace.",
+        "Present Continuous": "The patient is exhibiting obsessive behavior during the evaluation.",
+        "Present Perfect": "She has developed obsessive tendencies regarding cleanliness.",
+        "Present Perfect Continuous": "He has been showing obsessive focus on the project for weeks.",
+        "Simple Past": "The researcher studied obsessive patterns in clinical trials.",
+        "Past Continuous": "The client was describing obsessive thoughts to her therapist.",
+        "Past Perfect": "She had concealed her obsessive habits from her family for years.",
+        "Past Perfect Continuous": "He had been struggling with obsessive anxiety before seeking help.",
+        "Simple Future": "The psychologist will analyze obsessive traits in the upcoming study.",
+        "Future Continuous": "Specialists will be monitoring obsessive symptoms closely next month.",
+        "Future Perfect": "By next year, the clinic will have treated many cases of obsessive behavior.",
+        "Future Perfect Continuous": "Researchers will have been studying obsessive disorders for a decade by then."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Vituperative",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which of the following adjectives best describes language or speech that is bitter, abusive, and characterized by severe scolding or harsh criticism?",
+      "options": [
+        "Vituperative",
+        "Venerable",
+        "Vacuous",
+        "Voracious"
+      ],
+      "correct_answer": "Vituperative",
+      "accepted_answers": [
+        "Vituperative"
+      ],
+      "meaning": "Bitter and abusive; characterized by harsh, scathing language or verbal criticism.",
+      "explanation": "Vituperative comes from the Latin root for fault-finding and describes bitter, highly insulting, or scathing verbal attacks. The other options mean respected due to age, lacking intelligence, or ravenously hungry.",
+      "tenses": {
+        "Simple Present": "His vituperative remarks alienate everyone in the conference room.",
+        "Present Continuous": "The political commentator is being remarkably vituperative during tonight's broadcast.",
+        "Present Perfect": "Critics have been vituperative concerning the author's controversial new memoir.",
+        "Present Perfect Continuous": "She has been issuing vituperative statements against the committee all morning.",
+        "Simple Past": "The director delivered a vituperative review of the failing production yesterday.",
+        "Past Continuous": "They were trading vituperative insults when the moderator intervened.",
+        "Past Perfect": "He had already written a vituperative response before he calmed down.",
+        "Past Perfect Continuous": "The pundits had been hurling vituperative accusations for hours prior to the official statement.",
+        "Simple Future": "The board will likely issue a vituperative statement if the terms are breached.",
+        "Future Continuous": "Analysts will be delivering vituperative commentary throughout tomorrow's market crash.",
+        "Future Perfect": "By next week, opponents will have published several vituperative editorials.",
+        "Future Perfect Continuous": "They will have been launching vituperative attacks for a month by the time mediation begins."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "discourse",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"discourse\"?",
+      "options": [
+        "conversation",
+        "silence",
+        "confusion",
+        "distance"
+      ],
+      "correct_answer": "conversation",
+      "accepted_answers": [
+        "conversation"
+      ],
+      "meaning": "Written or spoken communication or debate.",
+      "explanation": "Discourse refers to formal or extended discussion on a subject, making conversation the closest synonym. The other choices denote unrelated concepts."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "necrosis",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"necrosis\"?",
+      "options": [
+        "decay",
+        "growth",
+        "healing",
+        "genesis"
+      ],
+      "correct_answer": "decay",
+      "accepted_answers": [
+        "decay"
+      ],
+      "meaning": "The death of most or all of the cells in an organ or tissue due to disease, injury, or failure of the blood supply.",
+      "explanation": "Necrosis is fundamentally a process of cellular death and biological decay. The remaining options refer to expansion, recovery, or creation."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "metaphysics",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"metaphysics\"?",
+      "options": [
+        "ontology",
+        "physics",
+        "statistics",
+        "arithmetic"
+      ],
+      "correct_answer": "ontology",
+      "accepted_answers": [
+        "ontology"
+      ],
+      "meaning": "The branch of philosophy that deals with the first principles of things, including abstract concepts such as being, knowing, substance, time, and space.",
+      "explanation": "Ontology is a core branch of metaphysical inquiry focused on the nature of being. The other terms pertain to empirical science or applied mathematics."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "witticism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"witticism\"?",
+      "options": [
+        "quip",
+        "tragedy",
+        "sermon",
+        "thesis"
+      ],
+      "correct_answer": "quip",
+      "accepted_answers": [
+        "quip"
+      ],
+      "meaning": "A witty remark or clever saying.",
+      "explanation": "A quip is a sharp, clever, or amusing observation identical in spirit to a witticism. The other options represent entirely different literary or rhetorical formats."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "bibliography",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"bibliography\"?",
+      "options": [
+        "catalog",
+        "prologue",
+        "epilogue",
+        "manuscript"
+      ],
+      "correct_answer": "catalog",
+      "accepted_answers": [
+        "catalog"
+      ],
+      "meaning": "A list of the books referred to in a scholarly work, or a complete or selective list of books compiled upon some common principle.",
+      "explanation": "A bibliography functions as a systematic catalog or reference list of source materials. The remaining words refer to introductory text, concluding text, or an author's original unpublished document."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "comparatives-superlatives: fewer-vs-less",
+      "part_of_speech": "Grammar • Determiners",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"During the drought, there was less apples harvested than in the previous season.\"",
+      "options": [
+        "During the drought,",
+        "there was",
+        "less apples",
+        "harvested than in the previous season."
+      ],
+      "correct_answer": "less apples",
+      "accepted_answers": [
+        "less apples"
+      ],
+      "meaning": "Corrected: During the drought, there were fewer apples harvested than in the previous season.",
+      "explanation": "'Less' must be used with uncountable nouns, whereas countable nouns like 'apples' require 'fewer'."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "pronoun-case: relative-pronouns",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The committee selected the candidate which demonstrated the strongest analytical skills.\"",
+      "options": [
+        "The committee selected",
+        "the candidate",
+        "which demonstrated",
+        "the strongest analytical skills."
+      ],
+      "correct_answer": "which demonstrated",
+      "accepted_answers": [
+        "which demonstrated"
+      ],
+      "meaning": "Corrected: The committee selected the candidate who demonstrated the strongest analytical skills.",
+      "explanation": "When referring to a person ('the candidate'), the correct relative pronoun is 'who', not 'which'."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "compound-noun-plural: attorney-at-law",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"During the national summit, three attorney-at-laws presented compelling briefs\"",
+      "options": [
+        "During the national summit,",
+        "three",
+        "attorney-at-laws",
+        "presented compelling briefs"
+      ],
+      "correct_answer": "attorney-at-laws",
+      "accepted_answers": [
+        "attorney-at-laws"
+      ],
+      "meaning": "Corrected: During the national summit, three attorneys-at-law presented compelling briefs",
+      "explanation": "In hyphenated compound nouns, the pluralization marker must attach to the primary noun root rather than the tail, making 'attorneys-at-law' correct."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "pronoun-case: relative-pronoun-whom",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The senior consultant, who the committee selected,",
+      "options": [
+        "The senior consultant,",
+        "who",
+        "the committee selected,",
+        "delivered an insightful keynote."
+      ],
+      "correct_answer": "who",
+      "accepted_answers": [
+        "who"
+      ],
+      "meaning": "Corrected: The senior consultant, whom the committee selected, delivered an insightful keynote.",
+      "explanation": "Because the relative pronoun functions as the direct object of the verb 'selected', the objective case 'whom' must be used instead of the subjective 'who'."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "conditional-past-subjunctive: inverted",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Had the researchers anticipated the anomaly earlier, they will publish their findings last month.\"",
+      "options": [
+        "Had the researchers anticipated",
+        "the anomaly earlier,",
+        "they will publish",
+        "their findings last month."
+      ],
+      "correct_answer": "they will publish",
+      "accepted_answers": [
+        "they will publish"
+      ],
+      "meaning": "Corrected: Had the researchers anticipated the anomaly earlier, they would have published their findings last month.",
+      "explanation": "An inverted third conditional sentence referring to a counterfactual past event requires 'would have published' in the main clause, not 'will publish'."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "amnesia",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A partial or total loss of memory resulting from brain injury, shock, fatigue, or illness.\"",
+      "options": [
+        "aphasia",
+        "amnesia",
+        "agnosia",
+        "apraxia"
+      ],
+      "correct_answer": "amnesia",
+      "accepted_answers": [
+        "amnesia"
+      ],
+      "meaning": "A partial or total loss of memory.",
+      "explanation": "Amnesia specifically denotes memory loss. Aphasia, agnosia, and apraxia refer to language impairment, sensory recognition failure, and motor planning loss respectively."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "compunction",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A feeling of deep regret or guilt usually stemming from a sense of wrongdoing or moral unease.\"",
+      "options": [
+        "complacency",
+        "compunction",
+        "contortion",
+        "concoction"
+      ],
+      "correct_answer": "compunction",
+      "accepted_answers": [
+        "compunction"
+      ],
+      "meaning": "A feeling of moral uneasiness or guilt.",
+      "explanation": "Compunction captures the prick of conscience or remorse. Complacency denotes smug satisfaction, while contortion and concoction refer to physical twisting and mixing."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "inflammation",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A localized physical condition in which part of the body becomes reddened, swollen, hot, and often painful, especially as a reaction to injury or infection.\"",
+      "options": [
+        "inoculation",
+        "infestation",
+        "inflammation",
+        "intimation"
+      ],
+      "correct_answer": "inflammation",
+      "accepted_answers": [
+        "inflammation"
+      ],
+      "meaning": "A localized biological response to tissue injury characterized by redness and swelling.",
+      "explanation": "Inflammation is the classic tissue immune reaction. Inoculation involves vaccination, infestation refers to parasites, and intimation means a hint."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Drywall",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A building material used to make interior walls and ceilings, consisting of a thin layer of gypsum plaster pressed between two thick sheets of paper.\"",
+      "options": [
+        "Drywall",
+        "Dashwork",
+        "Dampcourse",
+        "Dovetail"
+      ],
+      "correct_answer": "Drywall",
+      "accepted_answers": [
+        "Drywall"
+      ],
+      "meaning": "Panels made of gypsum plaster used for interior walls and ceilings.",
+      "explanation": "Drywall refers to gypsum board panels commonly used in modern construction for interior partitions. The other options are either fabricated distractor terms or unrelated woodworking joints."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "armistice",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"An agreement made by opposing sides in a war to stop fighting for a certain time; a temporary truce.\"",
+      "options": [
+        "annexation",
+        "arbitration",
+        "armistice",
+        "abdication"
+      ],
+      "correct_answer": "armistice",
+      "accepted_answers": [
+        "armistice"
+      ],
+      "meaning": "A formal cessation of hostilities or temporary truce.",
+      "explanation": "Armistice explicitly describes a military suspension of combat. Annexation is territory acquisition, arbitration is dispute settlement, and abdication is renouncing a throne."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "speak off the cuff",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"speak off the cuff\"",
+      "options": [
+        "to deliver a speech or remarks without prior preparation or notes",
+        "to whisper secrets quietly into someone's sleeve or ear",
+        "to wear formal attire with French cuffs at a public meeting",
+        "to conceal important documents inside one's garment cuffs"
+      ],
+      "correct_answer": "to deliver a speech or remarks without prior preparation or notes",
+      "accepted_answers": [
+        "to deliver a speech or remarks without prior preparation or notes"
+      ],
+      "meaning": "To speak impromptu without notes.",
+      "explanation": "Derived from actors or speakers writing quick notes on their shirt cuffs, speaking off the cuff means improvising. For example: 'She had to speak off the cuff when the projector failed.'"
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "wear the pants",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"wear the pants\"",
+      "options": [
+        "to hold the position of authority or make the main decisions in a household or relationship",
+        "to dress in traditional business attire for an important interview",
+        "to experience sudden discomfort due to poorly fitting garments",
+        "to change one's personal opinions rapidly to suit public trends"
+      ],
+      "correct_answer": "to hold the position of authority or make the main decisions in a household or relationship",
+      "accepted_answers": [
+        "to hold the position of authority or make the main decisions in a household or relationship"
+      ],
+      "meaning": "To be the dominant or decision-making partner in a relationship.",
+      "explanation": "This idiom traditionally signifies leadership and control within a domestic partnership. For example: 'In their household, both partners feel they wear the pants equally.'"
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "lay the foundations",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"lay the foundations\"",
+      "options": [
+        "to provide the basic ideas, groundwork, or preparation necessary for something to develop",
+        "to construct concrete slabs for large architectural engineering projects",
+        "to demolish old structures to clear space for modern real estate developments",
+        "to inspect building blueprints meticulously before signing a contract"
+      ],
+      "correct_answer": "to provide the basic ideas, groundwork, or preparation necessary for something to develop",
+      "accepted_answers": [
+        "to provide the basic ideas, groundwork, or preparation necessary for something to develop"
+      ],
+      "meaning": "To establish the preliminary groundwork for a future project.",
+      "explanation": "Borrowing from architectural construction, laying foundations means setting up the essential base. For example: 'Research scientists laid the foundations for the breakthrough therapy.'"
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "reach a verdict",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"reach a verdict\"",
+      "options": [
+        "to arrive at a final judicial decision or collective conclusion after deliberation",
+        "to appeal a magistrate court ruling to a higher supreme tribunal",
+        "to question expert witnesses rigorously during a formal trial",
+        "to draft legal briefs and submit them ahead of court deadlines"
+      ],
+      "correct_answer": "to arrive at a final judicial decision or collective conclusion after deliberation",
+      "accepted_answers": [
+        "to arrive at a final judicial decision or collective conclusion after deliberation"
+      ],
+      "meaning": "To come to a definitive legal conclusion.",
+      "explanation": "Rooted in legal procedure, reaching a verdict means a jury or judge finalizes a judgment. For example: 'After hours of debate, the jury managed to reach a verdict.'"
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "turn back the clock",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"turn back the clock\"",
+      "options": [
+        "to return to a past time or condition, or to make things as they once were",
+        "to adjust mechanical timepieces precisely before daylight saving time ends",
+        "to accelerate historical progress by fast-tracking modernization policies",
+        "to delay project schedules intentionally to allow for extra review"
+      ],
+      "correct_answer": "to return to a past time or condition, or to make things as they once were",
+      "accepted_answers": [
+        "to return to a past time or condition, or to make things as they once were"
+      ],
+      "meaning": "To revert to a previous era or past state of affairs.",
+      "explanation": "Evoking the imagery of reversing time, the idiom describes wishing to restore former conditions. For example: 'Fans cheered as the veteran athlete played with such vigor he seemed to turn back the clock.'"
+    }
+  ]
+}
