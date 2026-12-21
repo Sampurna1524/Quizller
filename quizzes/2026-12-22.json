@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-22",
+  "title": "Daily 30-Question English Challenge — 2026-12-22",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "peevish",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the word 'peevish'?",
+      "options": [
+        "Easily irritated or annoyed by petty things",
+        "Extremely generous and giving to the poor",
+        "Displaying deep wisdom and insight",
+        "Wildly enthusiastic and energetic"
+      ],
+      "correct_answer": "Easily irritated or annoyed by petty things",
+      "accepted_answers": [
+        "Easily irritated or annoyed by petty things"
+      ],
+      "meaning": "Easily irritated, especially by unimportant things.",
+      "explanation": "'Peevish' describes someone who is fretful, grumpy, or easily provoked by minor annoyances.",
+      "tenses": {
+        "Simple Present": "He is often peevish when he misses his morning coffee.",
+        "Present Continuous": "She is being rather peevish today because of the noise.",
+        "Present Perfect": "He has been peevish all afternoon due to the delay.",
+        "Present Perfect Continuous": "They have been acting peevish for hours waiting in line.",
+        "Simple Past": "The toddler became peevish after skipping his nap.",
+        "Past Continuous": "She was growing peevish as the meeting dragged on.",
+        "Past Perfect": "He had been peevish before the good news arrived.",
+        "Past Perfect Continuous": "She had been acting peevish all morning before the guests left.",
+        "Simple Future": "He will likely be peevish if his flight gets canceled.",
+        "Future Continuous": "She will be acting peevish if we disturb her work.",
+        "Future Perfect": "By evening, he will have grown peevish from the exhaustion.",
+        "Future Perfect Continuous": "She will have been acting peevish for hours by the time they arrive."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "gargoyle",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In architecture, what is a 'gargoyle'?",
+      "options": [
+        "A carved stone spout designed to convey water from a roof away from a wall",
+        "An ornamental pillar supporting an archway or veranda",
+        "A decorative stained glass window depicting historical battles",
+        "A vaulted ceiling structure used in gothic cathedrals"
+      ],
+      "correct_answer": "A carved stone spout designed to convey water from a roof away from a wall",
+      "accepted_answers": [
+        "A carved stone spout designed to convey water from a roof away from a wall"
+      ],
+      "meaning": "A grotesque carved human or animal face or figure projecting from the gutter of a building, typically acting as a spout to throw water clear of a wall.",
+      "explanation": "A gargoyle serves both a functional drainage role and a decorative or apotropaic architectural purpose in medieval structures.",
+      "tenses": {
+        "Simple Present": "The cathedral features a famous stone gargoyle near the roofline.",
+        "Present Continuous": "The mason is carving a new gargoyle for the church facade.",
+        "Present Perfect": "The restoration team has repaired the damaged gargoyle.",
+        "Present Perfect Continuous": "The sculptor has been restoring that gargoyle for three weeks.",
+        "Simple Past": "A heavy rainstorm tested the ancient gargoyle yesterday.",
+        "Past Continuous": "Tourists were photographing the gargoyle when the guide spoke.",
+        "Past Perfect": "The storm had damaged the gargoyle before the repairs began.",
+        "Past Perfect Continuous": "Workers had been cleaning the gargoyle for hours before the sun set.",
+        "Simple Future": "The city will restore the historic gargoyle next spring.",
+        "Future Continuous": "Builders will be installing a new gargoyle tomorrow morning.",
+        "Future Perfect": "By next month, artisans will have completed the gargoyle replica.",
+        "Future Perfect Continuous": "By dusk, the crew will have been repairing the gargoyle all day."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "venture",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which term best describes a risky or daring business undertaking or enterprise?",
+      "options": [
+        "Venture",
+        "Vanguard",
+        "Voucher",
+        "Vortex"
+      ],
+      "correct_answer": "Venture",
+      "accepted_answers": [
+        "Venture"
+      ],
+      "meaning": "A startup or commercial enterprise involving risk.",
+      "explanation": "A 'venture' is commonly used in economics and trade to denote a new business project that carries financial risk.",
+      "tenses": {
+        "Simple Present": "Every business venture requires careful planning and capital.",
+        "Present Continuous": "They are launching a new tech venture this autumn.",
+        "Present Perfect": "The entrepreneurs have funded three successful ventures so far.",
+        "Present Perfect Continuous": "She has been developing her startup venture for over a year.",
+        "Simple Past": "Their first commercial venture failed within six months.",
+        "Past Continuous": "They were planning a joint venture when the market shifted.",
+        "Past Perfect": "He had abandoned the venture before profits materialized.",
+        "Past Perfect Continuous": "They had been funding the risky venture for years prior to the merger.",
+        "Simple Future": "Investors will back the new venture next month.",
+        "Future Continuous": "They will be expanding their business venture internationally soon.",
+        "Future Perfect": "By next year, the venture will have turned a profit.",
+        "Future Perfect Continuous": "By December, they will have been running the venture for a decade."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Kinetogenesis",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In geomorphology and structural geology, what does the scientific term 'kinetogenesis' refer to?",
+      "options": [
+        "The origin and development of movements or forces producing rock structures",
+        "The measurement of radioactive decay in igneous rock strata",
+        "The process by which fossils are compressed into sedimentary layers",
+        "The rapid thermal expansion of minerals under extreme pressure"
+      ],
+      "correct_answer": "The origin and development of movements or forces producing rock structures",
+      "accepted_answers": [
+        "The origin and development of movements or forces producing rock structures"
+      ],
+      "meaning": "The evolutionary origin or creation of motion, or the development of structural features caused by tectonic forces.",
+      "explanation": "Kinetsogenesis combines 'kinto-' (movement) with 'genesis' (origin), referring specifically to the generation or evolution of tectonic movements and structural deformations.",
+      "tenses": {
+        "Simple Present": "Kinetogenesis describes the origin of tectonic movements within the Earth's crust.",
+        "Present Continuous": "Geologists are currently studying how kinetogenesis shapes mountainous topography.",
+        "Present Perfect": "Recent research has linked regional seismicity directly to ancient kinetogenesis.",
+        "Present Perfect Continuous": "Scientists have been analyzing kinetogenesis patterns across the fault line for decades.",
+        "Simple Past": "The unexpected earthquake revealed how rapidly kinetogenesis can alter landscape features.",
+        "Past Continuous": "Researchers were investigating kinetogenesis when the secondary tremors began.",
+        "Past Perfect": "By the time the survey concluded, tectonic forces had completed a major phase of kinetogenesis.",
+        "Past Perfect Continuous": "The crust had been undergoing slow kinetogenesis long before surface fissures appeared.",
+        "Simple Future": "Further seismic monitoring will clarify how kinetogenesis influences local fault lines.",
+        "Future Continuous": "Geophysicists will be tracking kinetogenesis indicators throughout the upcoming volcanic cycle.",
+        "Future Perfect": "By next year, the team will have mapped every primary stage of kinetogenesis in the valley.",
+        "Future Perfect Continuous": "Instruments will have been recording kinetogenesis data continuously for over ten years."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Jejunostomy",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In medical practice, what does the procedure known as a 'jejunostomy' involve?",
+      "options": [
+        "The surgical creation of an opening directly into the middle section of the small intestine for nutritional support",
+        "The removal of an inflamed section of the large intestine due to chronic infection",
+        "The reconstruction of the muscular valve separating the stomach from the duodenum",
+        "The endoscopic repair of the lining within the upper esophagus"
+      ],
+      "correct_answer": "The surgical creation of an opening directly into the middle section of the small intestine for nutritional support",
+      "accepted_answers": [
+        "The surgical creation of an opening directly into the middle section of the small intestine for nutritional support"
+      ],
+      "meaning": "A surgical operation in which a tube is placed into the jejunum (the midsection of the small intestine) to supply nutrition.",
+      "explanation": "A jejunostomy is performed when a patient cannot ingest food normally through the mouth or upper gastrointestinal tract.",
+      "tenses": {
+        "Simple Present": "A jejunostomy provides direct enteral nutrition to patients unable to swallow.",
+        "Present Continuous": "The surgical team is performing a jejunostomy in the main operating suite.",
+        "Present Perfect": "The patient has recovered well after undergoing a successful jejunostomy.",
+        "Present Perfect Continuous": "Clinicians have been monitoring the jejunostomy site for signs of irritation all morning.",
+        "Simple Past": "The physician performed a jejunostomy yesterday to ensure proper postoperative nutrition.",
+        "Past Continuous": "The nurses were dressing the jejunostomy wound when the attending doctor arrived.",
+        "Past Perfect": "The surgeon had recommended a jejunostomy before the patient lost significant body weight.",
+        "Past Perfect Continuous": "The medical staff had been preparing for the complex jejunostomy procedure for hours.",
+        "Simple Future": "The specialist will perform a jejunostomy tomorrow morning.",
+        "Future Continuous": "The surgical resident will be assisting with the jejunostomy procedure throughout the afternoon.",
+        "Future Perfect": "By next week, the clinical team will have managed dozens of patients with a jejunostomy.",
+        "Future Perfect Continuous": "Specialized dietitians will have been overseeing the jejunostomy regimen for two months by discharge."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "derogation",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What does the legal and ethical term 'derogation' mean?",
+      "options": [
+        "The exemption from or relaxation of a law, rule, or treaty obligation",
+        "The formal presentation of new evidence in a criminal trial",
+        "The complete abolition of an outdated judicial precedent",
+        "The transfer of property ownership through an inheritance"
+      ],
+      "correct_answer": "The exemption from or relaxation of a law, rule, or treaty obligation",
+      "accepted_answers": [
+        "The exemption from or relaxation of a law, rule, or treaty obligation"
+      ],
+      "meaning": "The shattering, impairment, or partial repeal of a law, agreement, or privilege.",
+      "explanation": "In legal and governance contexts, a derogation allows a state or entity to suspend certain obligations under exceptional circumstances.",
+      "tenses": {
+        "Simple Present": "The treaty allows for legal derogation during a national emergency.",
+        "Present Continuous": "The committee is reviewing the proposed derogation of human rights norms.",
+        "Present Perfect": "The government has invoked a formal derogation under the international pact.",
+        "Present Perfect Continuous": "Legal scholars have been debating the validity of this derogation for months.",
+        "Simple Past": "The state declared a temporary derogation last winter.",
+        "Past Continuous": "Lawyers were challenging the derogation when the court adjourned.",
+        "Past Perfect": "The administration had filed the derogation before the crisis peaked.",
+        "Past Perfect Continuous": "Critics had been protesting the treaty derogation for weeks prior to the vote.",
+        "Simple Future": "Parliament will debate the proposed derogation tomorrow.",
+        "Future Continuous": "The panel will be evaluating the legal derogation throughout the week.",
+        "Future Perfect": "By next month, the assembly will have approved the treaty derogation.",
+        "Future Perfect Continuous": "By the end of the session, delegates will have been discussing the derogation for hours."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "leitmotif",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In literary and artistic criticism, what is a 'leitmotif'?",
+      "options": [
+        "A recurrent theme, phrase, or image associated with a particular person, idea, or situation",
+        "The ultimate turning point in a tragic dramatic narrative",
+        "A stylistic flaw caused by excessive ornamentation in prose",
+        "An introductory essay explaining the historical background of an artwork"
+      ],
+      "correct_answer": "A recurrent theme, phrase, or image associated with a particular person, idea, or situation",
+      "accepted_answers": [
+        "A recurrent theme, phrase, or image associated with a particular person, idea, or situation"
+      ],
+      "meaning": "A short, recurring musical phrase or artistic theme associated with a particular person, idea, or situation.",
+      "explanation": "A 'leitmotif' provides symbolic resonance in literature, music, and art by reappearing whenever a specific character or concept is invoked.",
+      "tenses": {
+        "Simple Present": "The author uses a subtle leitmotif of water throughout the novel.",
+        "Present Continuous": "The critic is analyzing the musical leitmotif in the second act.",
+        "Present Perfect": "The composer has established a powerful leitmotif for the villain.",
+        "Present Perfect Continuous": "Scholars have been tracing this literary leitmotif through Victorian texts for years.",
+        "Simple Past": "Wagner introduced a distinct leitmotif for each major character.",
+        "Past Continuous": "The professor was explaining the leitmotif when the bell rang.",
+        "Past Perfect": "The playwright had woven the leitmotif into every scene before the premiere.",
+        "Past Perfect Continuous": "Critics had been discussing the recurring leitmotif long before the book won awards.",
+        "Simple Future": "The upcoming film will feature a memorable leitmotif for the hero.",
+        "Future Continuous": "The orchestra will be playing the recurring leitmotif during the opening credits.",
+        "Future Perfect": "By the final chapter, the writer will have completed the unifying leitmotif.",
+        "Future Perfect Continuous": "By the end of the symposium, experts will have been analyzing the leitmotif for three days."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Namby-pambyism",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In literary criticism and cultural commentary, what is meant by the term 'namby-pambyism'?",
+      "options": [
+        "An excessive display of sentimental weakness, affectation, or insipid softness in art or writing",
+        "A rigid adherence to classical meter and strict rhyming schemes in poetry",
+        "The aggressive use of satire to dismantle political corruption in prose",
+        "A deliberate obscurity of style intended to confuse contemporary critics"
+      ],
+      "correct_answer": "An excessive display of sentimental weakness, affectation, or insipid softness in art or writing",
+      "accepted_answers": [
+        "An excessive display of sentimental weakness, affectation, or insipid softness in art or writing"
+      ],
+      "meaning": "A quality of being overly sentimental, weak, indecisive, or insipidly mild, often applied to literary or artistic expression.",
+      "explanation": "Derived originally from an eighteenth-century satirical nickname, namby-pambyism describes art or behavior lacking vigor, substance, or backbone.",
+      "tenses": {
+        "Simple Present": "The literary critic condemns namby-pambyism in modern romantic poetry.",
+        "Present Continuous": "Reviewers are currently rejecting any form of artistic namby-pambyism in the new anthology.",
+        "Present Perfect": "Cultural essayists have long criticized the prevalence of namby-pambyism in mainstream fiction.",
+        "Present Perfect Continuous": "Scholars have been debating the cultural roots of namby-pambyism throughout the academic conference.",
+        "Simple Past": "The harsh review targeted the sheer namby-pambyism of the author's latest manuscript.",
+        "Past Continuous": "The professor was explaining how nineteenth-century writers resisted literary namby-pambyism.",
+        "Past Perfect": "The editor had eliminated all traces of namby-pambyism before publishing the final edition.",
+        "Past Perfect Continuous": "Critics had been lamenting the spread of artistic namby-pambyism for years prior to the movement.",
+        "Simple Future": "Future historians will likely view this sentimental phase as mere namby-pambyism.",
+        "Future Continuous": "Literary theorists will be analyzing the decline of namby-pambyism in upcoming symposia.",
+        "Future Perfect": "By the end of the decade, modernism will have completely eclipsed Victorian namby-pambyism.",
+        "Future Perfect Continuous": "Academics will have been studying this strain of namby-pambyism for generations to come."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Heterophemy",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In psycholinguistics and rhetorical analysis, what does the term 'heterophemy' describe?",
+      "options": [
+        "The unconscious habit of uttering words different from those that the speaker intends to say",
+        "The deliberate employment of ambiguous metaphors to mislead an audience during a speech",
+        "A speech impediment characterized by the repetition of initial syllables",
+        "The stylistic shift from formal register to colloquial dialect mid-sentence"
+      ],
+      "correct_answer": "The unconscious habit of uttering words different from those that the speaker intends to say",
+      "accepted_answers": [
+        "The unconscious habit of uttering words different from those that the speaker intends to say"
+      ],
+      "meaning": "An involuntary speech error where a person says one word aloud while intending to say a completely different one.",
+      "explanation": "Coined by psychologist R. Taylor, heterophemy refers to slips of the tongue that reveal subconscious thoughts or simple verbal misfirings.",
+      "tenses": {
+        "Simple Present": "Heterophemy often highlights a mismatch between conscious thought and verbal output.",
+        "Present Continuous": "The linguist is investigating how heterophemy occurs during high-stress public speaking.",
+        "Present Perfect": "Researchers have documented several fascinating instances of heterophemy in broadcast media.",
+        "Present Perfect Continuous": "Neurolinguists have been tracking verbal slips like heterophemy for decades.",
+        "Simple Past": "A sudden bout of heterophemy caused the politician to say the exact opposite of his goal.",
+        "Past Continuous": "The speaker was experiencing mild heterophemy while reading the prepared statement.",
+        "Past Perfect": "The broadcaster had suffered from brief heterophemy before correcting her phrasing on air.",
+        "Past Perfect Continuous": "Scientists had been studying speech anomalies like heterophemy long before modern brain scans.",
+        "Simple Future": "Future studies will examine whether fatigue triggers episodic heterophemy.",
+        "Future Continuous": "Cognitive scientists will be testing subjects for signs of heterophemy during fatigue trials.",
+        "Future Perfect": "By next year, the research team will have cataloged hundreds of heterophemy occurrences.",
+        "Future Perfect Continuous": "Psycholinguists will have been analyzing speech patterns for heterophemy markers throughout the study."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Coadjuvancy",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In diplomatic negotiations and political science, what does 'coadjuvancy' signify?",
+      "options": [
+        "A cooperative alliance or mutual assistance between distinct parties toward a shared goal",
+        "A formal arbitration process mediated by a neutral third-party nation",
+        "The unilateral imposition of economic sanctions to compel treaty compliance",
+        "A temporary truce established to allow humanitarian aid into conflict zones"
+      ],
+      "correct_answer": "A cooperative alliance or mutual assistance between distinct parties toward a shared goal",
+      "accepted_answers": [
+        "A cooperative alliance or mutual assistance between distinct parties toward a shared goal"
+      ],
+      "meaning": "The state or quality of helping mutually; cooperative assistance or allied support in a joint enterprise.",
+      "explanation": "Coadjuvancy denotes a collaborative partnership where multiple entities work together as co-helpers to achieve a common objective in diplomacy or strategy.",
+      "tenses": {
+        "Simple Present": "Coadjuvancy strengthens bilateral ties between nations facing regional security threats.",
+        "Present Continuous": "The allied delegations are fostering closer coadjuvancy during the summit.",
+        "Present Perfect": "The two ministries have established a remarkable level of coadjuvancy over the past year.",
+        "Present Perfect Continuous": "The participating states have been building strategic coadjuvancy since the treaty signing.",
+        "Simple Past": "Historical coadjuvancy ensured victory for the coalition forces during the conflict.",
+        "Past Continuous": "The ambassadors were negotiating terms of coadjuvancy when the envoy arrived.",
+        "Past Perfect": "The nations had formed a strong coadjuvancy before the crisis escalated.",
+        "Past Perfect Continuous": "They had been practicing mutual coadjuvancy long before formal agreements were drafted.",
+        "Simple Future": "Increased trade agreements will foster greater coadjuvancy across the continent.",
+        "Future Continuous": "Diplomats will be discussing economic coadjuvancy throughout the upcoming convention.",
+        "Future Perfect": "By next summit, the coalition will have achieved total military and political coadjuvancy.",
+        "Future Perfect Continuous": "Neighboring states will have been maintaining diplomatic coadjuvancy for over a decade by then."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "lineage",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"lineage\"?",
+      "options": [
+        "ancestry",
+        "territory",
+        "festival",
+        "manuscript"
+      ],
+      "correct_answer": "ancestry",
+      "accepted_answers": [
+        "ancestry"
+      ],
+      "meaning": "A sequence of direct ancestors or a continuous line of descent.",
+      "explanation": "Ancestry directly denotes one's family line or heritage within a societal framework, whereas territory, festival, and manuscript refer to land, celebrations, and writings respectively."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "dividend",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"dividend\"?",
+      "options": [
+        "payout",
+        "deficit",
+        "liability",
+        "overhead"
+      ],
+      "correct_answer": "payout",
+      "accepted_answers": [
+        "payout"
+      ],
+      "meaning": "A sum of money paid regularly by a company to its shareholders out of its profits.",
+      "explanation": "Payout represents a distribution of funds, making it synonymous with dividend. Deficit, liability, and overhead represent financial losses or debts."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "outlay",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"outlay\"?",
+      "options": [
+        "expenditure",
+        "revenue",
+        "windfall",
+        "surplus"
+      ],
+      "correct_answer": "expenditure",
+      "accepted_answers": [
+        "expenditure"
+      ],
+      "meaning": "An amount of money spent on something.",
+      "explanation": "Expenditure is a direct synonym for outlay, denoting financial investment or spending. Revenue, windfall, and surplus relate to incoming funds or excess gains."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "universality",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"universality\"?",
+      "options": [
+        "omnipresence",
+        "particularity",
+        "scarcity",
+        "singularity"
+      ],
+      "correct_answer": "omnipresence",
+      "accepted_answers": [
+        "omnipresence"
+      ],
+      "meaning": "The quality of being universal or existing everywhere at all times.",
+      "explanation": "Omnipresence captures the essence of universal breadth, whereas particularity, scarcity, and singularity focus on specificity, rarity, or distinct uniqueness."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "elocution",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"elocution\"?",
+      "options": [
+        "diction",
+        "silence",
+        "hesitation",
+        "muttering"
+      ],
+      "correct_answer": "diction",
+      "accepted_answers": [
+        "diction"
+      ],
+      "meaning": "The skill of clear and expressive speech, especially of distinct pronunciation and articulation.",
+      "explanation": "Diction shares the focus on clear vocal delivery and pronunciation found in elocution. Silence, hesitation, and muttering represent a lack of articulate speech."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "pronoun-case: relative-pronoun-choice",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The scholar whom presented the paper yesterday, earned global acclaim.\"",
+      "options": [
+        "The scholar",
+        "whom presented",
+        "the paper yesterday,",
+        "earned global acclaim."
+      ],
+      "correct_answer": "whom presented",
+      "accepted_answers": [
+        "whom presented"
+      ],
+      "meaning": "Corrected: The scholar who presented the paper yesterday earned global acclaim.",
+      "explanation": "The pronoun acts as the subject of the verb 'presented', so the nominative case 'who' must be used instead of the objective case 'whom'."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: collective-noun-plural",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The committee are reviewing the proposal,",
+      "options": [
+        "The committee",
+        "are reviewing",
+        "the proposal,",
+        "before reaching a final decision."
+      ],
+      "correct_answer": "are reviewing",
+      "accepted_answers": [
+        "are reviewing"
+      ],
+      "meaning": "Corrected: The committee is reviewing the proposal before reaching a final decision.",
+      "explanation": "When a collective noun acts as a single unit, it takes a singular verb ('is'); although British English sometimes permits plural verbs, American and strict standard grammar treats it as singular here."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "pronoun-case: objective-relative-who",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"To effectively lead the delegation,",
+      "options": [
+        "To effectively lead the delegation,",
+        "choose an experienced envoy",
+        "who the committee",
+        "trusts completely.\""
+      ],
+      "correct_answer": "who the committee",
+      "accepted_answers": [
+        "who the committee"
+      ],
+      "meaning": "Corrected: To effectively lead the delegation, choose an experienced envoy whom the committee trusts completely.",
+      "explanation": "The relative pronoun functions as the direct object of the verb 'trusts' ('the committee trusts whom'), requiring the objective case 'whom' rather than 'who'."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "compound-noun-plural: sister-in-laws",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"During the annual summit,",
+      "options": [
+        "During the annual summit,",
+        "both of my sister-in-laws",
+        "presented remarkable papers",
+        "on cultural anthropology.\""
+      ],
+      "correct_answer": "both of my sister-in-laws",
+      "accepted_answers": [
+        "both of my sister-in-laws"
+      ],
+      "meaning": "Corrected: During the annual summit, both of my sisters-in-law presented remarkable papers on cultural anthropology.",
+      "explanation": "In hyphenated compound nouns, the plural marker must attach to the principal root noun ('sisters'), not to the phrasal suffix ('-in-laws')."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "compound-noun-plural: runner-ups",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The prestigious academic award was shared",
+      "options": [
+        "The prestigious academic award was shared",
+        "by two brilliant runner-ups",
+        "who demonstrated extraordinary",
+        "theoretical mastery.\""
+      ],
+      "correct_answer": "by two brilliant runner-ups",
+      "accepted_answers": [
+        "by two brilliant runner-ups"
+      ],
+      "meaning": "Corrected: The prestigious academic award was shared by two brilliant runners-up who demonstrated extraordinary theoretical mastery.",
+      "explanation": "The plural form of the compound noun 'runner-up' correctly places the plural suffix on the head noun, resulting in 'runners-up' rather than 'runner-ups'."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "precipitation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Any product of the condensation of atmospheric water vapor that falls under gravity from clouds, such as rain, snow, or sleet.\"",
+      "options": [
+        "precipitation",
+        "transpiration",
+        "evaporation",
+        "sublimation"
+      ],
+      "correct_answer": "precipitation",
+      "accepted_answers": [
+        "precipitation"
+      ],
+      "meaning": "Moisture condensed from the atmosphere that falls to the ground.",
+      "explanation": "Precipitation refers specifically to water falling from the sky in various forms, whereas transpiration, evaporation, and sublimation describe other phases of the water cycle."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "bias",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Disproportionate weight in favor of or against an idea or thing, usually in a way that is closed-minded, prejudicial, or unfair.\"",
+      "options": [
+        "bias",
+        "focus",
+        "thesis",
+        "nexus"
+      ],
+      "correct_answer": "bias",
+      "accepted_answers": [
+        "bias"
+      ],
+      "meaning": "A systematic prejudice or leaning toward a particular perspective.",
+      "explanation": "Bias captures the psychological inclination toward or against something; focus, thesis, and nexus lack this connotation of unfair partiality."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "chiaroscuro",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The treatment of light and shade in a drawing or painting, creating a strong contrast to give an illusion of volume.\"",
+      "options": [
+        "chiaroscuro",
+        "collage",
+        "caricature",
+        "canvas"
+      ],
+      "correct_answer": "chiaroscuro",
+      "accepted_answers": [
+        "chiaroscuro"
+      ],
+      "meaning": "The artistic contrast between light and dark in pictorial art.",
+      "explanation": "Chiaroscuro specifically addresses tonal contrasts for dimensional depth, unlike collage, caricature, or canvas."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Oscillation",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The regular back-and-forth movement of a physical body or electrical signal about a central reference point or equilibrium value.\"",
+      "options": [
+        "Oscillation",
+        "Obfuscation",
+        "Obsolescence",
+        "Ostentation"
+      ],
+      "correct_answer": "Oscillation",
+      "accepted_answers": [
+        "Oscillation"
+      ],
+      "meaning": "Movement back and forth at a regular speed.",
+      "explanation": "Oscillation specifically denotes periodic, repetitive variation about a central value, common in physics and wave mechanics. Distractors like obfuscation, obsolescence, and ostentation refer to hiding meaning, becoming outdated, or showing off, respectively."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "neap",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Describing ocean tides that occur just after the first or third quarters of the moon, when there is the least difference between high and low water.\"",
+      "options": [
+        "neap",
+        "noctilucent",
+        "nadir",
+        "nebular"
+      ],
+      "correct_answer": "neap",
+      "accepted_answers": [
+        "neap"
+      ],
+      "meaning": "Refers to tides of minimum range occurring during moon quarters.",
+      "explanation": "Neap describes tides with minimal range. Nadir is a lowest point, noctilucent relates to night-shining clouds, and nebular pertains to cosmic gas clouds."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "follow the letter of the law",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"follow the letter of the law\"",
+      "options": [
+        "To adhere strictly to the exact wording and rules without regard for the intent or spirit",
+        "To write official legal documents and contracts carefully",
+        "To study legal precedents extensively before making an argument",
+        "To ignore regulations whenever they become inconvenient"
+      ],
+      "correct_answer": "To adhere strictly to the exact wording and rules without regard for the intent or spirit",
+      "accepted_answers": [
+        "To adhere strictly to the exact wording and rules without regard for the intent or spirit"
+      ],
+      "meaning": "Strict adherence to the explicit text of a rule or law.",
+      "explanation": "The idiom means obeying laws precisely as written rather than interpreting their underlying purpose. Example: 'The auditor followed the letter of the law, rejecting every minor receipt.'"
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "the tip of the iceberg",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"the tip of the iceberg\"",
+      "options": [
+        "A small, noticeable part of a much larger and more complex problem or situation",
+        "An isolated weather phenomenon occurring exclusively in polar regions",
+        "The most dangerous and destructive element of a sudden storm",
+        "A frozen surface feature that melts entirely during summer months"
+      ],
+      "correct_answer": "A small, noticeable part of a much larger and more complex problem or situation",
+      "accepted_answers": [
+        "A small, noticeable part of a much larger and more complex problem or situation"
+      ],
+      "meaning": "A small visible portion of a vast hidden issue.",
+      "explanation": "This environmental idiom describes a situation where what is seen is merely a fraction of the whole. Example: 'Finding three errors in the report was only the tip of the iceberg.'"
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "clean hands",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"clean hands\"",
+      "options": [
+        "Being entirely innocent of wrongdoing or moral complicity in an offense",
+        "Maintaining strict sanitary protocols during forensic investigations",
+        "Failing to take responsibility for corporate financial transactions",
+        "Stepping down from public office to avoid legal scrutiny"
+      ],
+      "correct_answer": "Being entirely innocent of wrongdoing or moral complicity in an offense",
+      "accepted_answers": [
+        "Being entirely innocent of wrongdoing or moral complicity in an offense"
+      ],
+      "meaning": "Freedom from guilt or responsibility for a crime or misdeed.",
+      "explanation": "In legal and ethical contexts, having clean hands means one's conduct has been uncorrupted. Example: 'The director proved she had clean hands throughout the bribery scandal.'"
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "pass the torch",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"pass the torch\"",
+      "options": [
+        "To hand over responsibility, leadership, or authority to a successor",
+        "To abandon a cultural tradition due to a lack of public interest",
+        "To ignite a competitive rivalry among historical institutions",
+        "To conceal vital information from younger generations"
+      ],
+      "correct_answer": "To hand over responsibility, leadership, or authority to a successor",
+      "accepted_answers": [
+        "To hand over responsibility, leadership, or authority to a successor"
+      ],
+      "meaning": "To transfer duties and leadership to someone new.",
+      "explanation": "Rooted in ancient relay races, this cultural idiom signifies generational or organizational succession. Example: 'The veteran professor decided to pass the torch to a younger scholar.'"
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "ride the wave",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"ride the wave\"",
+      "options": [
+        "To benefit from a period of success, popularity, or favorable natural momentum",
+        "To survive an unexpected oceanic storm using primitive maritime gear",
+        "To measure tidal fluctuations accurately using seismic instruments",
+        "To oppose dominant scientific consensus during an paradigm shift"
+      ],
+      "correct_answer": "To benefit from a period of success, popularity, or favorable natural momentum",
+      "accepted_answers": [
+        "To benefit from a period of success, popularity, or favorable natural momentum"
+      ],
+      "meaning": "To capitalize on a favourable trend or period of good fortune.",
+      "explanation": "Drawing on oceanographic movement, it describes capitalizing on external momentum. Example: 'The renewable energy startup was able to ride the wave of new environmental policies.'"
+    }
+  ]
+}

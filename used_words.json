@@ -309,7 +309,27 @@
     "compunction",
     "inflammation",
     "Drywall",
-    "armistice"
+    "armistice",
+    "peevish",
+    "gargoyle",
+    "venture",
+    "Kinetogenesis",
+    "Jejunostomy",
+    "derogation",
+    "leitmotif",
+    "Namby-pambyism",
+    "Heterophemy",
+    "Coadjuvancy",
+    "lineage",
+    "dividend",
+    "outlay",
+    "universality",
+    "elocution",
+    "precipitation",
+    "bias",
+    "chiaroscuro",
+    "Oscillation",
+    "neap"
   ],
   "used_idioms": [
     "turn the corner",
@@ -346,7 +366,12 @@
     "wear the pants",
     "lay the foundations",
     "reach a verdict",
-    "turn back the clock"
+    "turn back the clock",
+    "follow the letter of the law",
+    "the tip of the iceberg",
+    "clean hands",
+    "pass the torch",
+    "ride the wave"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -383,6 +408,11 @@
     "pronoun-case: relative-pronouns",
     "compound-noun-plural: attorney-at-law",
     "pronoun-case: relative-pronoun-whom",
-    "conditional-past-subjunctive: inverted"
+    "conditional-past-subjunctive: inverted",
+    "pronoun-case: relative-pronoun-choice",
+    "subject-verb-agreement: collective-noun-plural",
+    "pronoun-case: objective-relative-who",
+    "compound-noun-plural: sister-in-laws",
+    "compound-noun-plural: runner-ups"
   ]
 }
