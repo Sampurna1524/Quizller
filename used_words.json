@@ -329,7 +329,27 @@
     "bias",
     "chiaroscuro",
     "Oscillation",
-    "neap"
+    "neap",
+    "Biolysis",
+    "Censorship",
+    "Interdiction",
+    "Atavism",
+    "Thanatopsis",
+    "Locution",
+    "Machiavellianism",
+    "Fatuous",
+    "Pastiche",
+    "enthymeme",
+    "Foment",
+    "Haughty",
+    "Dour",
+    "Joviality",
+    "Ablation",
+    "Serum",
+    "Dynasty",
+    "Obsession",
+    "Circumlocution",
+    "Deconstruction"
   ],
   "used_idioms": [
     "turn the corner",
@@ -371,7 +391,12 @@
     "the tip of the iceberg",
     "clean hands",
     "pass the torch",
-    "ride the wave"
+    "ride the wave",
+    "bottom line",
+    "save face",
+    "sweep under the rug",
+    "a taste of your own medicine",
+    "an iron fist in a velvet glove"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -413,6 +438,11 @@
     "subject-verb-agreement: collective-noun-plural",
     "pronoun-case: objective-relative-who",
     "compound-noun-plural: sister-in-laws",
-    "compound-noun-plural: runner-ups"
+    "compound-noun-plural: runner-ups",
+    "modifier: parallel-structure",
+    "pronoun-case: relative-pronoun-objective",
+    "subject-verb agreement: collective-noun",
+    "pronoun-case: relative-who",
+    "compound-pluralization: brother-in-law"
   ]
 }
