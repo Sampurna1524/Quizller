@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-24",
+  "title": "Daily 30-Question English Challenge — 2026-12-24",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Embargo",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following terms refers to an official ban on trade or other commercial activity with a particular country?",
+      "options": [
+        "Embargo",
+        "Edict",
+        "Entente",
+        "Enclave"
+      ],
+      "correct_answer": "Embargo",
+      "accepted_answers": [
+        "Embargo"
+      ],
+      "meaning": "An official ban on trade or commercial activity with a specific country.",
+      "explanation": "An embargo is a powerful diplomatic and economic tool used by governments to isolate or pressure another nation.",
+      "tenses": {
+        "Simple Present": "The government imposes an embargo on luxury goods.",
+        "Present Continuous": "The administration is currently enforcing an embargo on several key imports.",
+        "Present Perfect": "The coalition has maintained a strict embargo for over a year.",
+        "Present Perfect Continuous": "Economists have been debating the effectiveness of the embargo for months.",
+        "Simple Past": "Last year, the senate passed an embargo on oil exports.",
+        "Past Continuous": "Officials were discussing the proposed embargo when the crisis erupted.",
+        "Past Perfect": "They had established a trade embargo before peace talks began.",
+        "Past Perfect Continuous": "The nation had been enduring a heavy embargo for decades prior to the reform.",
+        "Simple Future": "The council will vote on a new embargo tomorrow.",
+        "Future Continuous": "Next week, regulators will be monitoring compliance with the shipping embargo.",
+        "Future Perfect": "By next month, the alliance will have lifted the embargo.",
+        "Future Perfect Continuous": "By the end of the year, authorities will have been enforcing the embargo for five years."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Kiln",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What is the term for a furnace or oven for burning, baking, or drying things, especially one for firing ceramics or bricks?",
+      "options": [
+        "Kiln",
+        "Forge",
+        "Lathe",
+        "Crucible"
+      ],
+      "correct_answer": "Kiln",
+      "accepted_answers": [
+        "Kiln"
+      ],
+      "meaning": "A high-temperature oven used for hardening, drying, or burning materials like clay and ceramics.",
+      "explanation": "A kiln reaches extreme temperatures necessary to transform raw clay into durable ceramic ware.",
+      "tenses": {
+        "Simple Present": "The artist fires pottery in the electric kiln.",
+        "Present Continuous": "The potter is loading the kiln with fresh clay sculptures.",
+        "Present Perfect": "The studio has upgraded its primary kiln for better heat control.",
+        "Present Perfect Continuous": "The craftsman has been running the kiln all night.",
+        "Simple Past": "The ceramic piece cracked when the kiln cooled too quickly.",
+        "Past Continuous": "The artisan was checking the kiln temperature during the firing process.",
+        "Past Perfect": "They had fired the tiles before the power outage occurred.",
+        "Past Perfect Continuous": "The workshop had been heating the kiln for hours before the clay was ready.",
+        "Simple Future": "The technician will repair the broken kiln tomorrow morning.",
+        "Future Continuous": "At noon, the apprentice will be monitoring the kiln's internal temperature.",
+        "Future Perfect": "By tomorrow, the potter will have emptied the cooled kiln.",
+        "Future Perfect Continuous": "By next week, the studio will have been operating the new kiln continuously for a month."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Mediate",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the word 'mediate' in a diplomatic context?",
+      "options": [
+        "To intervene in a dispute in order to bring about an agreement",
+        "To forcefully impose unilateral terms on opposing factions",
+        "To withdraw completely from an international negotiation",
+        "To escalate hostilities between sovereign nations"
+      ],
+      "correct_answer": "To intervene in a dispute in order to bring about an agreement",
+      "accepted_answers": [
+        "To intervene in a dispute in order to bring about an agreement"
+      ],
+      "meaning": "To intervene between conflicting parties to bring about a reconciliation or settlement.",
+      "explanation": "To mediate involves acting as a peacemaker or go-between to help two disagreeing parties reach a compromise.",
+      "tenses": {
+        "Simple Present": "Neutral diplomats mediate discussions between the warring factions.",
+        "Present Continuous": "The ambassador is currently attempting to mediate the territorial dispute.",
+        "Present Perfect": "They have successfully mediated several complex international treaties.",
+        "Present Perfect Continuous": "Senior officials have been trying to mediate the conflict for weeks.",
+        "Simple Past": "A neutral third party mediated the peace talks last winter.",
+        "Past Continuous": "While tensions rose, the delegates were trying to mediate a ceasefire.",
+        "Past Perfect": "She had mediated the boundary dispute before hostilities broke out.",
+        "Past Perfect Continuous": "The envoys had been working to mediate the crisis for days before a breakthrough occurred.",
+        "Simple Future": "The committee will mediate the upcoming labor negotiations.",
+        "Future Continuous": "Next week, the special envoy will be mediating talks between the two states.",
+        "Future Perfect": "By tomorrow evening, experts will have mediated a temporary truce.",
+        "Future Perfect Continuous": "By the end of the summit, they will have been trying to mediate the dispute for over a month."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Fluorescence",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What scientific term describes the emission of light by a substance that has absorbed light or other electromagnetic radiation of a different wavelength?",
+      "options": [
+        "Fluorescence",
+        "Refraction",
+        "Diffraction",
+        "Polarization"
+      ],
+      "correct_answer": "Fluorescence",
+      "accepted_answers": [
+        "Fluorescence"
+      ],
+      "meaning": "The emission of visible light by a substance when exposed to external radiation such as ultraviolet light.",
+      "explanation": "Fluorescence occurs almost immediately upon absorption of energy and ceases as soon as the exciting radiation source is removed.",
+      "tenses": {
+        "Simple Present": "Mineral fluorescence aids geologists in identifying rare rock compositions.",
+        "Present Continuous": "The researcher is observing the fluorescence of the marine specimen under UV light.",
+        "Present Perfect": "Scientists have utilized fluorescence in advanced biomedical imaging techniques.",
+        "Present Perfect Continuous": "Biologists have been analyzing cellular fluorescence to track protein movement.",
+        "Simple Past": "The chemical solution displayed bright fluorescence when the lamp turned on.",
+        "Past Continuous": "The spectrometer was measuring the fluorescence decay rate during the experiment.",
+        "Past Perfect": "The sample had lost its fluorescence before the secondary test began.",
+        "Past Perfect Continuous": "The laboratory had been studying mineral fluorescence for several weeks.",
+        "Simple Future": "The upcoming test will measure the fluorescence intensity accurately.",
+        "Future Continuous": "Tomorrow, the physicist will be testing fluorescence spectra in the darkroom.",
+        "Future Perfect": "By next week, the team will have mapped the fluorescence markers.",
+        "Future Perfect Continuous": "By the project's end, researchers will have been tracking fluorescence changes for a full year."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Concordat",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which historical term denotes an official treaty or agreement, especially one between the Pope and a government concerning the affairs of the Catholic Church?",
+      "options": [
+        "Concordat",
+        "Proclamation",
+        "Armistice",
+        "Ordinance"
+      ],
+      "correct_answer": "Concordat",
+      "accepted_answers": [
+        "Concordat"
+      ],
+      "meaning": "A formal pact or agreement, particularly between the Vatican and a secular state.",
+      "explanation": "A concordat defines the legal status and privileges of the Roman Catholic Church within a particular nation.",
+      "tenses": {
+        "Simple Present": "A concordat regulates church-state relations in several European nations.",
+        "Present Continuous": "Diplomats are currently negotiating a new concordat with the Vatican.",
+        "Present Perfect": "The government has signed a concordat to protect religious freedoms.",
+        "Present Perfect Continuous": "Historians have been examining the impact of the medieval concordat for decades.",
+        "Simple Past": "The monarch signed a historic concordat with the papacy in 1801.",
+        "Past Continuous": "Envoys were drafting the concordat while negotiations reached a delicate phase.",
+        "Past Perfect": "The nation had established a formal concordat before the revolution broke out.",
+        "Past Perfect Continuous": "The two sides had been debating the terms of the concordat for months prior to ratification.",
+        "Simple Future": "The parliament will ratify the concordat during the upcoming session.",
+        "Future Continuous": "Legal experts will be reviewing the concordat clauses throughout next week.",
+        "Future Perfect": "By next month, both parties will have officially endorsed the concordat.",
+        "Future Perfect Continuous": "By the end of the year, the committee will have been implementing the concordat provisions for six months."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "trope",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the term 'trope' in the context of communication and rhetoric?",
+      "options": [
+        "A figurative or metaphorical use of a word or expression",
+        "A loud, disruptive public argument or verbal attack",
+        "A formal written apology and retraction of statements",
+        "A temporary pause in a formal political debate"
+      ],
+      "correct_answer": "A figurative or metaphorical use of a word or expression",
+      "accepted_answers": [
+        "A figurative or metaphorical use of a word or expression"
+      ],
+      "meaning": "A figurative or metaphorical use of a word, phrase, or recurring thematic motif in art, literature, or rhetoric.",
+      "explanation": "A trope involves shifting a word from its literal meaning to a figurative one, or utilizing a familiar recurring motif. Option A accurately describes this rhetorical concept.",
+      "tenses": {
+        "Simple Present": "The author frequently employs the trope of the reluctant hero in her novels.",
+        "Present Continuous": "The speaker is analyzing a common rhetorical trope used in political ads.",
+        "Present Perfect": "Critics have debated this literary trope for decades.",
+        "Present Perfect Continuous": "The professor has been discussing the evolution of this dramatic trope all semester.",
+        "Simple Past": "The essay examined how the writer subverted an old narrative trope.",
+        "Past Continuous": "They were debating the significance of that particular trope when the seminar ended.",
+        "Past Perfect": "She had already identified several recurring tropes before writing her review.",
+        "Past Perfect Continuous": "The students had been exploring various visual tropes for hours.",
+        "Simple Future": "The next lecture will explore the use of stylistic tropes in poetry.",
+        "Future Continuous": "Researchers will be examining similar cultural tropes during the upcoming symposium.",
+        "Future Perfect": "By next week, the class will have covered every major rhetorical trope.",
+        "Future Perfect Continuous": "By the end of the project, they will have been analyzing narrative tropes for a full year."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "dialectectic",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What does the philosophical term 'dialectectic' primarily refer to?",
+      "options": [
+        "The art of investigating or discussing the truth of opinions through reasoned argument",
+        "A strict, unyielding adherence to dogmatic rules and absolute laws",
+        "The systematic denial of all objective reality and moral principles",
+        "An emotional appeal designed to persuade listeners without logical backing"
+      ],
+      "correct_answer": "The art of investigating or discussing the truth of opinions through reasoned argument",
+      "accepted_answers": [
+        "The art of investigating or discussing the truth of opinions through reasoned argument"
+      ],
+      "meaning": "A discourse between two or more people holding different points of view about a subject, aiming to establish the truth through reasoned argumentation.",
+      "explanation": "Dialectic is fundamentally about dialogue, logical debate, and the reconciliation of opposing ideas to uncover deeper truths.",
+      "tenses": {
+        "Simple Present": "He engages in a complex dialectic between freedom and responsibility.",
+        "Present Continuous": "The philosopher is exploring the dialectic of appearance and reality.",
+        "Present Perfect": "Scholars have long debated the Hegelian dialectic in modern politics.",
+        "Present Perfect Continuous": "She has been analyzing this philosophical dialectic throughout her doctoral research.",
+        "Simple Past": "The ancient Greeks practiced dialectic in public squares.",
+        "Past Continuous": "They were discussing the Socratic dialectic when the bell rang.",
+        "Past Perfect": "He had mastered the classical dialectic before writing his thesis.",
+        "Past Perfect Continuous": "The researchers had been examining the dialectic between theory and practice for months.",
+        "Simple Future": "Next semester's course will introduce students to Marxist dialectic.",
+        "Future Continuous": "The seminar will be investigating various forms of philosophical dialectic.",
+        "Future Perfect": "By graduation, they will have unpacked the entire dialectical tradition.",
+        "Future Perfect Continuous": "By next year, the academic group will have been studying this dialectic for three consecutive terms."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "stipulation",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In legal and ethical contexts, what is a 'stipulation'?",
+      "options": [
+        "A condition or requirement that is specified as a legal or binding part of an agreement",
+        "A sudden, unforeseen reversal of regulatory policy by a governing body",
+        "An informal suggestion that carries no legal weight or enforcement mechanism",
+        "A financial penalty assessed for breaching a professional code of conduct"
+      ],
+      "correct_answer": "A condition or requirement that is specified as a legal or binding part of an agreement",
+      "accepted_answers": [
+        "A condition or requirement that is specified as a legal or binding part of an agreement"
+      ],
+      "meaning": "A demand or condition of an agreement; a requirement specified beforehand.",
+      "explanation": "A stipulation is a formal prerequisite or clause within a contract or negotiation that must be met by the involved parties.",
+      "tenses": {
+        "Simple Present": "The contract contains a strict stipulation regarding delivery timelines.",
+        "Present Continuous": "The attorneys are negotiating a crucial stipulation in the settlement.",
+        "Present Perfect": "Both parties have accepted every stipulation outlined in the document.",
+        "Present Perfect Continuous": "The legal team has been reviewing the contract stipulation for hours.",
+        "Simple Past": "The judge added an unexpected stipulation to the probation terms.",
+        "Past Continuous": "They were discussing a minor stipulation when the meeting adjourned.",
+        "Past Perfect": "She had fulfilled every stipulation before submitting her application.",
+        "Past Perfect Continuous": "The negotiators had been debating that specific stipulation all night.",
+        "Simple Future": "The revised agreement will include a new stipulation on data privacy.",
+        "Future Continuous": "The board will be evaluating each stipulation during tomorrow's session.",
+        "Future Perfect": "By Friday, the partners will have finalized every stipulation.",
+        "Future Perfect Continuous": "By next month, the committee will have been reviewing these stipulations for a quarter."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "bellicose",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which of the following best describes someone or something that is 'bellicose'?",
+      "options": [
+        "Demonstrating aggression, hostility, and a readiness to fight or go to war",
+        "Extremely timid, fearful, and hesitant to voice any controversial opinion",
+        "Displaying deep remorse and sorrow for past mistakes and wrongdoings",
+        "Overly cheerful, lively, and enthusiastic in social interactions"
+      ],
+      "correct_answer": "Demonstrating aggression, hostility, and a readiness to fight or go to war",
+      "accepted_answers": [
+        "Demonstrating aggression, hostility, and a readiness to fight or go to war"
+      ],
+      "meaning": "Demonstrating aggression and willingness to fight; warlike.",
+      "explanation": "A bellicose attitude or nation is eager to engage in conflict or warfare. Option A accurately captures this combative character trait.",
+      "tenses": {
+        "Simple Present": "The politician adopts a bellicose rhetoric during election campaigns.",
+        "Present Continuous": "Foreign diplomats are responding to the leader's bellicose statements.",
+        "Present Perfect": "Their bellicose posture has alarmed neighboring countries.",
+        "Present Perfect Continuous": "The media has been highlighting the regime's bellicose actions all week.",
+        "Simple Past": "The dictator delivered a notoriously bellicose speech to the assembly.",
+        "Past Continuous": "Military analysts were monitoring the bellicose maneuvers closely.",
+        "Past Perfect": "The general had maintained a bellicose stance throughout the crisis.",
+        "Past Perfect Continuous": "The two nations had been exchanging bellicose threats for months before the talks.",
+        "Simple Future": "Observers fear the new policies will foster bellicose reactions.",
+        "Future Continuous": "Analysts will be watching for any further bellicose escalations.",
+        "Future Perfect": "By tomorrow, the council will have addressed the bellicose rhetoric.",
+        "Future Perfect Continuous": "By next month, the diplomats will have been managing these bellicose tensions for half a year."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Bruxism",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the psychological and physiological term 'bruxism' refer to?",
+      "options": [
+        "An involuntary habit of grinding or clenching the teeth, often related to stress",
+        "A sudden, irrational fear of open spaces and public crowds",
+        "The psychological phenomenon of recalling false autobiographical memories",
+        "An acute state of sensory overload resulting from cognitive fatigue"
+      ],
+      "correct_answer": "An involuntary habit of grinding or clenching the teeth, often related to stress",
+      "accepted_answers": [
+        "An involuntary habit of grinding or clenching the teeth, often related to stress"
+      ],
+      "meaning": "The involuntary paroxysmal or habitual grinding, clenching, or gnashing of teeth, typically occurring during sleep or under psychological stress.",
+      "explanation": "Bruxism is a medical and psychological term describing tooth grinding driven by anxiety, stress, or sleep disorders.",
+      "tenses": {
+        "Simple Present": "Severe stress often triggers bruxism during sleep.",
+        "Present Continuous": "The patient is experiencing bruxism due to elevated workplace anxiety.",
+        "Present Perfect": "Dentists have diagnosed her bruxism through distinct wear patterns on her molars.",
+        "Present Perfect Continuous": "He has been suffering from nighttime bruxism for several months.",
+        "Simple Past": "Her severe bruxism caused significant dental damage last year.",
+        "Past Continuous": "While studying for board exams, she was unconsciously exhibiting bruxism.",
+        "Past Perfect": "The therapist noted that the client had developed bruxism before starting treatment.",
+        "Past Perfect Continuous": "Prior to the intervention, he had been struggling with chronic bruxism for years.",
+        "Simple Future": "A custom mouthguard will prevent further bruxism.",
+        "Future Continuous": "The specialist will be monitoring his bruxism patterns overnight.",
+        "Future Perfect": "By next month, the dental appliance will have protected his teeth from bruxism.",
+        "Future Perfect Continuous": "By the time therapy concludes, she will have been managing her bruxism for a full year."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "jobbing",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"jobbing\"?",
+      "options": [
+        "contract",
+        "temporary",
+        "permanent",
+        "salaried"
+      ],
+      "correct_answer": "temporary",
+      "accepted_answers": [
+        "temporary"
+      ],
+      "meaning": "Working on a casual, freelance, or short-term basis rather than holding a fixed full-time post.",
+      "explanation": "Temporary directly mirrors the sporadic, short-term nature of jobbing work, whereas permanent, salaried, and contract refer to longer-term or formalized employment setups."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "aseptic",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"aseptic\"?",
+      "options": [
+        "sterile",
+        "infected",
+        "contaminated",
+        "toxic"
+      ],
+      "correct_answer": "sterile",
+      "accepted_answers": [
+        "sterile"
+      ],
+      "meaning": "Free from contamination caused by harmful bacteria, viruses, or other microorganisms.",
+      "explanation": "Sterile is the direct medical synonym for aseptic, meaning completely disinfected. Infected, contaminated, and toxic represent opposite or non-synonymous conditions."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "lintel",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"lintel\"?",
+      "options": [
+        "header",
+        "foundation",
+        "column",
+        "rafter"
+      ],
+      "correct_answer": "header",
+      "accepted_answers": [
+        "header"
+      ],
+      "meaning": "A horizontal support of timber, stone, concrete, or steel across the top of a door or window opening.",
+      "explanation": "In architectural framing, a header functions as a lintel to bear loads above an opening. Foundation, column, and rafter represent entirely different structural components."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "morbidity",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"morbidity\"?",
+      "options": [
+        "illness",
+        "recovery",
+        "mortality",
+        "vitality"
+      ],
+      "correct_answer": "illness",
+      "accepted_answers": [
+        "illness"
+      ],
+      "meaning": "The condition of being diseased or the rate of disease in a population.",
+      "explanation": "Illness captures the core medical meaning of morbidity. Mortality relates specifically to death rates, while recovery and vitality denote health and wellness."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "jubilant",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"jubilant\"?",
+      "options": [
+        "ecstatic",
+        "mournful",
+        "stoic",
+        "indifferent"
+      ],
+      "correct_answer": "ecstatic",
+      "accepted_answers": [
+        "ecstatic"
+      ],
+      "meaning": "Feeling or expressing great happiness and triumph.",
+      "explanation": "\"Ecstatic\" shares the exact superlative sense of overwhelming joy that \"jubilant\" conveys, whereas mournful, stoic, and indifferent represent contrasting emotional states."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "verb-tense-consistency: narrative-shift",
+      "part_of_speech": "Grammar • Verb Tense",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"When the committee arrived at the facility, / they discover that the main power grid / had failed completely during the fierce storm / that swept across the eastern valley.\"",
+      "options": [
+        "When the committee arrived at the facility, ",
+        "they discover that the main power grid ",
+        "had failed completely during the fierce storm ",
+        "that swept across the eastern valley."
+      ],
+      "correct_answer": "they discover that the main power grid ",
+      "accepted_answers": [
+        "they discover that the main power grid "
+      ],
+      "meaning": "Corrected: When the committee arrived at the facility, they discovered that the main power grid had failed completely during the fierce storm that swept across the eastern valley.",
+      "explanation": "The narrative is set in the past ('arrived', 'had failed', 'swept'), so the present-tense verb 'discover' must be changed to the past tense 'discovered' to maintain tense consistency."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "prepositional-collocation: aim-at",
+      "part_of_speech": "Grammar • Prepositions",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The newly appointed director aimed towards / modernizing the regional laboratories / before the annual audit / scheduled for next month.\"",
+      "options": [
+        "The newly appointed director aimed towards ",
+        "modernizing the regional laboratories ",
+        "before the annual audit ",
+        "scheduled for next month."
+      ],
+      "correct_answer": "The newly appointed director aimed towards ",
+      "accepted_answers": [
+        "The newly appointed director aimed towards "
+      ],
+      "meaning": "Corrected: The newly appointed director aimed at modernizing the regional laboratories before the annual audit scheduled for next month.",
+      "explanation": "The correct idiomatic prepositional collocation is 'aimed at' (or 'aimed to'), not 'aimed towards'. The other segments are grammatically sound."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "pronoun-case: relative-pronoun-subject",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The senior analyst whom presented the quarterly figures / received high praise from the board members / for her exceptionally thorough / and insightful financial report.\"",
+      "options": [
+        "The senior analyst whom presented the quarterly figures ",
+        "received high praise from the board members ",
+        "for her exceptionally thorough ",
+        "and insightful financial report."
+      ],
+      "correct_answer": "The senior analyst whom presented the quarterly figures ",
+      "accepted_answers": [
+        "The senior analyst whom presented the quarterly figures "
+      ],
+      "meaning": "Corrected: The senior analyst who presented the quarterly figures received high praise from the board members for her exceptionally thorough and insightful financial report.",
+      "explanation": "Because the pronoun is the subject of the subordinate verb 'presented', the subjective relative pronoun 'who' must be used instead of the objective 'whom'."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "pronoun-case: relative-pronoun-object",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The experienced technician who the manager consulted / regarding the equipment malfunction / provided a detailed diagnostic report / within a few hours.\"",
+      "options": [
+        "The experienced technician who the manager consulted ",
+        "regarding the equipment malfunction ",
+        "provided a detailed diagnostic report ",
+        "within a few hours."
+      ],
+      "correct_answer": "The experienced technician who the manager consulted ",
+      "accepted_answers": [
+        "The experienced technician who the manager consulted "
+      ],
+      "meaning": "Corrected: The experienced technician whom the manager consulted regarding the equipment malfunction provided a detailed diagnostic report within a few hours.",
+      "explanation": "The pronoun acts as the direct object of the verb 'consulted' ('the manager consulted [whom]'), so the objective case 'whom' is required rather than 'who'."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: intervening-phrase",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"A comprehensive survey of all regional branches / along with several independent audits / reveal significant inconsistencies / in inventory tracking procedures.\"",
+      "options": [
+        "A comprehensive survey of all regional branches ",
+        "along with several independent audits ",
+        "reveal significant inconsistencies ",
+        "in inventory tracking procedures."
+      ],
+      "correct_answer": "reveal significant inconsistencies ",
+      "accepted_answers": [
+        "reveal significant inconsistencies "
+      ],
+      "meaning": "Corrected: A comprehensive survey of all regional branches along with several independent audits reveals significant inconsistencies in inventory tracking procedures.",
+      "explanation": "The true grammatical subject is the singular noun 'survey'. Phrases introduced by 'along with' do not compound the subject, so the singular verb 'reveals' is required instead of 'reveal'."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Octave",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A verse form consisting of eight lines, or a musical interval spanning eight notes.\"",
+      "options": [
+        "Ode",
+        "Octave",
+        "Oratorio",
+        "Opus"
+      ],
+      "correct_answer": "Octave",
+      "accepted_answers": [
+        "Octave"
+      ],
+      "meaning": "A poem or stanza of eight lines; an eight-line poetic stanza.",
+      "explanation": "An 'octave' specifically denotes an eight-line structure in poetry or an eight-note span in music, whereas 'ode' is a lyric poem, 'oratorio' is a large-scale musical work, and 'opus' simply means a musical composition."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "Veto",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A constitutional right to reject a decision or proposal made by a law-making body.\"",
+      "options": [
+        "Verdict",
+        "Veto",
+        "Volume",
+        "Validation"
+      ],
+      "correct_answer": "Veto",
+      "accepted_answers": [
+        "Veto"
+      ],
+      "meaning": "A constitutional right to reject a decision, bill, or proposal.",
+      "explanation": "A 'veto' is the power held by an authority to disallow an action or legislative bill. A verdict is a legal judgment, and validation refers to confirming validity."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Despondent",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"In low spirits from loss of hope or courage.\"",
+      "options": [
+        "Docile",
+        "Dapper",
+        "Despondent",
+        "Devious"
+      ],
+      "correct_answer": "Despondent",
+      "accepted_answers": [
+        "Despondent"
+      ],
+      "meaning": "In low spirits from loss of hope or courage; profoundly gloomy.",
+      "explanation": "'Despondent' captures deep discouragement and hopelessness. 'Docile' means submissive, 'dapper' means neat and stylish, and 'devious' denotes dishonesty or indirectness."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "totalitarianism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A system of government that is centralized and dictatorial and requires complete subservience to the state.\"",
+      "options": [
+        "totalitarianism",
+        "traditionalism",
+        "tribalism",
+        "toleration"
+      ],
+      "correct_answer": "totalitarianism",
+      "accepted_answers": [
+        "totalitarianism"
+      ],
+      "meaning": "A political system where the state holds total authority over the society and seeks to control all aspects of public and private life.",
+      "explanation": "\"Totalitarianism\" precisely captures the absolute state control described, while traditionalism, tribalism, and toleration refer to completely different social or political phenomena."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Thanatophobia",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"An extreme or irrational fear of death or dying.\"",
+      "options": [
+        "Taphephobia",
+        "Thanatophobia",
+        "Theophobia",
+        "Tomophobia"
+      ],
+      "correct_answer": "Thanatophobia",
+      "accepted_answers": [
+        "Thanatophobia"
+      ],
+      "meaning": "An abnormal or morbid fear of death.",
+      "explanation": "'Thanatophobia' derives from Greek *thanatos* (death) and *phobos* (fear). Taphephobia is the fear of being buried alive, theophobia is the fear of gods or religion, and tomophobia is the fear of surgical operations."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "put the cart before the horse",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"put the cart before the horse\"",
+      "options": [
+        "To reverse the logical order of doing things or act prematurely",
+        "To transport heavy agricultural cargo using livestock",
+        "To prioritize urgent tasks over mundane responsibilities",
+        "To slow down progress by resisting necessary innovations"
+      ],
+      "correct_answer": "To reverse the logical order of doing things or act prematurely",
+      "accepted_answers": [
+        "To reverse the logical order of doing things or act prematurely"
+      ],
+      "meaning": "To do things in the wrong order or tackle a task backwards.",
+      "explanation": "Putting a cart before a horse makes movement impossible, symbolizing a reversed, illogical sequence of actions in planning or reasoning."
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "see the forest for the trees",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"see the forest for the trees\"",
+      "options": [
+        "To comprehend the overall situation rather than getting lost in minor details",
+        "To study forestry and botany as an academic discipline",
+        "To inspect every individual component of a complex machine",
+        "To wander aimlessly through dense wilderness without guidance"
+      ],
+      "correct_answer": "To comprehend the overall situation rather than getting lost in minor details",
+      "accepted_answers": [
+        "To comprehend the overall situation rather than getting lost in minor details"
+      ],
+      "meaning": "To understand the big picture instead of focusing exclusively on small, insignificant specifics.",
+      "explanation": "Often used in the negative ('can't see the forest for the trees'), it describes someone whose psychological focus is bogged down by petty minutiae."
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "build a better mousetrap",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"build a better mousetrap\"",
+      "options": [
+        "To create a significantly improved device or method to solve a common problem more effectively",
+        "To construct intricate mechanical traps for pest eradication in architecture",
+        "To design overly complicated prototypes that fail in practical application",
+        "To renovate old workshop tools using traditional craftsmanship techniques"
+      ],
+      "correct_answer": "To create a significantly improved device or method to solve a common problem more effectively",
+      "accepted_answers": [
+        "To create a significantly improved device or method to solve a common problem more effectively"
+      ],
+      "meaning": "To invent a superior product or method for achieving a standard objective.",
+      "explanation": "Rooted in technological innovation and craft, it represents the pursuit of superior technical solutions to everyday challenges."
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "kill the goose that lays the golden eggs",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"kill the goose that lays the golden eggs\"",
+      "options": [
+        "To destroy a profitable source of wealth or advantage out of greed or impatience",
+        "To eliminate agricultural livestock due to regulatory compliance failures",
+        "To sacrifice long-term financial investments for immediate liquidity",
+        "To undermine business competitors through aggressive trade restrictions"
+      ],
+      "correct_answer": "To destroy a profitable source of wealth or advantage out of greed or impatience",
+      "accepted_answers": [
+        "To destroy a profitable source of wealth or advantage out of greed or impatience"
+      ],
+      "meaning": "To ruin a valuable asset for quick, short-term gain.",
+      "explanation": "This strategic economic idiom warns against short-sighted actions that permanently impair a thriving enterprise or income stream."
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "measure twice, cut once",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"measure twice, cut once\"",
+      "options": [
+        "To exercise careful forethought and rigorous verification before taking irreversible steps",
+        "To calculate mathematical probabilities multiple times in abstract logic puzzles",
+        "To duplicate manufacturing processes to ensure uniform product standards",
+        "To evaluate philosophical arguments through empirical deduction and induction"
+      ],
+      "correct_answer": "To exercise careful forethought and rigorous verification before taking irreversible steps",
+      "accepted_answers": [
+        "To exercise careful forethought and rigorous verification before taking irreversible steps"
+      ],
+      "meaning": "To plan meticulously and verify conditions before making a permanent decision.",
+      "explanation": "Drawing from practical craftsmanship, this principle underscores the necessity of deliberate intellectual precaution in complex reasoning tasks."
+    }
+  ]
+}

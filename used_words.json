@@ -349,7 +349,27 @@
     "Dynasty",
     "Obsession",
     "Circumlocution",
-    "Deconstruction"
+    "Deconstruction",
+    "Embargo",
+    "Kiln",
+    "Mediate",
+    "Fluorescence",
+    "Concordat",
+    "trope",
+    "dialectectic",
+    "stipulation",
+    "bellicose",
+    "Bruxism",
+    "jobbing",
+    "aseptic",
+    "lintel",
+    "morbidity",
+    "jubilant",
+    "Octave",
+    "Veto",
+    "Despondent",
+    "totalitarianism",
+    "Thanatophobia"
   ],
   "used_idioms": [
     "turn the corner",
@@ -396,7 +416,12 @@
     "save face",
     "sweep under the rug",
     "a taste of your own medicine",
-    "an iron fist in a velvet glove"
+    "an iron fist in a velvet glove",
+    "put the cart before the horse",
+    "see the forest for the trees",
+    "build a better mousetrap",
+    "kill the goose that lays the golden eggs",
+    "measure twice, cut once"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -443,6 +468,11 @@
     "pronoun-case: relative-pronoun-objective",
     "subject-verb agreement: collective-noun",
     "pronoun-case: relative-who",
-    "compound-pluralization: brother-in-law"
+    "compound-pluralization: brother-in-law",
+    "verb-tense-consistency: narrative-shift",
+    "prepositional-collocation: aim-at",
+    "pronoun-case: relative-pronoun-subject",
+    "pronoun-case: relative-pronoun-object",
+    "subject-verb-agreement: intervening-phrase"
   ]
 }
