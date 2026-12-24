@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-25",
+  "title": "Daily 30-Question English Challenge — 2026-12-25",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Foreshadowing",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which literary term describes a writer's technique of giving subtle hints or clues about events that will happen later in the narrative?",
+      "options": [
+        "Foreshadowing",
+        "Flashback",
+        "Personification",
+        "Hyperbole"
+      ],
+      "correct_answer": "Foreshadowing",
+      "accepted_answers": [
+        "Foreshadowing"
+      ],
+      "meaning": "A warning or indication of a future event in a literary work.",
+      "explanation": "Foreshadowing is used by authors to build suspense and prepare the reader for upcoming developments.",
+      "tenses": {
+        "Simple Present": "Foreshadowing creates subtle suspense throughout the opening chapters.",
+        "Present Continuous": "The author is employing foreshadowing to hint at the tragedy.",
+        "Present Perfect": "Critics have praised how foreshadowing frames the main conflict.",
+        "Present Perfect Continuous": "The writer has been utilizing clever foreshadowing since page one.",
+        "Simple Past": "The director used clever foreshadowing in the very first scene.",
+        "Past Continuous": "The novelist was incorporating subtle foreshadowing while drafting the plot.",
+        "Past Perfect": "The script had included heavy foreshadowing before the twist occurred.",
+        "Past Perfect Continuous": "The critics had been discussing the foreshadowing for weeks.",
+        "Simple Future": "This chapter will feature subtle foreshadowing of the final battle.",
+        "Future Continuous": "The instructor will be analyzing the foreshadowing during tomorrow's lecture.",
+        "Future Perfect": "By next week, the class will have examined all the foreshadowing.",
+        "Future Perfect Continuous": "By graduation, she will have been studying narrative foreshadowing for four years."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Teleology",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What philosophical concept refers to the explanation of phenomena in terms of the purpose they serve rather than of the cause by which they arise?",
+      "options": [
+        "Teleology",
+        "Epistemology",
+        "Ontology",
+        "Empiricism"
+      ],
+      "correct_answer": "Teleology",
+      "accepted_answers": [
+        "Teleology"
+      ],
+      "meaning": "The philosophical doctrine that design and purpose are present in nature.",
+      "explanation": "Teleology evaluates objects and events in light of their ultimate design, goal, or final purpose.",
+      "tenses": {
+        "Simple Present": "Teleology explains natural systems through intrinsic purpose.",
+        "Present Continuous": "The professor is debating teleology in contemporary philosophy.",
+        "Present Perfect": "Scholars have reexamined teleology in light of modern science.",
+        "Present Perfect Continuous": "Philosophers have been questioning teleology for several centuries.",
+        "Simple Past": "Aristotle championed teleology in his biological writings.",
+        "Past Continuous": "The students were exploring teleology during the seminar.",
+        "Past Perfect": "The thinker had rejected teleology before writing his final thesis.",
+        "Past Perfect Continuous": "The faculty had been debating teleology prior to the conference.",
+        "Simple Future": "The upcoming essay will address teleology in ancient thought.",
+        "Future Continuous": "The seminar will be discussing teleology next Tuesday.",
+        "Future Perfect": "By the end of the term, we will have covered teleology thoroughly.",
+        "Future Perfect Continuous": "By next year, the department will have been researching teleology extensively."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Melancholy",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which psychological term describes a deep, pensive, and often long-lasting state of sadness or low spirits?",
+      "options": [
+        "Melancholy",
+        "Euphoria",
+        "Apathy",
+        "Hysteria"
+      ],
+      "correct_answer": "Melancholy",
+      "accepted_answers": [
+        "Melancholy"
+      ],
+      "meaning": "A deep, contemplative state of sorrow or pensiveness.",
+      "explanation": "Melancholy denotes a quiet, reflective sorrow that is often associated with artistic inspiration or nostalgia.",
+      "tenses": {
+        "Simple Present": "Melancholy often permeates rainy autumn afternoons.",
+        "Present Continuous": "She is experiencing a quiet melancholy today.",
+        "Present Perfect": "A deep melancholy has settled over the coastal town.",
+        "Present Perfect Continuous": "He has been battling a strange melancholy all week.",
+        "Simple Past": "A heavy melancholy filled the empty room yesterday.",
+        "Past Continuous": "The artist was channeling her melancholy into a new painting.",
+        "Past Perfect": "A sudden melancholy had overtaken him before the guests arrived.",
+        "Past Perfect Continuous": "They had been feeling a lingering melancholy for hours.",
+        "Simple Future": "Winter evenings will bring a familiar melancholy.",
+        "Future Continuous": "The haunting music will be evoking melancholy throughout the performance.",
+        "Future Perfect": "By dusk, the twilight will have cast a gentle melancholy over the hills.",
+        "Future Perfect Continuous": "She will have been living with this quiet melancholy for a full year by then."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Keiretsu",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In economic and business strategy, what term refers to a conglomeration of businesses linked together by cross-shareholdings and interlocking business relationships?",
+      "options": [
+        "Keiretsu",
+        "Cartel",
+        "Monopoly",
+        "Syndicate"
+      ],
+      "correct_answer": "Keiretsu",
+      "accepted_answers": [
+        "Keiretsu"
+      ],
+      "meaning": "A network of interconnected Japanese companies that dominate a specific industry.",
+      "explanation": "A keiretsu provides strategic stability and mutual cooperation among member firms, shielding them from hostile takeovers.",
+      "tenses": {
+        "Simple Present": "A keiretsu coordinates manufacturing and distribution across allied firms.",
+        "Present Continuous": "The financial conglomerate is reorganizing its keiretsu structure.",
+        "Present Perfect": "Analysts have studied how the keiretsu model influenced modern trade.",
+        "Present Perfect Continuous": "Economists have been examining keiretsu networks for decades.",
+        "Simple Past": "The industrial keiretsu expanded rapidly during the postwar boom.",
+        "Past Continuous": "Investors were monitoring the keiretsu during the market shift.",
+        "Past Perfect": "The enterprise had formed a powerful keiretsu before the merger.",
+        "Past Perfect Continuous": "The companies had been operating within a tight keiretsu for years.",
+        "Simple Future": "This market trend will strengthen corporate keiretsu ties.",
+        "Future Continuous": "The trade committee will be reviewing keiretsu practices next month.",
+        "Future Perfect": "By next year, the corporation will have restructured its keiretsu alliance.",
+        "Future Perfect Continuous": "By then, the partners will have been utilizing the keiretsu system for generations."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Languid",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which term describes a person, manner, or movement that is slow, relaxed, and lacking in physical energy or vitality?",
+      "options": [
+        "Languid",
+        "Frenetic",
+        "Zealous",
+        "Vigorous"
+      ],
+      "correct_answer": "Languid",
+      "accepted_answers": [
+        "Languid"
+      ],
+      "meaning": "Displaying or having a disinclination for physical exertion or effort; slow and relaxed.",
+      "explanation": "A languid demeanor or pace suggests a graceful, unhurried, or even weary attitude, often induced by warmth or fatigue.",
+      "tenses": {
+        "Simple Present": "His languid movements reflect a relaxed summer afternoon.",
+        "Present Continuous": "The river is flowing in a languid current past the meadows.",
+        "Present Perfect": "A languid atmosphere has settled over the coastal resort.",
+        "Present Perfect Continuous": "She has been maintaining a languid pace all afternoon.",
+        "Simple Past": "The dancers adopted a languid posture for the slow movement.",
+        "Past Continuous": "The afternoon breeze was drifting in a languid fashion.",
+        "Past Perfect": "The heat had made everyone feel exceptionally languid by noon.",
+        "Past Perfect Continuous": "They had been moving in a languid state for hours.",
+        "Simple Future": "Tomorrow's holiday will bring a well-deserved, languid morning.",
+        "Future Continuous": "The vacationers will be enjoying a languid stroll along the beach.",
+        "Future Perfect": "By sunset, the weary travelers will have assumed a languid repose.",
+        "Future Perfect Continuous": "By evening, the hot weather will have been keeping everyone in a languid mood all day."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Periphrasis",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What does the word 'periphrasis' mean in the context of communication and rhetoric?",
+      "options": [
+        "The use of excessive and roundabout words to express an idea",
+        "A sudden, unexpected turn of thought in an argument",
+        "The complete omission of conjunctions in a speech",
+        "A figure of speech in which a part is made to represent the whole"
+      ],
+      "correct_answer": "The use of excessive and roundabout words to express an idea",
+      "accepted_answers": [
+        "The use of excessive and roundabout words to express an idea"
+      ],
+      "meaning": "The use of indirect speech or roundabout phrasing instead of being direct.",
+      "explanation": "Periphrasis involves using more words than necessary to convey a message, often to ornament speech or obscure meaning.",
+      "tenses": {
+        "Simple Present": "Periphrasis often complicates straightforward academic writing.",
+        "Present Continuous": "The author is employing periphrasis to stretch the length of the chapter.",
+        "Present Perfect": "Critics have noted how much periphrasis she has used in her latest manuscript.",
+        "Present Perfect Continuous": "The speaker has been relying on periphrasis for the last ten minutes.",
+        "Simple Past": "The essay suffered from unnecessary periphrasis throughout its body paragraphs.",
+        "Past Continuous": "He was utilizing periphrasis when a direct answer would have sufficed.",
+        "Past Perfect": "They had avoided periphrasis before submitting the final report.",
+        "Past Perfect Continuous": "She had been incorporating periphrasis into her drafts before the editor intervened.",
+        "Simple Future": "The upcoming speech will feature extensive periphrasis.",
+        "Future Continuous": "The novelist will be exploring periphrasis in her next lecture series.",
+        "Future Perfect": "By next week, the class will have examined several examples of periphrasis.",
+        "Future Perfect Continuous": "By the end of the semester, students will have been practicing how to eliminate periphrasis from their prose."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Belligerent",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best describes someone who is 'belligerent'?",
+      "options": [
+        "Hostile, aggressive, and inclined to start conflicts",
+        "Deeply remorseful and seeking reconciliation",
+        "Extremely cautious and risk-averse in negotiations",
+        "Secretive and unwilling to share information"
+      ],
+      "correct_answer": "Hostile, aggressive, and inclined to start conflicts",
+      "accepted_answers": [
+        "Hostile, aggressive, and inclined to start conflicts"
+      ],
+      "meaning": "Hostile, aggressive, or engaged in warfare.",
+      "explanation": "A belligerent person or nation shows a readiness to fight or quarrel, making diplomacy difficult.",
+      "tenses": {
+        "Simple Present": "The diplomat deals with belligerent factions daily.",
+        "Present Continuous": "The ambassador is managing a notoriously belligerent delegation.",
+        "Present Perfect": "Both countries have remained belligerent despite international pressure.",
+        "Present Perfect Continuous": "The rival groups have been acting belligerent toward each other all week.",
+        "Simple Past": "The leader adopted a belligerent stance during the summit.",
+        "Past Continuous": "The representative was sounding increasingly belligerent as the talks stalled.",
+        "Past Perfect": "They had maintained a belligerent posture before the treaty was signed.",
+        "Past Perfect Continuous": "The nations had been exchanging belligerent threats for months prior to mediation.",
+        "Simple Future": "The regime will likely take a belligerent approach if sanctions continue.",
+        "Future Continuous": "The committee will be monitoring belligerent actors in the region.",
+        "Future Perfect": "By tomorrow, the coalition will have condemned the belligerent actions.",
+        "Future Perfect Continuous": "By next year, they will have been confronting belligerent forces for over a decade."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Diapause",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In biological and natural sciences, what does 'diapause' refer to?",
+      "options": [
+        "A period of suspended development in an animal, often during unfavorable environmental conditions",
+        "The rapid acceleration of cellular division during embryonic growth",
+        "The abrupt shift in tectonic plates beneath oceanic trenches",
+        "A sudden cessation of rainfall leading to immediate drought conditions"
+      ],
+      "correct_answer": "A period of suspended development in an animal, often during unfavorable environmental conditions",
+      "accepted_answers": [
+        "A period of suspended development in an animal, often during unfavorable environmental conditions"
+      ],
+      "meaning": "A delay in development in certain animals, corresponding to a period of unfavorable environmental conditions.",
+      "explanation": "Diapause is a physiological state of dormancy that helps organisms survive harsh winters or dry spells.",
+      "tenses": {
+        "Simple Present": "Certain insect species enter diapause to survive freezing winters.",
+        "Present Continuous": "The laboratory larvae are currently undergoing diapause.",
+        "Present Perfect": "The pupae have successfully entered diapause before the frost.",
+        "Present Perfect Continuous": "The specimens have been experiencing diapause for several weeks.",
+        "Simple Past": "The butterfly larva triggered diapause when food became scarce.",
+        "Past Continuous": "The organism was maintaining diapause while temperatures dropped.",
+        "Past Perfect": "The eggs had undergone diapause before hatching in the spring.",
+        "Past Perfect Continuous": "The insects had been sustaining diapause throughout the entire winter season.",
+        "Simple Future": "The embryos will enter diapause if the laboratory temperature decreases.",
+        "Future Continuous": "Researchers will be observing diapause patterns in the upcoming season.",
+        "Future Perfect": "By next month, the colony will have completed diapause.",
+        "Future Perfect Continuous": "By spring, the subjects will have been maintaining diapause for nearly five months."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Applique",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the craft and architectural term 'applique' designate?",
+      "options": [
+        "A decorative design made by sewing or attaching small pieces of material to a larger background",
+        "A structural pillar carved in the likeness of a human figure",
+        "A specialized mortar used to seal brickwork against moisture",
+        "An intricate metal joint connecting two wooden beams"
+      ],
+      "correct_answer": "A decorative design made by sewing or attaching small pieces of material to a larger background",
+      "accepted_answers": [
+        "A decorative design made by sewing or attaching small pieces of material to a larger background"
+      ],
+      "meaning": "Ornamentation applied to a material or surface.",
+      "explanation": "Applique involves fastening cut-out fabric pieces onto a base fabric to create textured patterns and designs.",
+      "tenses": {
+        "Simple Present": "The artisan creates stunning textiles using traditional applique.",
+        "Present Continuous": "She is stitching an intricate applique onto the velvet quilt.",
+        "Present Perfect": "The designer has completed a custom applique for the royal cloak.",
+        "Present Perfect Continuous": "The tailor has been working on the applique details all afternoon.",
+        "Simple Past": "The craftsperson added delicate applique to the garment yesterday.",
+        "Past Continuous": "He was attaching the fabric applique when the needle broke.",
+        "Past Perfect": "They had finished the applique before the exhibition opened.",
+        "Past Perfect Continuous": "She had been designing intricate applique patterns for weeks prior to the show.",
+        "Simple Future": "The workshop will feature traditional applique techniques next month.",
+        "Future Continuous": "The students will be practicing applique during the morning session.",
+        "Future Perfect": "By Friday, the artist will have applied all the decorative applique pieces.",
+        "Future Perfect Continuous": "By the end of the project, they will have been sewing applique designs for a full year."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Ultra vires",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In governance and legal terminology, what does the Latin phrase 'ultra vires' mean?",
+      "options": [
+        "Acting beyond one's legal power or authority",
+        "Complying fully with established regulatory standards",
+        "Operating with complete transparency and public consent",
+        "Enforcing a retroactive rule on past actions"
+      ],
+      "correct_answer": "Acting beyond one's legal power or authority",
+      "accepted_answers": [
+        "Acting beyond one's legal power or authority"
+      ],
+      "meaning": "Beyond the powers or authority of a person, corporation, or government body.",
+      "explanation": "An action is considered ultra vires when a legal entity or official takes steps that exceed the jurisdiction granted to them by law or charter.",
+      "tenses": {
+        "Simple Present": "Any decision made without quorum is ultra vires.",
+        "Present Continuous": "The court is currently determining whether the corporate policy is ultra vires.",
+        "Present Perfect": "The board has enacted several measures that experts deem ultra vires.",
+        "Present Perfect Continuous": "Legal scholars have been arguing that the agency's regulations have been ultra vires for years.",
+        "Simple Past": "The lower court declared the municipal regulation ultra vires.",
+        "Past Continuous": "The director was executing an ultra vires contract when the injunction arrived.",
+        "Past Perfect": "The committee had acted ultra vires before the oversight panel intervened.",
+        "Past Perfect Continuous": "The municipal authority had been operating in an ultra vires capacity prior to the audit.",
+        "Simple Future": "The supreme court will rule on whether the executive order is ultra vires.",
+        "Future Continuous": "Legal analysts will be debating the ultra vires nature of the decree tomorrow.",
+        "Future Perfect": "By next session, the tribunal will have evaluated the ultra vires claims.",
+        "Future Perfect Continuous": "By then, critics will have been challenging the ultra vires actions of the administration for months."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "heritage",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"heritage\"?",
+      "options": [
+        "tradition",
+        "blueprint",
+        "obstacle",
+        "novelty"
+      ],
+      "correct_answer": "tradition",
+      "accepted_answers": [
+        "tradition"
+      ],
+      "meaning": "Valued traditions, qualities, and culture that have descended from the past.",
+      "explanation": "Tradition represents the established customs and practices handed down through generations, making it a direct synonym for heritage. The other options refer to a plan, a hindrance, or something new."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "vaccine",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"vaccine\"?",
+      "options": [
+        "inoculant",
+        "nutrient",
+        "antidote",
+        "placebo"
+      ],
+      "correct_answer": "inoculant",
+      "accepted_answers": [
+        "inoculant"
+      ],
+      "meaning": "A biological preparation that provides active acquired immunity to a particular infectious disease.",
+      "explanation": "An inoculant is a substance used for inoculation, aligning closely with a vaccine. An antidote cures an existing poison, a nutrient provides nourishment, and a placebo has no active medicinal effect."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "sullen",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"sullen\"?",
+      "options": [
+        "glum",
+        "buoyant",
+        "radiant",
+        "affable"
+      ],
+      "correct_answer": "glum",
+      "accepted_answers": [
+        "glum"
+      ],
+      "meaning": "Bad-tempered and sulky; gloomy or dismal.",
+      "explanation": "Glum captures the same gloomy and sullen disposition, whereas buoyant, radiant, and affable describe cheerful, bright, or friendly personalities."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "incandescence",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"incandescence\"?",
+      "options": [
+        "glow",
+        "stagnation",
+        "obscurity",
+        "chill"
+      ],
+      "correct_answer": "glow",
+      "accepted_answers": [
+        "glow"
+      ],
+      "meaning": "Emission of light from a body as a result of being heated.",
+      "explanation": "Glow refers to a steady, warm light, capturing the physical essence of incandescence. The other terms denote stillness, darkness, or low temperature."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "demotic",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"demotic\"?",
+      "options": [
+        "popular",
+        "scholarly",
+        "aristocratic",
+        "archaic"
+      ],
+      "correct_answer": "popular",
+      "accepted_answers": [
+        "popular"
+      ],
+      "meaning": "Denoting or relating to the ordinary, everyday language spoken by the common people.",
+      "explanation": "\"Demotic\" comes from the Greek word for the common people, making \"popular\" its direct synonym. Distractors like \"scholarly\" or \"aristocratic\" denote elite or formal domains."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "comparatives: fewer-vs-less",
+      "part_of_speech": "Grammar • Determiners",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"During the drought, the farm had less water resources and consequently yielded poorer crops.\"",
+      "options": [
+        "During the drought,",
+        "the farm had less",
+        "water resources and consequently",
+        "yielded poorer crops."
+      ],
+      "correct_answer": "the farm had less",
+      "accepted_answers": [
+        "the farm had less"
+      ],
+      "meaning": "Corrected: During the drought, the farm had fewer water resources and consequently yielded poorer crops.",
+      "explanation": "Because 'water resources' are countable items, the correct determiner to use is 'fewer' instead of 'less', which is reserved for uncountable quantities."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: collective-noun",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The committee are reviewing the annual budget proposal before submitting it to the board.\"",
+      "options": [
+        "The committee are",
+        "reviewing the annual",
+        "budget proposal before",
+        "submitting it to the board."
+      ],
+      "correct_answer": "The committee are",
+      "accepted_answers": [
+        "The committee are"
+      ],
+      "meaning": "Corrected: The committee is reviewing the annual budget proposal before submitting it to the board.",
+      "explanation": "In American English and formal standard usage, collective nouns like 'committee' act as a single unit and take a singular verb ('is' instead of 'are')."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "determiners: little-vs-a-little",
+      "part_of_speech": "Grammar • Determiners",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Although funding was scarce, there was little hope remaining that the project could be successfully completed on time.\"",
+      "options": [
+        "Although funding was scarce,",
+        "there was little hope",
+        "remaining that the project",
+        "could be successfully completed on time."
+      ],
+      "correct_answer": "there was little hope",
+      "accepted_answers": [
+        "there was little hope"
+      ],
+      "meaning": "Corrected: Although funding was scarce, there was a little hope remaining that the project could be successfully completed on time.",
+      "explanation": "In this positive context following a concession about scarcity, 'a little' (meaning some amount) is required instead of 'little' (which carries a negative, near-zero connotation)."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "modifier: dangling-modifier-parallel",
+      "part_of_speech": "Grammar • Modifiers",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Driving through the canyon, jagged peaks loomed overhead and frightened the weary travelers.\"",
+      "options": [
+        "Driving through the canyon,",
+        "jagged peaks loomed",
+        "overhead and frightened",
+        "the weary travelers."
+      ],
+      "correct_answer": "Driving through the canyon,",
+      "accepted_answers": [
+        "Driving through the canyon,"
+      ],
+      "meaning": "Corrected: While the travelers were driving through the canyon, jagged peaks loomed overhead and frightened them.",
+      "explanation": "This creates a classic dangling modifier error; jagged peaks cannot drive through the canyon. The introductory participial phrase must logically modify the subject that follows."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "inversion: negative-adverbial-seldom",
+      "part_of_speech": "Grammar • Inversion",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Seldom we encounter such profound dedication to architectural preservation in modern urban planning.\"",
+      "options": [
+        "Seldom we encounter",
+        "such profound dedication",
+        "to architectural preservation",
+        "in modern urban planning."
+      ],
+      "correct_answer": "Seldom we encounter",
+      "accepted_answers": [
+        "Seldom we encounter"
+      ],
+      "meaning": "Corrected: Seldom do we encounter such profound dedication to architectural preservation in modern urban planning.",
+      "explanation": "When a restrictive negative adverbial like 'seldom' starts a sentence for emphasis, subject-auxiliary inversion is mandatory, requiring 'do we encounter' instead of 'we encounter'."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Ratification",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The official confirmation or validation of a treaty, contract, or agreement by formal approval.\"",
+      "options": [
+        "Revocation",
+        "Ratification",
+        "Renunciation",
+        "Rejection"
+      ],
+      "correct_answer": "Ratification",
+      "accepted_answers": [
+        "Ratification"
+      ],
+      "meaning": "The action of signing or giving formal consent to a treaty, contract, or agreement, making it officially valid.",
+      "explanation": "Ratification refers specifically to endorsing an agreement to make it binding. The distractors (revocation, renunciation, rejection) all describe the cancellation or refusal of agreements rather than their confirmation."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "Glib",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Speaking with fluent ease and confidence, but in a way that is insincere, superficial, or careless about the truth.\"",
+      "options": [
+        "Grandiloquent",
+        "Glib",
+        "Garrulous",
+        "Guileless"
+      ],
+      "correct_answer": "Glib",
+      "accepted_answers": [
+        "Glib"
+      ],
+      "meaning": "Fluent and voluble but insincere and shallow in speech.",
+      "explanation": "Glib describes smooth-talking yet superficial rhetoric. Grandiloquent implies pompous language, garrulous means excessively talkative, and guileless denotes innocence, making glib the precise fit for insincere fluency."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Wistfulness",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A deep, gentle, and melancholic longing or yearning for something from the past.\"",
+      "options": [
+        "Wrath",
+        "Wistfulness",
+        "Weariness",
+        "Whim"
+      ],
+      "correct_answer": "Wistfulness",
+      "accepted_answers": [
+        "Wistfulness"
+      ],
+      "meaning": "A feeling of vague or regretful longing.",
+      "explanation": "Wistfulness captures a tender, mournful longing. Wrath represents intense anger, weariness denotes physical or mental exhaustion, and a whim is a sudden impulse, rendering wistfulness the accurate term for nostalgic yearning."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Legislation",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Laws, considered collectively, or the process of enacting enacted rules by a governing body.\"",
+      "options": [
+        "Litigation",
+        "Legislation",
+        "Levy",
+        "License"
+      ],
+      "correct_answer": "Legislation",
+      "accepted_answers": [
+        "Legislation"
+      ],
+      "meaning": "Laws enacted by a legislative body or the act of making laws.",
+      "explanation": "Legislation refers to the body of enacted laws. Litigation involves legal disputes in court, a levy is a tax or seizure, and a license is a permit, separating legislation as the true governance term."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "autonym",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A name that a self-designated group or people use for themselves, rather than a name given to them by others.\"",
+      "options": [
+        "autonym",
+        "allonym",
+        "pseudonym",
+        "eponym"
+      ],
+      "correct_answer": "autonym",
+      "accepted_answers": [
+        "autonym"
+      ],
+      "meaning": "A self-selected name used by an individual or an ethnic group for themselves.",
+      "explanation": "\"Autonym\" combines the Greek root 'auto-' (self) with 'nyma' (name), precisely fitting self-designated group names. Terms like \"allonym\" refer to names assumed by or given to someone else, while \"pseudonym\" and \"eponym\" denote false or derived names."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "spill the beans",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"spill the beans\"",
+      "options": [
+        "To accidentally drop agricultural produce on the floor",
+        "To reveal secret information unintentionally or prematurely",
+        "To organize a chaotic meeting into structured sections",
+        "To complain bitterly about a minor inconvenience"
+      ],
+      "correct_answer": "To reveal secret information unintentionally or prematurely",
+      "accepted_answers": [
+        "To reveal secret information unintentionally or prematurely"
+      ],
+      "meaning": "To disclose a secret.",
+      "explanation": "The idiom 'spill the beans' means to let out confidential details. For example, 'He accidentally spilled the beans about the surprise party.'"
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "clear the air",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"clear the air\"",
+      "options": [
+        "To ventilate a stuffy room by opening all windows",
+        "To remove tension, doubts, or misunderstandings through open communication",
+        "To broadcast an important public service announcement",
+        "To clear away physical fog or smog from a valley"
+      ],
+      "correct_answer": "To remove tension, doubts, or misunderstandings through open communication",
+      "accepted_answers": [
+        "To remove tension, doubts, or misunderstandings through open communication"
+      ],
+      "meaning": "To eliminate bad feelings or misunderstandings between people.",
+      "explanation": "Clearing the air resolves lingering interpersonal friction. For example, 'They had a frank discussion to clear the air after the argument.'"
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "put on a brave face",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"put on a brave face\"",
+      "options": [
+        "To apply stage makeup for a theatrical performance",
+        "To conceal one's inner fears, anxiety, or sadness behind a cheerful exterior",
+        "To confront an opponent directly without hesitation",
+        "To boast excessively about one's personal achievements"
+      ],
+      "correct_answer": "To conceal one's inner fears, anxiety, or sadness behind a cheerful exterior",
+      "accepted_answers": [
+        "To conceal one's inner fears, anxiety, or sadness behind a cheerful exterior"
+      ],
+      "meaning": "To behave as if a problem does not bother you.",
+      "explanation": "Putting on a brave face reflects psychological resilience and emotional masking during hardship. For example, 'Despite the bad news, she put on a brave face for her children.'"
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "break the sound barrier",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"break the sound barrier\"",
+      "options": [
+        "to achieve supersonic flight speeds exceeding Mach 1",
+        "to disrupt acoustic resonance in laboratory speakers",
+        "to communicate across vast interstellar distances",
+        "to suppress background noise during high-frequency radar scans"
+      ],
+      "correct_answer": "to achieve supersonic flight speeds exceeding Mach 1",
+      "accepted_answers": [
+        "to achieve supersonic flight speeds exceeding Mach 1"
+      ],
+      "meaning": "To attain a speed greater than the speed of sound in a given medium.",
+      "explanation": "Derived from aerodynamics, breaking the sound barrier occurs when an aircraft accelerates past Mach 1, creating a distinctive sonic boom. For instance, the historic flight of the Bell X-1 successfully broke the sound barrier."
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "pass the buck",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"pass the buck\"",
+      "options": [
+        "To transfer responsibility or blame for a problem to someone else",
+        "To gamble away large sums of money in a high-stakes game",
+        "To donate surplus funds to charitable historical societies",
+        "To hand over political leadership during a crisis"
+      ],
+      "correct_answer": "To transfer responsibility or blame for a problem to someone else",
+      "accepted_answers": [
+        "To transfer responsibility or blame for a problem to someone else"
+      ],
+      "meaning": "To shift accountability to another person.",
+      "explanation": "Passing the buck avoids taking personal responsibility for a difficult situation. For example, 'Instead of fixing the error, the manager tried to pass the buck to the junior staff.'"
+    }
+  ]
+}

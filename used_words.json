@@ -369,7 +369,27 @@
     "Veto",
     "Despondent",
     "totalitarianism",
-    "Thanatophobia"
+    "Thanatophobia",
+    "Foreshadowing",
+    "Teleology",
+    "Melancholy",
+    "Keiretsu",
+    "Languid",
+    "Periphrasis",
+    "Belligerent",
+    "Diapause",
+    "Applique",
+    "Ultra vires",
+    "heritage",
+    "vaccine",
+    "sullen",
+    "incandescence",
+    "demotic",
+    "Ratification",
+    "Glib",
+    "Wistfulness",
+    "Legislation",
+    "autonym"
   ],
   "used_idioms": [
     "turn the corner",
@@ -421,7 +441,12 @@
     "see the forest for the trees",
     "build a better mousetrap",
     "kill the goose that lays the golden eggs",
-    "measure twice, cut once"
+    "measure twice, cut once",
+    "spill the beans",
+    "clear the air",
+    "put on a brave face",
+    "break the sound barrier",
+    "pass the buck"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -473,6 +498,11 @@
     "prepositional-collocation: aim-at",
     "pronoun-case: relative-pronoun-subject",
     "pronoun-case: relative-pronoun-object",
-    "subject-verb-agreement: intervening-phrase"
+    "subject-verb-agreement: intervening-phrase",
+    "comparatives: fewer-vs-less",
+    "subject-verb-agreement: collective-noun",
+    "determiners: little-vs-a-little",
+    "modifier: dangling-modifier-parallel",
+    "inversion: negative-adverbial-seldom"
   ]
 }
