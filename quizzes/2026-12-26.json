@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-26",
+  "title": "Daily 30-Question English Challenge — 2026-12-26",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Limning",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the word 'limning' in a literary or artistic context?",
+      "options": [
+        "Depicting or describing painting-style in words",
+        "Erase or redact text completely from a manuscript",
+        "Binding loose parchment pages into a hardcover book",
+        "Translating poetry from a classical language into prose"
+      ],
+      "correct_answer": "Depicting or describing painting-style in words",
+      "accepted_answers": [
+        "Depicting or describing painting-style in words"
+      ],
+      "meaning": "Representing or describing in painting, drawing, or vivid verbal detail.",
+      "explanation": "To 'limn' means to portray or outline vividly, whether through artistic strokes or descriptive prose.",
+      "tenses": {
+        "Simple Present": "She limns the landscape with astonishing precision in her latest essay.",
+        "Present Continuous": "The author is limning the emotional depths of the protagonist through subtle metaphors.",
+        "Present Perfect": "The critic has limned the nuances of the artist's early period brilliantly.",
+        "Present Perfect Continuous": "The novelist has been limning complex human relationships for over three decades.",
+        "Simple Past": "The poet limned a breathtaking picture of the sunset using minimalist verse.",
+        "Past Continuous": "While the gallery tour progressed, the guide was limning the history of each portrait.",
+        "Past Perfect": "By chapter three, she had limned the setting so thoroughly that it felt tangible.",
+        "Past Perfect Continuous": "He had been limning the character's flaws for hours before finalizing the draft.",
+        "Simple Future": "The lecturer will limn the central themes of the postmodern novel tomorrow.",
+        "Future Continuous": "At this time next week, the biographer will be limning the artist's final years.",
+        "Future Perfect": "By the end of the seminar, the scholar will have limned the entire movement.",
+        "Future Perfect Continuous": "By next month, the writer will have been limning this epic narrative for two years."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Apothecary",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the historical term 'apothecary' refer to in the fields of medicine and biology?",
+      "options": [
+        "A person who prepared and sold medicines and drugs",
+        "A specialized microscope used for viewing cellular structures",
+        "An ancient surgical instrument for treating fractures",
+        "A biological classification system for rare plants"
+      ],
+      "correct_answer": "A person who prepared and sold medicines and drugs",
+      "accepted_answers": [
+        "A person who prepared and sold medicines and drugs"
+      ],
+      "meaning": "A person who prepared and sold medicines and drugs, historically operating much like a modern pharmacist.",
+      "explanation": "An apothecary was a medical practitioner who formulated and dispensed remedies from roots, herbs, and chemical compounds.",
+      "tenses": {
+        "Simple Present": "The old apothecary stores dried herbs in glass jars along the wooden shelf.",
+        "Present Continuous": "The historian is studying how the apothecary compounds remedies in the 18th century.",
+        "Present Perfect": "The town has maintained its original apothecary building as a local museum.",
+        "Present Perfect Continuous": "Researchers have been examining old apothecary records to study historical epidemics.",
+        "Simple Past": "The apothecary mixed a soothing tonic for the weary traveler.",
+        "Past Continuous": "The apprentice was organizing the apothecary shelves when the doctor arrived.",
+        "Past Perfect": "The healer had visited the apothecary before treating the patient's wound.",
+        "Past Perfect Continuous": "Local healers had been consulting that specific apothecary for decades before modern hospitals opened.",
+        "Simple Future": "The museum exhibition will display authentic tools from a medieval apothecary.",
+        "Future Continuous": "Next month, curators will be cataloging ancient apothecary bottles.",
+        "Future Perfect": "By the year's end, the historical society will have restored the old apothecary shop.",
+        "Future Perfect Continuous": "By summer, historians will have been researching this apothecary's journals for six months."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Exculpation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In a legal and ethical context, what does 'exculpation' signify?",
+      "options": [
+        "The act of clearing someone from alleged fault or guilt",
+        "The formal signing of a binding governance contract",
+        "The financial penalty imposed for a regulatory breach",
+        "The transfer of property rights to a public entity"
+      ],
+      "correct_answer": "The act of clearing someone from alleged fault or guilt",
+      "accepted_answers": [
+        "The act of clearing someone from alleged fault or guilt"
+      ],
+      "meaning": "The action of showing or declaring that someone is not guilty of wrongdoing.",
+      "explanation": "Exculpation involves providing evidence or arguments that absolve an individual of blame or criminal liability.",
+      "tenses": {
+        "Simple Present": "The defense attorney seeks complete exculpation for her client.",
+        "Present Continuous": "The committee is reviewing documents that might lead to the official exculpation of the suspect.",
+        "Present Perfect": "New forensic evidence has provided total exculpation for the wrongfully accused man.",
+        "Present Perfect Continuous": "Legal teams have been fighting for his exculpation throughout the entire year.",
+        "Simple Past": "The discovery of the forged documents brought rapid exculpation to the accused executive.",
+        "Past Continuous": "The judge was considering arguments for exculpation when new testimony emerged.",
+        "Past Perfect": "By the time the trial concluded, his lawyers had secured his exculpation.",
+        "Past Perfect Continuous": "Advocates had been pushing for his exculpation for nearly a decade before the verdict.",
+        "Simple Future": "The upcoming appeal will likely result in the exculpation of the defendant.",
+        "Future Continuous": "Legal experts will be debating the grounds for exculpation during tomorrow's panel.",
+        "Future Perfect": "By next week, the tribunal will have finalized the formal exculpation order.",
+        "Future Perfect Continuous": "By the end of the trial, the defense will have been arguing for exculpation for months."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "ultimative",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the word 'ultimative' in a diplomatic or authoritative context?",
+      "options": [
+        "Final and uncompromising, leaving no room for further negotiation",
+        "Extremely cautious and hesitant before taking action",
+        "Temporary and subject to sudden revision by an envoy",
+        "Collaborative and inclusive of all minor factions"
+      ],
+      "correct_answer": "Final and uncompromising, leaving no room for further negotiation",
+      "accepted_answers": [
+        "Final and uncompromising, leaving no room for further negotiation"
+      ],
+      "meaning": "Expressing or constituting a final demand or condition, with implied consequences if rejected.",
+      "explanation": "The term 'ultimative' describes a posture or proposal that is final and non-negotiable, often deployed in high-stakes geopolitical or leadership standoffs.",
+      "tenses": {
+        "Simple Present": "The ambassador issues an ultimative warning to the opposing delegates.",
+        "Present Continuous": "The committee is drafting an ultimative declaration regarding the disputed borders.",
+        "Present Perfect": "The governing council has delivered an ultimative statement to the alliance.",
+        "Present Perfect Continuous": "The envoys have been presenting ultimative demands throughout the morning session.",
+        "Simple Past": "The president presented an ultimative condition before the peace talks collapsed.",
+        "Past Continuous": "The negotiators were framing an ultimative stance when the interruption occurred.",
+        "Past Perfect": "The ministry had established an ultimative policy prior to the emergency summit.",
+        "Past Perfect Continuous": "They had been broadcasting ultimative messages for hours before the ceasefire.",
+        "Simple Future": "The coalition will release an ultimative decree by tomorrow morning.",
+        "Future Continuous": "The delegates will be evaluating the ultimative framework during the recess.",
+        "Future Perfect": "By next week, the administration will have finalized its ultimative terms.",
+        "Future Perfect Continuous": "By midnight, the diplomats will have been reviewing the ultimative conditions for five hours."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "doxology",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the context of abstract philosophical and theological discourse, what does 'doxology' primarily refer to?",
+      "options": [
+        "A formal expression of praise, glory, or a standardized formula of giving glory to a higher principle",
+        "A rigorous logical paradox involving self-referential statements",
+        "The systematic dismantling of traditional metaphysical assumptions",
+        "A skeptical inquiry into the limits of human empirical knowledge"
+      ],
+      "correct_answer": "A formal expression of praise, glory, or a standardized formula of giving glory to a higher principle",
+      "accepted_answers": [
+        "A formal expression of praise, glory, or a standardized formula of giving glory to a higher principle"
+      ],
+      "meaning": "A liturgical formula or expression of solemn praise to God or a supreme concept.",
+      "explanation": "While originating in religious contexts, doxology extends conceptually into philosophical frameworks that elevate certain axioms or doctrines to objects of reverence.",
+      "tenses": {
+        "Simple Present": "The philosopher examines doxology as a structural element in sacred texts.",
+        "Present Continuous": "The scholar is analyzing the historical evolution of doxology in European thought.",
+        "Present Perfect": "Researchers have documented numerous variations of doxology across different traditions.",
+        "Present Perfect Continuous": "The theologian has been studying doxology within ancient philosophical treatises for years.",
+        "Simple Past": "The lecturer introduced a profound doxology at the beginning of the seminar.",
+        "Past Continuous": "The academic was discussing doxology when the discussion shifted to epistemology.",
+        "Past Perfect": "The writer had incorporated a traditional doxology before revising the manuscript.",
+        "Past Perfect Continuous": "She had been researching doxology for months prior to writing her thesis.",
+        "Simple Future": "The department will publish a new collection of essays concerning doxology.",
+        "Future Continuous": "The seminar participants will be debating doxology during the afternoon session.",
+        "Future Perfect": "By the end of the term, the class will have explored doxology in depth.",
+        "Future Perfect Continuous": "Next year, the professor will have been teaching courses on doxology for two decades."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Recension",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the literary term 'recension'?",
+      "options": [
+        "A critical revision or edition of a text based on the examination of various sources",
+        "A formal prologue or introductory speech delivered at the start of a play",
+        "A sudden, profound realization or insight regarding the theme of a novel",
+        "A collection of short, interconnected stories structured around a central motif"
+      ],
+      "correct_answer": "A critical revision or edition of a text based on the examination of various sources",
+      "accepted_answers": [
+        "A critical revision or edition of a text based on the examination of various sources"
+      ],
+      "meaning": "A revision of a text, or a text produced by editorial revision, especially one based on textual criticism.",
+      "explanation": "In literary criticism and textual editing, a recension involves comparing different versions of a manuscript to establish an authoritative or improved edition.",
+      "tenses": {
+        "Simple Present": "The scholar publishes a new recension of the medieval manuscript.",
+        "Present Continuous": "The professor is currently preparing a recension of the early poems.",
+        "Present Perfect": "The library has acquired an important recension of the ancient text.",
+        "Present Perfect Continuous": "The editors have been compiling this recension for over a decade.",
+        "Simple Past": "The historian discovered an unknown recension in the monastery archives.",
+        "Past Continuous": "The researcher was examining a rare recension when the lights went out.",
+        "Past Perfect": "She had already completed the recension before the conference began.",
+        "Past Perfect Continuous": "They had been working on the critical recension for months before securing funding.",
+        "Simple Future": "The university press will publish the final recension next autumn.",
+        "Future Continuous": "The committee will be reviewing the manuscript recension throughout next week.",
+        "Future Perfect": "By next year, the team will have finished the definitive recension.",
+        "Future Perfect Continuous": "By the time of the symposium, the scholar will have been drafting this recension for five years."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Klepht",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the context of historical geopolitics and regional insurgencies, what does the term 'klepht' typically refer to?",
+      "options": [
+        "A member of an anti-Ottoman insurgent militia who operated as a mountain bandit",
+        "A high-ranking diplomat dispatched to negotiate a bilateral trade treaty",
+        "A corrupt political leader who embezzles public state funds during wartime",
+        "A military strategist specializing in naval blockades and coastal defense"
+      ],
+      "correct_answer": "A member of an anti-Ottoman insurgent militia who operated as a mountain bandit",
+      "accepted_answers": [
+        "A member of an anti-Ottoman insurgent militia who operated as a mountain bandit"
+      ],
+      "meaning": "A member of a class of Greek bandits and warriors who operated in the mountains during the period of Ottoman rule.",
+      "explanation": "Historically, klephts were rebel fighters who launched guerrilla warfare against Ottoman authorities and later played a significant role in the Greek War of Independence.",
+      "tenses": {
+        "Simple Present": "The legendary klepht attacks the imperial garrison from the mountain stronghold.",
+        "Present Continuous": "The historian is documenting how the klepht evades the authorities.",
+        "Present Perfect": "Many a bold klepht has entered regional folklore as a hero.",
+        "Present Perfect Continuous": "Scholars have been studying the role of the klepht in Balkan resistance for decades.",
+        "Simple Past": "The defiant klepht ambushed the supply caravan in the narrow gorge.",
+        "Past Continuous": "The local villagers were hiding the wounded klepht while the patrol searched the area.",
+        "Past Perfect": "The notorious klepht had already escaped across the border before the troops arrived.",
+        "Past Perfect Continuous": "The rebel groups had been operating as klephts for years before forming a unified front.",
+        "Simple Future": "The upcoming museum exhibit will honor the heritage of the klepht.",
+        "Future Continuous": "Historians will be debating the political legacy of the klepht at the upcoming symposium.",
+        "Future Perfect": "By the end of the semester, the students will have analyzed several accounts of the klepht.",
+        "Future Perfect Continuous": "By next month, researchers will have been tracking these historical insurgency patterns continuously."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "obsolescence",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the sociological and historical term 'obsolescence' signify regarding cultural artifacts or social institutions?",
+      "options": [
+        "The process of becoming outdated, falling out of use, or losing functional relevance in society",
+        "The rapid acceleration of technological innovation within an industrial society",
+        "The deliberate preservation of ancient customs by tribal communities",
+        "The cyclical rebirth of traditional practices through countercultural movements"
+      ],
+      "correct_answer": "The process of becoming outdated, falling out of use, or losing functional relevance in society",
+      "accepted_answers": [
+        "The process of becoming outdated, falling out of use, or losing functional relevance in society"
+      ],
+      "meaning": "The state of being no longer produced or used, or of no longer being useful.",
+      "explanation": "Obsolescence marks a crucial historical transition where established social structures or material goods are superseded by modern developments.",
+      "tenses": {
+        "Simple Present": "Rapid technological change causes the obsolescence of many traditional trades.",
+        "Present Continuous": "Economists are observing the rapid obsolescence of paper currency in urban centers.",
+        "Present Perfect": "Industrial shifts have accelerated the obsolescence of manufacturing techniques.",
+        "Present Perfect Continuous": "Critics have been warning about cultural obsolescence amidst globalization.",
+        "Simple Past": "The invention of the digital press triggered the obsolescence of older printing methods.",
+        "Past Continuous": "Historians were discussing industrial obsolescence when the archive discovered new ledgers.",
+        "Past Perfect": "Local craftsmen had faced economic obsolescence long before the factory closed.",
+        "Past Perfect Continuous": "The community had been fighting structural obsolescence for over a decade.",
+        "Simple Future": "Automation will likely hasten the obsolescence of routine administrative roles.",
+        "Future Continuous": "Sociologists will be analyzing urban obsolescence during the upcoming symposium.",
+        "Future Perfect": "By 2030, digital migration will have ensured the obsolescence of legacy systems.",
+        "Future Perfect Continuous": "Researchers will have been tracking market obsolescence for ten years by next winter."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "kyphotic",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In descriptions of human posture, bearing, or emotional demeanor, what does 'kyphotic' describe?",
+      "options": [
+        "Bent or hunched forward, often reflecting physical strain, defeat, or defensive posture",
+        "Puffed up with excessive pride and arrogance",
+        "Exceedingly rigid, unyielding, and emotionally detached",
+        "Graceful, fluid, and expansive in physical movement"
+      ],
+      "correct_answer": "Bent or hunched forward, often reflecting physical strain, defeat, or defensive posture",
+      "accepted_answers": [
+        "Bent or hunched forward, often reflecting physical strain, defeat, or defensive posture"
+      ],
+      "meaning": "Characterized by an excessive outward curve of the spine, resulting in a hunched back.",
+      "explanation": "While primarily anatomical, 'kyphotic' is often used metaphorically in psychological and character analysis to depict a defeated or burdened emotional attitude.",
+      "tenses": {
+        "Simple Present": "The weary traveler maintains a kyphotic posture after hours of walking.",
+        "Present Continuous": "The patient is adopting a kyphotic stance while sitting at the examination table.",
+        "Present Perfect": "Years of desk work have made his upper spine distinctly kyphotic.",
+        "Present Perfect Continuous": "The elderly man has been growing increasingly kyphotic over the last few seasons.",
+        "Simple Past": "The defeated soldier stood in a kyphotic posture before the tribunal.",
+        "Past Continuous": "She was slouching in a kyphotic manner when the physician entered the room.",
+        "Past Perfect": "The actor had assumed a kyphotic posture to portray the aging character effectively.",
+        "Past Perfect Continuous": "He had been walking in a kyphotic fashion due to chronic fatigue.",
+        "Simple Future": "Without proper exercise, the growing youth will become kyphotic.",
+        "Future Continuous": "The physical therapist will be correcting his kyphotic alignment during the session.",
+        "Future Perfect": "By next year, corrective therapy will have improved his kyphotic spine.",
+        "Future Perfect Continuous": "The patient will have been undergoing postural training for months to remedy the kyphotic curve."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "cathexis",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Within psychological theory, what does 'cathexis' refer to regarding human behavior and emotion?",
+      "options": [
+        "The concentration of mental energy, desire, or emotional investment upon a particular person, idea, or object",
+        "The sudden and violent release of pent-up emotional trauma",
+        "The unconscious rejection of distressing memories or impulses",
+        "A defense mechanism involving the mimicry of authority figures"
+      ],
+      "correct_answer": "The concentration of mental energy, desire, or emotional investment upon a particular person, idea, or object",
+      "accepted_answers": [
+        "The concentration of mental energy, desire, or emotional investment upon a particular person, idea, or object"
+      ],
+      "meaning": "The investment of mental or emotional energy in a person, object, or idea.",
+      "explanation": "Cathexis is a core psychoanalytic concept explaining how human psychological attachment and motivation are directed toward specific internal or external foci.",
+      "tenses": {
+        "Simple Present": "Psychoanalysis demonstrates how cathexis influences our daily attachments.",
+        "Present Continuous": "The therapist is examining the patient's intense cathexis toward his childhood memories.",
+        "Present Perfect": "The analyst has noted a significant cathexis surrounding the client's career goals.",
+        "Present Perfect Continuous": "Researchers have been studying neurotic cathexis in clinical populations for decades.",
+        "Simple Past": "Freud outlined how emotional cathexis directs psychic energy.",
+        "Past Continuous": "The supervisor was discussing cathexis during the clinical psychology lecture.",
+        "Past Perfect": "The patient had shifted his emotional cathexis before therapy even commenced.",
+        "Past Perfect Continuous": "He had been maintaining an unhealthy cathexis toward past failures for years.",
+        "Simple Future": "Future studies will explore how digital stimuli alter human cathexis.",
+        "Future Continuous": "The panel will be evaluating emotional cathexis models during the symposium.",
+        "Future Perfect": "By the end of the seminar, the students will have mastered the nuances of cathexis.",
+        "Future Perfect Continuous": "The research team will have been tracking emotional cathexis shifts for five years by next spring."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "mercantile",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"mercantile\"?",
+      "options": [
+        "commercial",
+        "agricultural",
+        "pastoral",
+        "industrial"
+      ],
+      "correct_answer": "commercial",
+      "accepted_answers": [
+        "commercial"
+      ],
+      "meaning": "Relating to trade, commerce, or the buying and selling of goods.",
+      "explanation": "Commercial directly aligns with mercantile as both pertain to business and trade operations, whereas the other options focus on farming or production."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "fluvial",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"fluvial\"?",
+      "options": [
+        "riverine",
+        "marine",
+        "aeolian",
+        "glacial"
+      ],
+      "correct_answer": "riverine",
+      "accepted_answers": [
+        "riverine"
+      ],
+      "meaning": "Found in or produced by a river.",
+      "explanation": "Riverine shares the exact environmental domain of rivers and flowing water bodies, distinguishing it from marine (ocean), aeolian (wind), or glacial (ice) processes."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "narratology",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"narratology\"?",
+      "options": [
+        "structuring",
+        "narrative-theory",
+        "semiotics",
+        "aesthetics"
+      ],
+      "correct_answer": "narrative-theory",
+      "accepted_answers": [
+        "narrative-theory"
+      ],
+      "meaning": "The branch of knowledge or literary criticism dedicated to the study of narrative structures and their components.",
+      "explanation": "Narrative-theory is synonymous with narratology as both describe the systematic study of storytelling frameworks. The other options cover broader or distinct fields like signs or beauty."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "reconciliation",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"reconciliation\"?",
+      "options": [
+        "pacification",
+        "capitulation",
+        "annexation",
+        "alienation"
+      ],
+      "correct_answer": "pacification",
+      "accepted_answers": [
+        "pacification"
+      ],
+      "meaning": "The restoration of friendly relations and resolution of conflict between estranged parties.",
+      "explanation": "Pacification captures the diplomatic restoration of peace similar to reconciliation, whereas capitulation means surrender and alienation implies distancing."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "bifurcation",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"bifurcation\"?",
+      "options": [
+        "divarication",
+        "amalgamation",
+        "consolidation",
+        "convergence"
+      ],
+      "correct_answer": "divarication",
+      "accepted_answers": [
+        "divarication"
+      ],
+      "meaning": "The division of something into two branches or distinct paths.",
+      "explanation": "Divarication denotes a branching or splitting into two parts, perfectly mirroring bifurcation. The other choices involve joining or merging."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "modifier: dangling-modifier-and-parallel",
+      "part_of_speech": "Grammar • Modifiers & Parallelism",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Running through the dense forest, / the heavy backpack caused exhaustion, / and hiking along the steep ridge / proved physically demanding.\"",
+      "options": [
+        "Running through the dense forest,",
+        "the heavy backpack caused exhaustion,",
+        "and hiking along the steep ridge",
+        "proved physically demanding."
+      ],
+      "correct_answer": "Running through the dense forest,",
+      "meaning": "Corrected: Running through the dense forest, the hikers felt exhaustion, and hiking along the steep ridge proved physically demanding.",
+      "explanation": "This presents a dangling modifier error because 'the heavy backpack' cannot run through the forest. The subject of the introductory participial phrase must be the person doing the running."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "pronoun-case: relative-whom-to-who",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The project leader, / whom arrived early today, / carefully reviewed the blueprints / before the team meeting.\"",
+      "options": [
+        "The project leader,",
+        "whom arrived early today,",
+        "carefully reviewed the blueprints",
+        "before the team meeting."
+      ],
+      "correct_answer": "whom arrived early today,",
+      "meaning": "Corrected: The project leader, who arrived early today, carefully reviewed the blueprints before the team meeting.",
+      "explanation": "The relative pronoun is the subject of the dependent clause ('arrived early today'), so the subjective case 'who' must be used instead of the objective case 'whom'."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "conditional-sentence: mixed-conditionals-tense-shift",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"If the researcher had analyzed the data correctly yesterday, / she would know / the exact implications / for her current publication.\"",
+      "options": [
+        "If the researcher had analyzed the data correctly yesterday,",
+        "she would know",
+        "the exact implications",
+        "for her current publication."
+      ],
+      "correct_answer": "she would know",
+      "meaning": "Corrected: If the researcher had analyzed the data correctly yesterday, she would have known the exact implications for her current publication.",
+      "explanation": "This is a standard past-hypothetical conditional structure requiring 'would have known' in the main clause to match the past perfect condition ('had analyzed'), maintaining logical sequence."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "compound-noun-plural: mother-in-law",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"During the family reunion, several mother-in-laws shared traditional recipes and stories with the younger generation.\"",
+      "options": [
+        "During the family reunion,",
+        "several mother-in-laws",
+        "shared traditional recipes",
+        "and stories with the younger generation."
+      ],
+      "correct_answer": "several mother-in-laws",
+      "accepted_answers": [
+        "several mother-in-laws"
+      ],
+      "meaning": "Corrected: During the family reunion, several mothers-in-law shared traditional recipes and stories with the younger generation.",
+      "explanation": "Compound nouns formed by a noun plus a prepositional phrase pluralize the primary noun element rather than the tail, making 'mothers-in-law' correct while 'mother-in-laws' contains an error. The other segments are completely correct in grammar and punctuation."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "compound-noun-plural: sister-in-law",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Both of my sister-in-laws traveled across the country to attend the academic symposium.\"",
+      "options": [
+        "Both of my",
+        "sister-in-laws",
+        "traveled across the country",
+        "to attend the academic symposium."
+      ],
+      "correct_answer": "sister-in-laws",
+      "accepted_answers": [
+        "sister-in-laws"
+      ],
+      "meaning": "Corrected: Both of my sisters-in-law traveled across the country to attend the academic symposium.",
+      "explanation": "Hyphenated compound nouns pluralize the primary noun element ('sister'), making the correct form 'sisters-in-law' rather than attaching the suffix to the end of the phrase."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "voyeurism",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The practice of obtaining sexual gratification or general pleasure from observing unsuspecting people who are naked or engaged in intimate activities.\"",
+      "options": [
+        "vampirism",
+        "voyeurism",
+        "ventriloquism",
+        "vivisection"
+      ],
+      "correct_answer": "voyeurism",
+      "accepted_answers": [
+        "voyeurism"
+      ],
+      "meaning": "Deriving pleasure, particularly sexual gratification, from watching others secretly.",
+      "explanation": "Voyeurism specifically targets the act of covert observation. Distractors like vampirism and ventriloquism refer to completely unrelated folklore and performance arts."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "jetstream",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A fast-flowing, narrow air current found in the atmospheres of some planets, including Earth, located near the altitude of the tropopause.\"",
+      "options": [
+        "jetstream",
+        "jettison",
+        "junction",
+        "jaundice"
+      ],
+      "correct_answer": "jetstream",
+      "accepted_answers": [
+        "jetstream"
+      ],
+      "meaning": "A narrow band of strong winds high in the atmosphere.",
+      "explanation": "Jetstream correctly identifies high-altitude atmospheric currents. Jettison refers to discarding cargo, and jaundice is a medical condition."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "autoantibodies",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Antibodies produced by the immune system that mistakenly target and react with a person's own tissues or organs.\"",
+      "options": [
+        "antigens",
+        "allergens",
+        "autoantibodies",
+        "antibiotics"
+      ],
+      "correct_answer": "autoantibodies",
+      "accepted_answers": [
+        "autoantibodies"
+      ],
+      "meaning": "Proteins created by the immune system that react against the host's own tissues.",
+      "explanation": "Autoantibodies denotes self-directed immune proteins responsible for autoimmune disorders. Antigens and allergens are foreign substances, while antibiotics combat bacteria."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Weltanschauung",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A comprehensive conception or apprehension of the universe and of humanity's relation to it.\"",
+      "options": [
+        "Weltanschauung",
+        "Wiseacre",
+        "Wainscot",
+        "Warlock"
+      ],
+      "correct_answer": "Weltanschauung",
+      "meaning": "A particular philosophy or view of life; a world view.",
+      "explanation": "'Weltanschauung' specifically denotes a comprehensive worldview or philosophy, whereas 'wiseacre' means a know-it-all, 'wainscot' refers to wooden paneling, and 'warlock' denotes a sorcerer."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "unparliamentary",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Violating the accepted rules, decorum, or established customs of a legislative assembly or formal debate.\"",
+      "options": [
+        "unparliamentary",
+        "unprecedented",
+        "unintelligible",
+        "unmitigated"
+      ],
+      "correct_answer": "unparliamentary",
+      "accepted_answers": [
+        "unparliamentary"
+      ],
+      "meaning": "Contrary to the rules and proper decorum of a legislative body or formal discourse.",
+      "explanation": "Unparliamentary language or behavior breaches the formal rules of legislative rhetoric. The other options refer to lack of precedent, clarity, or moderation."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "cut the Gordian knot",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"cut the Gordian knot\"",
+      "options": [
+        "To solve a notoriously complex problem with a bold, decisive stroke",
+        "To tie ropes securely during maritime navigation",
+        "To complicate a straightforward agreement unnecessarily",
+        "To untie intricate leather laces using traditional philosophy"
+      ],
+      "correct_answer": "To solve a notoriously complex problem with a bold, decisive stroke",
+      "accepted_answers": [
+        "To solve a notoriously complex problem with a bold, decisive stroke"
+      ],
+      "meaning": "To make a decisive, unconventional move to resolve a seemingly intractable dilemma.",
+      "explanation": "Derived from the legend of Alexander the Great cutting the intricate knot, it represents bold problem-solving. Example: 'The CEO cut the Gordian knot by dissolving the entire deadlocked committee.'"
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "throw good money after bad",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"throw good money after bad\"",
+      "options": [
+        "To spend additional funds on a failing venture with no hope of recovery",
+        "To invest wisely in emerging stock markets",
+        "To donate surplus income to charitable foundations",
+        "To exchange counterfeit currency for legitimate notes"
+      ],
+      "correct_answer": "To spend additional funds on a failing venture with no hope of recovery",
+      "accepted_answers": [
+        "To spend additional funds on a failing venture with no hope of recovery"
+      ],
+      "meaning": "To waste further resources on a lost cause.",
+      "explanation": "This financial idiom warns against compounding losses. Example: 'Refurbishing that broken-down machinery is just throwing good money after bad.'"
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "kill the golden goose",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"kill the golden goose\"",
+      "options": [
+        "To destroy a profitable resource or source of wealth out of greed or impatience",
+        "To harvest valuable agricultural commodities sustainably",
+        "To eliminate inefficient competition in a localized monopoly",
+        "To launch a highly lucrative corporate acquisition"
+      ],
+      "correct_answer": "To destroy a profitable resource or source of wealth out of greed or impatience",
+      "accepted_answers": [
+        "To destroy a profitable resource or source of wealth out of greed or impatience"
+      ],
+      "meaning": "Ruining a reliable and lucrative source of income through short-sighted actions.",
+      "explanation": "Based on Aesop's fable, it highlights how greed destroys long-term prosperity. Example: 'Raising subscription fees so high will alienate customers and kill the golden goose.'"
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "rob Peter to pay Paul",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"rob Peter to pay Paul\"",
+      "options": [
+        "To take from one person or obligation to settle another, creating no net gain",
+        "To donate equally to multiple charitable organizations",
+        "To borrow money from institutional banking syndicates",
+        "To transfer assets securely between corporate subsidiaries"
+      ],
+      "correct_answer": "To take from one person or obligation to settle another, creating no net gain",
+      "accepted_answers": [
+        "To take from one person or obligation to settle another, creating no net gain"
+      ],
+      "meaning": "Using funds from one debt to pay off a separate debt, solving nothing permanently.",
+      "explanation": "It describes cyclical financial shuffling. Example: 'Using your savings to pay off your credit card while accumulating new debt is just robbing Peter to pay Paul.'"
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "talk shop",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"talk shop\"",
+      "options": [
+        "To discuss professional work and business matters during social occasions",
+        "To negotiate wholesale discounts at a retail establishment",
+        "To gossip about colleagues behind closed doors",
+        "To debate theoretical philosophy in an academic seminar"
+      ],
+      "correct_answer": "To discuss professional work and business matters during social occasions",
+      "accepted_answers": [
+        "To discuss professional work and business matters during social occasions"
+      ],
+      "meaning": "To converse about one's job or profession when away from work.",
+      "explanation": "It refers to bringing occupational discourse into inappropriate contexts. Example: 'Even at the dinner party, the engineers couldn't stop talking shop about circuit boards.'"
+    }
+  ]
+}

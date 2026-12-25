@@ -389,7 +389,27 @@
     "Glib",
     "Wistfulness",
     "Legislation",
-    "autonym"
+    "autonym",
+    "Limning",
+    "Apothecary",
+    "Exculpation",
+    "ultimative",
+    "doxology",
+    "Recension",
+    "Klepht",
+    "obsolescence",
+    "kyphotic",
+    "cathexis",
+    "mercantile",
+    "fluvial",
+    "narratology",
+    "reconciliation",
+    "bifurcation",
+    "voyeurism",
+    "jetstream",
+    "autoantibodies",
+    "Weltanschauung",
+    "unparliamentary"
   ],
   "used_idioms": [
     "turn the corner",
@@ -446,7 +466,12 @@
     "clear the air",
     "put on a brave face",
     "break the sound barrier",
-    "pass the buck"
+    "pass the buck",
+    "cut the Gordian knot",
+    "throw good money after bad",
+    "kill the golden goose",
+    "rob Peter to pay Paul",
+    "talk shop"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -503,6 +528,11 @@
     "subject-verb-agreement: collective-noun",
     "determiners: little-vs-a-little",
     "modifier: dangling-modifier-parallel",
-    "inversion: negative-adverbial-seldom"
+    "inversion: negative-adverbial-seldom",
+    "modifier: dangling-modifier-and-parallel",
+    "pronoun-case: relative-whom-to-who",
+    "conditional-sentence: mixed-conditionals-tense-shift",
+    "compound-noun-plural: mother-in-law",
+    "compound-noun-plural: sister-in-law"
   ]
 }
