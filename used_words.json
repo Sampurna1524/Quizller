@@ -409,7 +409,27 @@
     "jetstream",
     "autoantibodies",
     "Weltanschauung",
-    "unparliamentary"
+    "unparliamentary",
+    "motif",
+    "ethos",
+    "jobbery",
+    "wheedle",
+    "bursitis",
+    "nativism",
+    "penal",
+    "tithe",
+    "detritus",
+    "joule",
+    "keen",
+    "delusional",
+    "liquidation",
+    "fabrication",
+    "overlordship",
+    "Conciliation",
+    "unanimity",
+    "Whistleblowing",
+    "Buttress",
+    "Superconductivity"
   ],
   "used_idioms": [
     "turn the corner",
@@ -471,7 +491,12 @@
     "throw good money after bad",
     "kill the golden goose",
     "rob Peter to pay Paul",
-    "talk shop"
+    "talk shop",
+    "A Freudian slip",
+    "pull rank",
+    "a blank slate",
+    "A clean bill of health",
+    "canary in the coal mine"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -533,6 +558,11 @@
     "pronoun-case: relative-whom-to-who",
     "conditional-sentence: mixed-conditionals-tense-shift",
     "compound-noun-plural: mother-in-law",
-    "compound-noun-plural: sister-in-law"
+    "compound-noun-plural: sister-in-law",
+    "subject-verb-agreement: neither-nor-subject",
+    "prepositional-collocation: differ-from",
+    "prepositional-collocation: consistent-with",
+    "phrasal-verb: result-in-error",
+    "conditional-sentence: mixed-past-present"
   ]
 }

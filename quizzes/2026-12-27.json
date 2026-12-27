@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-27",
+  "title": "Daily 30-Question English Challenge — 2026-12-27",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "motif",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the word 'motif' in literary and artistic criticism?",
+      "options": [
+        "A recurring element, theme, or idea in a work of art or literature",
+        "The final resolution or conclusion of a dramatic plot",
+        "The primary biographical background of an author",
+        "A harsh or dissonant combination of sounds in poetry"
+      ],
+      "correct_answer": "A recurring element, theme, or idea in a work of art or literature",
+      "accepted_answers": [
+        "A recurring element, theme, or idea in a work of art or literature"
+      ],
+      "meaning": "A dominant, recurring idea, structure, or visual element in a literary or artistic composition.",
+      "explanation": "A motif acts as a unifying thread that helps develop the central theme of a novel, painting, or musical piece through its deliberate repetition.",
+      "tenses": {
+        "Simple Present": "The recurring water motif highlights the character's emotional turmoil.",
+        "Present Continuous": "The author is weaving a subtle color motif throughout the narrative chapters.",
+        "Present Perfect": "Critics have identified a persistent isolation motif in her early novels.",
+        "Present Perfect Continuous": "The painter has been exploring the same avian motif for over a decade.",
+        "Simple Past": "The director established a powerful clock motif in the opening scene.",
+        "Past Continuous": "The playwright was emphasizing a dark isolation motif during the second act.",
+        "Past Perfect": "The studio had integrated a floral motif before the revisions were requested.",
+        "Past Perfect Continuous": "The poet had been developing that specific journey motif for months.",
+        "Simple Future": "The upcoming exhibition will showcase how the artist evolved his signature geometric motif.",
+        "Future Continuous": "Scholars will be analyzing this architectural motif for many years to come.",
+        "Future Perfect": "By the final chapter, the writer will have resolved the central betrayal motif.",
+        "Future Perfect Continuous": "By next term, the seminar will have been studying the recurring motif for weeks."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "ethos",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In rhetoric, what does the term 'ethos' primarily refer to?",
+      "options": [
+        "An appeal to emotion or passionate storytelling by the speaker",
+        "The credibility, character, and moral authority of the speaker or writer",
+        "A logical argument backed by empirical statistical data",
+        "The rhythmic flow and pacing of a formal speech"
+      ],
+      "correct_answer": "The credibility, character, and moral authority of the speaker or writer",
+      "accepted_answers": [
+        "The credibility, character, and moral authority of the speaker or writer"
+      ],
+      "meaning": "The characteristic spirit, moral disposition, or credibility of a culture, era, or individual speaker.",
+      "explanation": "Ethos is one of Aristotle's three artistic proofs of rhetoric, focusing on how a speaker establishes trust and authority with the audience.",
+      "tenses": {
+        "Simple Present": "Her opening remarks establish a strong sense of professional ethos.",
+        "Present Continuous": "The political candidate is building his public ethos through community outreach.",
+        "Present Perfect": "The organization has maintained a respected institutional ethos for decades.",
+        "Present Perfect Continuous": "The university has been cultivating an academic ethos rooted in rigorous inquiry.",
+        "Simple Past": "The CEO's transparent apology restored the company's damaged ethos.",
+        "Past Continuous": "The activist was appealing to the audience's ethos during the rally.",
+        "Past Perfect": "The community had established a unique cultural ethos before the industrial boom.",
+        "Past Perfect Continuous": "The institution had been fostering that specific leadership ethos for years.",
+        "Simple Future": "The new curriculum will strengthen the ethical ethos of the graduating class.",
+        "Future Continuous": "The panel will be examining how digital media alters political ethos.",
+        "Future Perfect": "By graduation, the students will have absorbed the core professional ethos.",
+        "Future Perfect Continuous": "By next year, the committee will have been refining the corporate ethos for a decade."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "jobbery",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which term describes the corrupt practice of using a public office or official position for private gain or illicit commercial advantage?",
+      "options": [
+        "jobbery",
+        "jurisdiction",
+        "jointure",
+        "junctures"
+      ],
+      "correct_answer": "jobbery",
+      "accepted_answers": [
+        "jobbery"
+      ],
+      "meaning": "The corrupt use of public office or position for private gain.",
+      "explanation": "Jobbery refers to the manipulation of public resources or positions for personal benefit, often involving unethical trade or business dealings.",
+      "tenses": {
+        "Simple Present": "The investigative report exposes the widespread jobbery within the local procurement office.",
+        "Present Continuous": "The committee is currently investigating whether the official is engaging in jobbery.",
+        "Present Perfect": "The city council has uncovered evidence of jobbery in several recent infrastructure contracts.",
+        "Present Perfect Continuous": "Watchdogs have been criticizing the blatant jobbery that has been occurring for years.",
+        "Simple Past": "The scandal involved blatant jobbery that undermined the integrity of the trade commission.",
+        "Past Continuous": "Critics were already highlighting the jobbery while the mayor was awarding the contracts.",
+        "Past Perfect": "The inquiry revealed that the firm had participated in jobbery long before the audit began.",
+        "Past Perfect Continuous": "Officials had been ignoring the jobbery until the public outcry became impossible to suppress.",
+        "Simple Future": "New regulations will prevent such instances of jobbery in the future.",
+        "Future Continuous": "The auditors will be reviewing past files to see if the firm will be committing jobbery again.",
+        "Future Perfect": "By next year, the authorities will have eliminated the systemic jobbery from the department.",
+        "Future Perfect Continuous": "By the end of the inquiry, the board will have been tracking this jobbery for over a decade."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "wheedle",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the word 'wheedle'?",
+      "options": [
+        "To employ flattery or coaxing to persuade someone to do something",
+        "To argue loudly and aggressively in a public setting",
+        "To weave intricate patterns into cloth or tapestry",
+        "To wander aimlessly without any clear destination"
+      ],
+      "correct_answer": "To employ flattery or coaxing to persuade someone to do something",
+      "accepted_answers": [
+        "To employ flattery or coaxing to persuade someone to do something"
+      ],
+      "meaning": "To use flattery or cajolery in order to persuade someone to do something or give one something.",
+      "explanation": "Wheedle describes a rhetorical or communicative tactic involving charm and sweet-talk to influence another party's actions.",
+      "tenses": {
+        "Simple Present": "She tries to wheedle extra favors from her supervisor.",
+        "Present Continuous": "He is trying to wheedle his way into getting a promotion.",
+        "Present Perfect": "They have wheedled permission out of the committee.",
+        "Present Perfect Continuous": "She has been trying to wheedle an invitation all evening.",
+        "Simple Past": "He wheedled the secret recipe from the baker.",
+        "Past Continuous": "She was wheedling her brother to lend her the car when I walked in.",
+        "Past Perfect": "They had wheedled the concession before management noticed.",
+        "Past Perfect Continuous": "She had been wheedling him for hours before he finally agreed.",
+        "Simple Future": "You will wheedle nothing from him with that attitude.",
+        "Future Continuous": "She will be wheedling the manager for a discount tomorrow.",
+        "Future Perfect": "By tomorrow, he will have wheedled approval from the director.",
+        "Future Perfect Continuous": "She will have been wheedling him for days by the time he signs."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "bursitis",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In a medical context, what does the term 'bursitis' refer to?",
+      "options": [
+        "Inflammation of the fluid-filled sacs that cushion joints",
+        "A sudden narrowing of the bronchial airways during exercise",
+        "The hardening of arterial walls due to plaque accumulation",
+        "An abnormal overgrowth of cells in the lymphatic system"
+      ],
+      "correct_answer": "Inflammation of the fluid-filled sacs that cushion joints",
+      "accepted_answers": [
+        "Inflammation of the fluid-filled sacs that cushion joints"
+      ],
+      "meaning": "Painful inflammation of a bursa, typically one involving the shoulder, knee, or elbow.",
+      "explanation": "Bursitis is a common musculoskeletal condition affecting the bursae, which reduce friction between bones and soft tissues.",
+      "tenses": {
+        "Simple Present": "Bursitis causes significant joint stiffness and discomfort.",
+        "Present Continuous": "Her shoulder bursitis is flaring up during the cold weather.",
+        "Present Perfect": "He has suffered from chronic bursitis for several years.",
+        "Present Perfect Continuous": "She has been dealing with severe bursitis throughout the winter.",
+        "Simple Past": "The athlete developed bursitis after intense repetitive training.",
+        "Past Continuous": "His elbow bursitis was throbbing while he lifted weights.",
+        "Past Perfect": "She had contracted bursitis before changing her workout routine.",
+        "Past Perfect Continuous": "He had been treating his bursitis for months prior to the surgery.",
+        "Simple Future": "Physical therapy will prevent bursitis from returning.",
+        "Future Continuous": "Doctors will be monitoring his bursitis during recovery.",
+        "Future Perfect": "By next month, the bursitis will have healed completely.",
+        "Future Perfect Continuous": "She will have been managing her bursitis for a decade by next year."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "nativism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In historical, cultural, and sociological contexts, what does 'nativism' refer to?",
+      "options": [
+        "A political policy promoting the interests of native inhabitants against those of immigrants",
+        "The artistic movement celebrating indigenous folk crafts over industrial design",
+        "A linguistic theory claiming all human languages share a universal native grammar",
+        "The economic practice of favoring domestically manufactured goods over foreign imports"
+      ],
+      "correct_answer": "A political policy promoting the interests of native inhabitants against those of immigrants",
+      "accepted_answers": [
+        "A political policy promoting the interests of native inhabitants against those of immigrants"
+      ],
+      "meaning": "A sociopolitical policy or attitude protecting the interests of established native-born inhabitants against immigrants.",
+      "explanation": "Nativism frequently surges during periods of economic anxiety or rapid demographic shifts, resulting in restrictive immigration policies.",
+      "tenses": {
+        "Simple Present": "Rising economic anxiety often fuels political nativism in urban centers.",
+        "Present Continuous": "Sociologists are studying how cultural nativism manifests in modern voting patterns.",
+        "Present Perfect": "Historians have documented several distinct waves of nativism in the nineteenth century.",
+        "Present Perfect Continuous": "Researchers have been tracking the resurgence of nativist rhetoric across multiple nations.",
+        "Simple Past": "The legislative body enacted strict quotas driven by intense nativism.",
+        "Past Continuous": "Political commentators were debating the rise of nativism before the election.",
+        "Past Perfect": "Before the coalition collapsed, nativism had poisoned the diplomatic negotiations.",
+        "Past Perfect Continuous": "Critics had been warning about creeping nativism for several election cycles.",
+        "Simple Future": "Future historians will examine how economic downturns triggered regional nativism.",
+        "Future Continuous": "Policy experts will be analyzing the impact of nativism on global trade agreements.",
+        "Future Perfect": "By next decade, shifting demographics will have altered the landscape of political nativism.",
+        "Future Perfect Continuous": "By the conference date, scholars will have been debating the roots of nativism for days."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "penal",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following contexts best illustrates the meaning of the adjective 'penal'?",
+      "options": [
+        "Relating to the punishment, sentencing, or imprisonment of offenders under the law",
+        "Pertaining to financial compensation awarded in civil property disputes",
+        "Involving the procedural rules governing parliamentary debate",
+        "Describing an administrative decree issued by an executive branch official"
+      ],
+      "correct_answer": "Relating to the punishment, sentencing, or imprisonment of offenders under the law",
+      "accepted_answers": [
+        "Relating to the punishment, sentencing, or imprisonment of offenders under the law"
+      ],
+      "meaning": "Relating to, used for, or prescribing the punishment of offenders under a legal system.",
+      "explanation": "The term 'penal' comes from the Latin word for punishment and is commonly used in phrases like 'penal code', 'penal institution', and 'penal reform'.",
+      "tenses": {
+        "Simple Present": "The new penal code introduces stricter sentencing guidelines for white-collar crimes.",
+        "Present Continuous": "Lawmakers are reforming the archaic penal system to emphasize rehabilitation.",
+        "Present Perfect": "The commission has overhauled the entire state penal framework this year.",
+        "Present Perfect Continuous": "Human rights advocates have been challenging harsh penal conditions for decades.",
+        "Simple Past": "The magistrate imposed a severe penal sanction on the convicted smuggler.",
+        "Past Continuous": "Legal scholars were debating the expansion of the penal code during the conference.",
+        "Past Perfect": "The government had revised the penal statutes before international observers arrived.",
+        "Past Perfect Continuous": "Reformers had been pushing for penal modernization throughout the legislative session.",
+        "Simple Future": "Parliament will debate the proposed amendments to the national penal code tomorrow.",
+        "Future Continuous": "Judges will be applying the updated penal regulations starting next month.",
+        "Future Perfect": "By next year, lawmakers will have restructured the nation's penal institutions.",
+        "Future Perfect Continuous": "By the end of the term, the committee will have been reviewing penal policies for months."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "tithe",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which of the following best defines a 'tithe' in a historical and cultural context?",
+      "options": [
+        "A one-tenth part of annual produce or earnings, formerly taken as a tax for support of the church",
+        "A formal treaty signed between warring nations to establish permanent borders",
+        "A traditional folk dance performed during spring agricultural festivals",
+        "A rigid social caste system that dictates occupational duties"
+      ],
+      "correct_answer": "A one-tenth part of annual produce or earnings, formerly taken as a tax for support of the church",
+      "accepted_answers": [
+        "A one-tenth part of annual produce or earnings, formerly taken as a tax for support of the church"
+      ],
+      "meaning": "One tenth of annual produce or earnings, formerly taken as a tax for the support of the church and clergy.",
+      "explanation": "Historically, a tithe was a mandatory or voluntary contribution of ten percent of one's income or agricultural yield.",
+      "tenses": {
+        "Simple Present": "The parishioner pays his tithe to the local cathedral every month.",
+        "Present Continuous": "The community is collecting its annual tithe for charity.",
+        "Present Perfect": "She has contributed her tithe faithfully for decades.",
+        "Present Perfect Continuous": "They have been offering their tithe to support the monastery.",
+        "Simple Past": "Villagers offered a tithe of their harvest to the temple.",
+        "Past Continuous": "The steward was gathering the tithe when the storm struck.",
+        "Past Perfect": "He had paid his tithe before the fiscal year ended.",
+        "Past Perfect Continuous": "They had been paying a tithe to the diocese for generations.",
+        "Simple Future": "The congregation will provide its tithe for the new sanctuary.",
+        "Future Continuous": "Parishioners will be bringing their tithe during the morning service.",
+        "Future Perfect": "By next spring, the church will have collected every scheduled tithe.",
+        "Future Perfect Continuous": "They will have been contributing their tithe for twenty years."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "detritus",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the scientific term 'detritus' signify?",
+      "options": [
+        "Waste or debris of any kind, particularly organic matter resulting from decomposition",
+        "The luminous trail left by a meteor burning up in the upper atmosphere",
+        "A precise measurement of atmospheric pressure in meteorological instruments",
+        "The underground network of fungal hyphae connecting forest trees"
+      ],
+      "correct_answer": "Waste or debris of any kind, particularly organic matter resulting from decomposition",
+      "accepted_answers": [
+        "Waste or debris of any kind, particularly organic matter resulting from decomposition"
+      ],
+      "meaning": "Dead organic material, such as plant and animal matter, broken down by decomposers.",
+      "explanation": "In ecology and earth sciences, detritus refers to particulate waste, fragments, or debris resulting from natural breakdown or destruction.",
+      "tenses": {
+        "Simple Present": "Organic detritus accumulates rapidly on the forest floor.",
+        "Present Continuous": "The river current is carrying various types of detritus downstream.",
+        "Present Perfect": "Storm winds have scattered urban detritus across the highway.",
+        "Present Perfect Continuous": "Microorganisms have been breaking down the detritus for weeks.",
+        "Simple Past": "The floodwaters left behind thick layers of detritus.",
+        "Past Continuous": "Workers were clearing away the detritus after the demolition.",
+        "Past Perfect": "The cleanup crew had removed all the detritus before sunset.",
+        "Past Perfect Continuous": "Waves had been washing marine detritus onto the shore all morning.",
+        "Simple Future": "Scavengers will consume the remaining detritus in the ecosystem.",
+        "Future Continuous": "Tides will be depositing coastal detritus along the beach tomorrow.",
+        "Future Perfect": "By tomorrow morning, street sweepers will have cleared the detritus.",
+        "Future Perfect Continuous": "Decomposers will have been processing the detritus for months."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "joule",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In physics and thermodynamics, which term refers to the standard international unit of energy, work, or amount of heat?",
+      "options": [
+        "Joule",
+        "Jansky",
+        "Joule-thomson",
+        "Junction"
+      ],
+      "correct_answer": "Joule",
+      "accepted_answers": [
+        "Joule"
+      ],
+      "meaning": "The SI unit of work or energy, equal to the work done by a force of one newton when its point of application moves a distance of one metre in the direction of the force.",
+      "explanation": "Named after the English physicist James Prescott Joule, a joule is the fundamental unit for quantifying energy, mechanical work, and heat within the International System of Units.",
+      "tenses": {
+        "Simple Present": "A single joule represents a very small amount of macroscopic energy in everyday physics experiments.",
+        "Present Continuous": "The laboratory equipment is measuring the energy output precisely in kilojoules.",
+        "Present Perfect": "The research team has calculated the total energy consumption in joules.",
+        "Present Perfect Continuous": "Physicists have been quantifying thermal energy in joules for over a century.",
+        "Simple Past": "James Prescott Joule established the mechanical equivalent of heat in the nineteenth century.",
+        "Past Continuous": "The sensor was recording electrical energy in joules when the power fluctuated.",
+        "Past Perfect": "The technician had measured the exact output in joules before the engine overheated.",
+        "Past Perfect Continuous": "The apparatus had been tracking energy dissipation in joules throughout the entire thermal trial.",
+        "Simple Future": "The next experiment will measure energy dissipation in joules.",
+        "Future Continuous": "The automated system will be logging power output in joules during the test phase.",
+        "Future Perfect": "By tomorrow, the laboratory will have recorded millions of joules of thermal energy.",
+        "Future Perfect Continuous": "By the end of the long-term trial, the turbine will have been generating power measured in joules continuously."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "keen",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"keen\"?",
+      "options": [
+        "eager",
+        "dull",
+        "slow",
+        "vague"
+      ],
+      "correct_answer": "eager",
+      "accepted_answers": [
+        "eager"
+      ],
+      "meaning": "Having or showing eagerness or enthusiasm.",
+      "explanation": "\"Eager\" is a direct synonym for \"keen\" when expressing intense enthusiasm or interest. The other options describe slowness, dullness, or lack of clarity."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "delusional",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"delusional\"?",
+      "options": [
+        "mistaken",
+        "rational",
+        "lucid",
+        "sensible"
+      ],
+      "correct_answer": "mistaken",
+      "accepted_answers": [
+        "mistaken"
+      ],
+      "meaning": "Characterized by or holding false beliefs or judgments about reality.",
+      "explanation": "\"Mistaken\" shares the core property of being incorrect or flawed in judgment. Rational, lucid, and sensible represent the exact opposites of being ungrounded in reality."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "liquidation",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"liquidation\"?",
+      "options": [
+        "winding-up",
+        "accumulation",
+        "consolidation",
+        "investment"
+      ],
+      "correct_answer": "winding-up",
+      "accepted_answers": [
+        "winding-up"
+      ],
+      "meaning": "The process of bringing a business to an end and distributing its assets to claimants.",
+      "explanation": "\"Winding-up\" is the exact financial and legal term synonymous with business liquidation. Accumulation, consolidation, and investment denote building up assets rather than dissolving them."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "fabrication",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"fabrication\"?",
+      "options": [
+        "construction",
+        "destruction",
+        "omission",
+        "preservation"
+      ],
+      "correct_answer": "construction",
+      "accepted_answers": [
+        "construction"
+      ],
+      "meaning": "The action or process of manufacturing or building something.",
+      "explanation": "\"Construction\" is a direct architectural and technical synonym for fabrication. Destruction, omission, and preservation refer to entirely different processes."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "overlordship",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"overlordship\"?",
+      "options": [
+        "hegemonism",
+        "submission",
+        "equality",
+        "subservience"
+      ],
+      "correct_answer": "hegemonism",
+      "accepted_answers": [
+        "hegemonism"
+      ],
+      "meaning": "The state or condition of exercising supreme political dominance or control over others.",
+      "explanation": "\"Hegemonism\" captures the concept of supreme political or diplomatic dominance. Submission, equality, and subservience denote the opposing viewpoint of being under authority."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: neither-nor-subject",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Neither the manager nor the staff members is present at the meeting.\"",
+      "options": [
+        "Neither the manager",
+        "nor the staff members",
+        "is present",
+        "at the meeting."
+      ],
+      "correct_answer": "is present",
+      "accepted_answers": [
+        "is present"
+      ],
+      "meaning": "Corrected: Neither the manager nor the staff members are present at the meeting.",
+      "explanation": "When using neither/nor, the verb must agree with the subject closest to it; since 'members' is plural, the verb must be 'are'."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "prepositional-collocation: differ-from",
+      "part_of_speech": "Grammar • Prepositions",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The results of this study differ to those published in the previous journal.\"",
+      "options": [
+        "The results",
+        "of this study",
+        "differ to",
+        "those published in the previous journal."
+      ],
+      "correct_answer": "differ to",
+      "accepted_answers": [
+        "differ to"
+      ],
+      "meaning": "Corrected: The results of this study differ from those published in the previous journal.",
+      "explanation": "The verb 'differ' conventionally takes the preposition 'from', not 'to', when indicating a distinction between two things."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "prepositional-collocation: consistent-with",
+      "part_of_speech": "Grammar • Prepositions",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The new company policy / is completely consistent / to the established / regulatory guidelines.\"",
+      "options": [
+        "The new company policy ",
+        "is completely consistent ",
+        "to the established ",
+        "regulatory guidelines."
+      ],
+      "correct_answer": "to the established ",
+      "accepted_answers": [
+        "to the established "
+      ],
+      "meaning": "Corrected: The new company policy is completely consistent with the established regulatory guidelines.",
+      "explanation": "The adjective 'consistent' idiomatically takes the preposition 'with', not 'to'. The other parts of the sentence are grammatically sound."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "phrasal-verb: result-in-error",
+      "part_of_speech": "Grammar • Phrasal Verbs",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Careless financial planning / will inevitably result / to severe losses / for the investors.\"",
+      "options": [
+        "Careless financial planning ",
+        "will inevitably result ",
+        "to severe losses ",
+        "for the investors."
+      ],
+      "correct_answer": "to severe losses ",
+      "accepted_answers": [
+        "to severe losses "
+      ],
+      "meaning": "Corrected: Careless financial planning will inevitably result in severe losses for the investors.",
+      "explanation": "The phrasal verb 'result in' indicates consequence, whereas 'result from' indicates cause; 'result to' is incorrect in standard English."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "conditional-sentence: mixed-past-present",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"If she had accepted / the overseas promotion last year, / she will be living / in London right now.\"",
+      "options": [
+        "If she had accepted ",
+        "the overseas promotion last year, ",
+        "she will be living ",
+        "in London right now."
+      ],
+      "correct_answer": "she will be living ",
+      "accepted_answers": [
+        "she will be living "
+      ],
+      "meaning": "Corrected: If she had accepted the overseas promotion last year, she would be living in London right now.",
+      "explanation": "In this mixed conditional sentence combining a past unreal condition ('had accepted') with a present result ('right now'), the apodosis requires 'would be living' instead of 'will be living'."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Conciliation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The process of stopping someone from being angry or winning them over through peaceful measures.\"",
+      "options": [
+        "Conciliation",
+        "Confrontation",
+        "Containment",
+        "Capitulation"
+      ],
+      "correct_answer": "Conciliation",
+      "accepted_answers": [
+        "Conciliation"
+      ],
+      "meaning": "The action of mediating between two parties to end a dispute.",
+      "explanation": "Conciliation refers to the act of placating or pacifying. Distractors like confrontation or capitulation imply conflict escalation or surrender, respectively."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "unanimity",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A state of complete agreement reached by all members of a legislative or governing body.\"",
+      "options": [
+        "unanimity",
+        "uniformity",
+        "unison",
+        "unity"
+      ],
+      "correct_answer": "unanimity",
+      "accepted_answers": [
+        "unanimity"
+      ],
+      "meaning": "The state of being in full agreement.",
+      "explanation": "Unanimity specifically refers to a collective accord in a formal or legal setting, whereas uniformity refers to consistency, unison to simultaneous action, and unity to the state of being one."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Whistleblowing",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The act of an employee exposing information or activity within an organization that is deemed illegal or unethical.\"",
+      "options": [
+        "Whistleblowing",
+        "Warranting",
+        "Witnessing",
+        "Withholding"
+      ],
+      "correct_answer": "Whistleblowing",
+      "accepted_answers": [
+        "Whistleblowing"
+      ],
+      "meaning": "Reporting misconduct to authorities to ensure organizational accountability.",
+      "explanation": "Whistleblowing is the standard term for internal disclosure of malfeasance. The other options refer to legal authorization, observation, or concealment."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Buttress",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"To provide structural support or reinforcement to a wall or an argument.\"",
+      "options": [
+        "Buttress",
+        "Bulwark",
+        "Batten",
+        "Burl"
+      ],
+      "correct_answer": "Buttress",
+      "accepted_answers": [
+        "Buttress"
+      ],
+      "meaning": "A projecting support of stone or brick built against a wall.",
+      "explanation": "A buttress provides physical stability. Distractors like bulwark (a defensive wall) or batten (a strip of wood) serve different functions."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Superconductivity",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A phenomenon of exactly zero electrical resistance and expulsion of magnetic flux fields occurring in certain materials when cooled below a characteristic critical temperature.\"",
+      "options": [
+        "Superconductivity",
+        "Superfluidity",
+        "Supersaturation",
+        "Superposition"
+      ],
+      "correct_answer": "Superconductivity",
+      "accepted_answers": [
+        "Superconductivity"
+      ],
+      "meaning": "The state of a material exhibiting no electrical resistance.",
+      "explanation": "Superconductivity describes the electrical property, whereas superfluidity relates to liquid flow and superposition to quantum mechanics."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "A Freudian slip",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"A Freudian slip\"",
+      "options": [
+        "An unintentional error regarded as revealing subconscious feelings",
+        "A clever joke that relies on wordplay and irony",
+        "A sudden loss of memory during a social interaction",
+        "A deliberate attempt to mislead someone in conversation"
+      ],
+      "correct_answer": "An unintentional error regarded as revealing subconscious feelings",
+      "accepted_answers": [
+        "An unintentional error regarded as revealing subconscious feelings"
+      ],
+      "meaning": "A mistake in speech that is thought to disclose a hidden thought.",
+      "explanation": "If someone accidentally calls their boss 'Mom', it is often humorously labeled a Freudian slip."
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "pull rank",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"pull rank\"",
+      "options": [
+        "To use one's official position or superior authority to gain an advantage over others",
+        "To resign from a high-ranking corporate or government board position",
+        "To evaluate employee performance according to rigid numerical scores",
+        "To follow standard bureaucratic protocols strictly without questioning"
+      ],
+      "correct_answer": "To use one's official position or superior authority to gain an advantage over others",
+      "accepted_answers": [
+        "To use one's official position or superior authority to gain an advantage over others"
+      ],
+      "meaning": "To take advantage of a higher position or seniority to command obedience or secure a personal privilege.",
+      "explanation": "In governance and organizational ethics, pulling rank bypasses fair procedures by leveraging hierarchy rather than merit. For example, the senior official tried to pull rank to override the compliance officer's veto."
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "a blank slate",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"a blank slate\"",
+      "options": [
+        "a state of unblemished artistic potential",
+        "a canvas requiring heavy texture",
+        "a critique that lacks critical substance",
+        "an unfinished architectural blueprint"
+      ],
+      "correct_answer": "a state of unblemished artistic potential",
+      "accepted_answers": [
+        "a state of unblemished artistic potential"
+      ],
+      "meaning": "A fresh start or a situation where nothing has been predetermined, common in aesthetic theory.",
+      "explanation": "In art criticism, referring to a work as a blank slate implies the artist is beginning without prior constraints or baggage. It suggests pure possibility rather than a lack of skill."
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "A clean bill of health",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"A clean bill of health\"",
+      "options": [
+        "An official statement that someone or something is healthy or in good condition",
+        "A medical report detailing a chronic or terminal illness",
+        "A set of strict instructions for maintaining physical fitness",
+        "A period of recovery after a major surgical procedure"
+      ],
+      "correct_answer": "An official statement that someone or something is healthy or in good condition",
+      "accepted_answers": [
+        "An official statement that someone or something is healthy or in good condition"
+      ],
+      "meaning": "Confirmation that a person or organization is functioning perfectly.",
+      "explanation": "After the audit, the company received a clean bill of health, indicating that its financial practices were sound."
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "canary in the coal mine",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"canary in the coal mine\"",
+      "options": [
+        "an early warning of potential danger",
+        "a fragile creature in a harsh environment",
+        "a method for testing air purity",
+        "a symbol of natural preservation"
+      ],
+      "correct_answer": "an early warning of potential danger",
+      "accepted_answers": [
+        "an early warning of potential danger"
+      ],
+      "meaning": "An advanced indicator of a coming crisis or hazardous condition.",
+      "explanation": "Historically, miners used canaries to detect carbon monoxide before it affected humans. The idiom now functions as a metaphor for any predictive signal of imminent environmental or systemic failure."
+    }
+  ]
+}
