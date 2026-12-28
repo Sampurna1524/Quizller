@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-29",
+  "title": "Daily 30-Question English Challenge — 2026-12-29",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Rehabilitation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In a medical context, what does 'rehabilitation' mean?",
+      "options": [
+        "The sudden and unexpected onset of an acute disease",
+        "The process of restoring someone to health or normal life through training and therapy",
+        "The surgical removal of damaged tissue from an organ",
+        "The medical diagnosis of a genetic disorder"
+      ],
+      "correct_answer": "The process of restoring someone to health or normal life through training and therapy",
+      "accepted_answers": [
+        "The process of restoring someone to health or normal life through training and therapy"
+      ],
+      "meaning": "The action of restoring someone to health or normal life through training and therapy after imprisonment, addiction, or illness.",
+      "explanation": "Rehabilitation focuses on recovery and helping patients regain physical or mental independence.",
+      "tenses": {
+        "Simple Present": "Rehabilitation helps patients regain their physical strength after surgery.",
+        "Present Continuous": "The athlete is currently undergoing rigorous rehabilitation at the clinic.",
+        "Present Perfect": "She has completed her rehabilitation program with flying colors.",
+        "Present Perfect Continuous": "He has been attending rehabilitation sessions every single morning.",
+        "Simple Past": "The hospital offered comprehensive rehabilitation to all accident survivors last year.",
+        "Past Continuous": "She was attending physical rehabilitation when the snowstorm hit.",
+        "Past Perfect": "He had finished his cardiac rehabilitation before returning to work.",
+        "Past Perfect Continuous": "They had been planning the rehabilitation center expansion for months before approval.",
+        "Simple Future": "The new facility will provide advanced rehabilitation services next month.",
+        "Future Continuous": "The physical therapist will be guiding patients through their rehabilitation routine tomorrow afternoon.",
+        "Future Perfect": "By next winter, the clinic will have treated hundreds of patients through its rehabilitation program.",
+        "Future Perfect Continuous": "By next year, the medical team will have been running the rehabilitation ward for a full decade."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Empathy",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines 'empathy' in psychology?",
+      "options": [
+        "The ability to understand and share the feelings of another person",
+        "The tendency to isolate oneself from social interactions",
+        "The psychological need for constant validation from peers",
+        "The fear of public speaking and social judgment"
+      ],
+      "correct_answer": "The ability to understand and share the feelings of another person",
+      "accepted_answers": [
+        "The ability to understand and share the feelings of another person"
+      ],
+      "meaning": "The ability to emotionally understand what other people feel, see things from their point of view, and imagine yourself in their place.",
+      "explanation": "Empathy allows individuals to connect deeply with others by sensing their emotional states.",
+      "tenses": {
+        "Simple Present": "True empathy builds strong connections between individuals.",
+        "Present Continuous": "The counselor is demonstrating deep empathy during the therapy session.",
+        "Present Perfect": "She has shown remarkable empathy toward every client she has met.",
+        "Present Perfect Continuous": "Psychologists have been studying empathy and its neurological basis for decades.",
+        "Simple Past": "He displayed unexpected empathy when his colleague shared the bad news.",
+        "Past Continuous": "She was expressing genuine empathy while listening to the troubled teenager.",
+        "Past Perfect": "They had cultivated a culture of mutual empathy long before the crisis began.",
+        "Past Perfect Continuous": "The researchers had been evaluating empathy levels in children for over five years.",
+        "Simple Future": "The training workshop will foster greater empathy among the staff members.",
+        "Future Continuous": "The team leaders will be practicing active empathy during the upcoming conflict resolution seminars.",
+        "Future Perfect": "By the end of the course, students will have developed a much deeper sense of empathy.",
+        "Future Perfect Continuous": "By next year, the institute will have been researching empathy patterns for an entire generation."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Legisprudence",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What is the primary definition of 'legisprudence'?",
+      "options": [
+        "The theoretical study of legislation and the principles of statutory interpretation",
+        "The enforcement of municipal bylaws by local authorities",
+        "The complete abolition of all historical civil statutes",
+        "The practice of drafting contracts without legal counsel"
+      ],
+      "correct_answer": "The theoretical study of legislation and the principles of statutory interpretation",
+      "accepted_answers": [
+        "The theoretical study of legislation and the principles of statutory interpretation"
+      ],
+      "meaning": "The philosophy, science, or study of legislation, examining how laws are made, justified, and interpreted.",
+      "explanation": "Legisprudence combines 'legislation' and 'jurisprudence' to focus specifically on the theoretical underpinnings of statutory law rather than general common law or executive decrees.",
+      "tenses": {
+        "Simple Present": "Legisprudence offers deep insights into how modern parliaments draft statutes.",
+        "Present Continuous": "The academic committee is examining legisprudence to improve statutory clarity.",
+        "Present Perfect": "Scholars have advanced legisprudence significantly over the past decade.",
+        "Present Perfect Continuous": "Researchers have been debating legisprudence principles since the new constitutional amendment passed.",
+        "Simple Past": "The professor lectured on legisprudence during yesterday's seminar.",
+        "Past Continuous": "Students were discussing legisprudence when the bell rang.",
+        "Past Perfect": "The university had offered legisprudence courses long before the curriculum reform.",
+        "Past Perfect Continuous": "They had been exploring legisprudence frameworks for months prior to publishing the paper.",
+        "Simple Future": "The department will introduce a new legisprudence module next semester.",
+        "Future Continuous": "Legal experts will be analyzing legisprudence trends at the upcoming symposium.",
+        "Future Perfect": "By next year, the faculty will have published a comprehensive textbook on legisprudence.",
+        "Future Perfect Continuous": "By the end of the term, the class will have been studying legisprudence for four months."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Monism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In philosophy, what does the doctrine of 'monism' assert?",
+      "options": [
+        "That reality consists of a single substance, principle, or ultimate reality",
+        "That the universe is governed by two opposing cosmic forces of equal power",
+        "That human knowledge is entirely derived from sensory experience alone",
+        "That multiple independent dimensions exist simultaneously without interaction"
+      ],
+      "correct_answer": "That reality consists of a single substance, principle, or ultimate reality",
+      "accepted_answers": [
+        "That reality consists of a single substance, principle, or ultimate reality"
+      ],
+      "meaning": "A theory or doctrine that denies the existence of a distinction or duality in some sphere, such as that between matter and mind, holding that the body and mind are a single substance.",
+      "explanation": "Monism opposes dualism by arguing that everything in the universe reduces to one fundamental reality.",
+      "tenses": {
+        "Simple Present": "Monism posits that mind and matter are fundamentally the same substance.",
+        "Present Continuous": "The professor is explaining monism to the advanced philosophy seminar.",
+        "Present Perfect": "Philosophers have debated monism and dualism for centuries.",
+        "Present Perfect Continuous": "Scholars have been analyzing various forms of monism throughout modern academic history.",
+        "Simple Past": "Spinoza championed a unique form of philosophical monism in the seventeenth century.",
+        "Past Continuous": "The lecturer was discussing metaphysical monism when the fire alarm interrupted.",
+        "Past Perfect": "By the time the conference began, the author had published three essays on monism.",
+        "Past Perfect Continuous": "The academic community had been debating neutral monism for years before the breakthrough paper.",
+        "Simple Future": "The upcoming symposium will explore monism in contemporary metaphysics.",
+        "Future Continuous": "Philosophers will be debating the implications of monism at the upcoming annual convention.",
+        "Future Perfect": "By next semester, the department will have covered both monism and dualism thoroughly.",
+        "Future Perfect Continuous": "By graduation, the graduate students will have been studying monism across multiple philosophical traditions for two years."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Subjugate",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Choose the most appropriate word for the sentence: 'The conquering empire sought to entirely ______ the neighboring tribes through a combination of military might and economic blockades.'",
+      "options": [
+        "subjugate",
+        "subvert",
+        "subsidize",
+        "supplement"
+      ],
+      "correct_answer": "subjugate",
+      "accepted_answers": [
+        "subjugate"
+      ],
+      "meaning": "To bring under control or dominion; to conquer and make subservient.",
+      "explanation": "To 'subjugate' means to force a group or nation under one's absolute control, fitting the theme of conflict, diplomacy, and leadership.",
+      "tenses": {
+        "Simple Present": "Tyrannical regimes often attempt to subjugate peaceful neighboring populations.",
+        "Present Continuous": "The invading army is working to subjugate the remaining provinces.",
+        "Present Perfect": "History shows how powerful states have subjugated smaller territories.",
+        "Present Perfect Continuous": "The coalition has been trying to subjugate the rebel forces for months.",
+        "Simple Past": "The emperor subjugated rival kingdoms during his lengthy campaign.",
+        "Past Continuous": "The dictator was trying to subjugate political opponents when the revolution began.",
+        "Past Perfect": "By the time peace talks started, the occupying forces had already subjugated the region.",
+        "Past Perfect Continuous": "They had been striving to subjugate the coastal tribes for years before achieving victory.",
+        "Simple Future": "The ruthless commander will attempt to subjugate all dissenting factions.",
+        "Future Continuous": "Next year, the regime will be trying to subjugate newly acquired territories.",
+        "Future Perfect": "By the end of the decade, the conquerors will have subjugated the entire subcontinent.",
+        "Future Perfect Continuous": "By then, the forces will have been attempting to subjugate the valley for five years."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Hapless",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best describes someone who is 'hapless'?",
+      "options": [
+        "Unfortunate, unlucky, and deserving of pity due to constant bad luck",
+        "Arrogant and dismissive of other people's emotional well-being",
+        "Extremely cheerful and optimistic despite harsh circumstances",
+        "Deceitful and cunning in achieving personal goals"
+      ],
+      "correct_answer": "Unfortunate, unlucky, and deserving of pity due to constant bad luck",
+      "accepted_answers": [
+        "Unfortunate, unlucky, and deserving of pity due to constant bad luck"
+      ],
+      "meaning": "Lacking any sort of good fortune; unfortunate or miserable.",
+      "explanation": "Hapless describes a person who is continually plagued by misfortune or bad luck, derived from the archaic root 'hap' meaning luck or chance.",
+      "tenses": {
+        "Simple Present": "The hapless traveler frequently misses his connecting flights.",
+        "Present Continuous": "The hapless manager is struggling to salvage the failed project.",
+        "Present Perfect": "Several hapless investors have lost their life savings in the scam.",
+        "Present Perfect Continuous": "The hapless team has been enduring losing streaks all season.",
+        "Simple Past": "The hapless sailor lost his compass in the fierce storm.",
+        "Past Continuous": "The hapless clerk was weeping when the audit began.",
+        "Past Perfect": "The hapless candidate had already lost three elections before running for mayor.",
+        "Past Perfect Continuous": "The hapless wanderer had been walking for hours without water.",
+        "Simple Future": "That hapless applicant will likely fail the interview without preparation.",
+        "Future Continuous": "The hapless department will be dealing with budget cuts tomorrow.",
+        "Future Perfect": "By next week, the hapless owner will have closed the shop for good.",
+        "Future Perfect Continuous": "By sunset, the hapless hiker will have been stranded for twenty-four hours."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Bellwether",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the context of leadership and diplomacy, what does 'bellwether' refer to?",
+      "options": [
+        "An indicator or predictor of future trends, behaviors, or political outcomes",
+        "A rigid protocol used to maintain diplomatic silence during crises",
+        "A mediator who forces warring factions into an immediate ceasefire",
+        "An aggressive military strategist who initiates surprise offenses"
+      ],
+      "correct_answer": "An indicator or predictor of future trends, behaviors, or political outcomes",
+      "accepted_answers": [
+        "An indicator or predictor of future trends, behaviors, or political outcomes"
+      ],
+      "meaning": "Something that leads or indicates a trend; an indicator or predictor.",
+      "explanation": "Originally referring to the lead sheep of a flock wearing a bell, a bellwether now describes a state, organization, or event that serves as a reliable barometer for broader future shifts.",
+      "tenses": {
+        "Simple Present": "That county traditionally serves as a bellwether for national elections.",
+        "Present Continuous": "Political analysts are watching that swing state as a bellwether for upcoming policy shifts.",
+        "Present Perfect": "The stock market has proven a reliable bellwether for consumer confidence.",
+        "Present Perfect Continuous": "Economists have been tracking housing prices as a bellwether for months.",
+        "Simple Past": "The early voting results acted as a bellwether for the entire campaign.",
+        "Past Continuous": "Experts were monitoring the small district as a bellwether of public sentiment.",
+        "Past Perfect": "The region had established itself as a political bellwether over several decades.",
+        "Past Perfect Continuous": "Analysts had been considering those consumer habits as a bellwether prior to the crash.",
+        "Simple Future": "This upcoming diplomatic summit will act as a bellwether for international relations.",
+        "Future Continuous": "Observers will be watching local election returns as a bellwether for broader changes.",
+        "Future Perfect": "By next year, this tech sector will have served as a bellwether for economic growth.",
+        "Future Perfect Continuous": "By then, researchers will have been utilizing this index as a bellwether for five years."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Oriel",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which architectural feature is best described by the term 'oriel'?",
+      "options": [
+        "A bay window that projects from an upper wall of a building without touching the ground",
+        "A decorative stonework framework supporting stained glass windows",
+        "An arched gateway serving as the primary entrance to a medieval fortress",
+        "A vaulted underground chamber used for storing provisions"
+      ],
+      "correct_answer": "A bay window that projects from an upper wall of a building without touching the ground",
+      "accepted_answers": [
+        "A bay window that projects from an upper wall of a building without touching the ground"
+      ],
+      "meaning": "A form of bay window that is supported by corbels or brackets and projects from an upper story.",
+      "explanation": "An 'oriel' is a specific architectural element referring to an upper-story projecting window, fitting the theme of architecture, craft, and technology.",
+      "tenses": {
+        "Simple Present": "The historic mansion features a stunning oriel overlooking the courtyard.",
+        "Present Continuous": "The restoration crew is carefully repairing the carved stone of the oriel.",
+        "Present Perfect": "The architect has incorporated a traditional oriel into the new design.",
+        "Present Perfect Continuous": "Craftsmen have been restoring that intricate oriel for several weeks.",
+        "Simple Past": "The medieval builders constructed the oriel to maximize morning sunlight.",
+        "Past Continuous": "The mason was installing the decorative brackets beneath the oriel when it rained.",
+        "Past Perfect": "They had already finished the oriel before the main roof was shingled.",
+        "Past Perfect Continuous": "The stonemasons had been carving the window trim for days before the oriel was assembled.",
+        "Simple Future": "The designer will add an oriel to the front facade of the townhouse.",
+        "Future Continuous": "Next week, builders will be mounting the glass panes into the oriel frame.",
+        "Future Perfect": "By the end of the month, workers will have completed the oriel installation.",
+        "Future Perfect Continuous": "By winter, the crew will have been constructing that architectural oriel for nearly a month."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Jobber",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In traditional economics and trade, what does a 'jobber' typically do?",
+      "options": [
+        "A wholesaler or middleman who buys goods in bulk from manufacturers to sell to retailers",
+        "An independent contractor who handles only short-term manual labor tasks",
+        "A government official responsible for auditing corporate tax compliance",
+        "A financial analyst who specializes in speculative currency trading"
+      ],
+      "correct_answer": "A wholesaler or middleman who buys goods in bulk from manufacturers to sell to retailers",
+      "accepted_answers": [
+        "A wholesaler or middleman who buys goods in bulk from manufacturers to sell to retailers"
+      ],
+      "meaning": "A middleman, wholesaler, or dealer who buys large quantities of goods and resells them in smaller lots to retailers.",
+      "explanation": "A 'jobber' is an intermediary in commerce, linking producers with retail outlets, which connects directly to economics, trade, and strategy.",
+      "tenses": {
+        "Simple Present": "The local jobber supplies various retail shops with imported goods.",
+        "Present Continuous": "The textile jobber is negotiating a bulk purchase with the factory owner.",
+        "Present Perfect": "That trusted jobber has distributed hundreds of products this season.",
+        "Present Perfect Continuous": "The entrepreneur has been operating as a successful jobber for over a decade.",
+        "Simple Past": "The merchant acted as a jobber before establishing his own department store.",
+        "Past Continuous": "The jobber was shipping out large crates of merchandise when the market closed.",
+        "Past Perfect": "The buyer had consulted a prominent jobber before placing the inventory order.",
+        "Past Perfect Continuous": "He had been working as a produce jobber for years before retiring from trade.",
+        "Simple Future": "A new trade jobber will supply the upcoming boutique with apparel.",
+        "Future Continuous": "Tomorrow afternoon, the hardware jobber will be delivering supplies to merchants.",
+        "Future Perfect": "By next quarter, the commercial jobber will have expanded his distribution network.",
+        "Future Perfect Continuous": "By next year, she will have been working as an industrial jobber for five years."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Cenotaph",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What is the primary cultural or historical purpose of a 'cenotaph'?",
+      "options": [
+        "To honor and remember a person or group buried elsewhere, serving as an empty tomb",
+        "To mark the exact geographic center point of an ancient city or empire",
+        "To store sacred manuscripts and relics belonging to a monastic order",
+        "To function as an open-air amphitheater for public dramatic performances"
+      ],
+      "correct_answer": "To honor and remember a person or group buried elsewhere, serving as an empty tomb",
+      "accepted_answers": [
+        "To honor and remember a person or group buried elsewhere, serving as an empty tomb"
+      ],
+      "meaning": "A monument erected in honor of a person or group whose remains are buried elsewhere.",
+      "explanation": "A 'cenotaph' is a commemorative empty tomb designed to honor the fallen or missing, deeply rooted in history, culture, and societal remembrance.",
+      "tenses": {
+        "Simple Present": "The city maintains a striking cenotaph in the main plaza for fallen soldiers.",
+        "Present Continuous": "Citizens are laying wreaths at the public cenotaph during the anniversary ceremony.",
+        "Present Perfect": "The government has dedicated a magnificent cenotaph to honor the missing explorers.",
+        "Present Perfect Continuous": "Local historians have been studying the inscriptions on the ancient cenotaph for months.",
+        "Simple Past": "The municipality erected a grand cenotaph following the end of the conflict.",
+        "Past Continuous": "Crowds were gathering around the cenotaph while the memorial speech was being read.",
+        "Past Perfect": "Veterans had already visited the cenotaph before the official parade began.",
+        "Past Perfect Continuous": "The community had been planning the memorial cenotaph for two years prior to its unveiling.",
+        "Simple Future": "The council will construct a new cenotaph in the rebuilt town square.",
+        "Future Continuous": "Citizens will be gathering by the cenotaph to observe a moment of silence tomorrow.",
+        "Future Perfect": "By Remembrance Day, workers will have finished cleaning the historic cenotaph.",
+        "Future Perfect Continuous": "By next year, artisans will have been maintaining the stone cenotaph for a full century."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "Foreshorten",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Foreshorten\"?",
+      "options": [
+        "abridge",
+        "lengthen",
+        "prolong",
+        "expand"
+      ],
+      "correct_answer": "abridge",
+      "accepted_answers": [
+        "abridge"
+      ],
+      "meaning": "To reduce or shorten in duration or scale, or in artistic perspective to draw something closer than it is.",
+      "explanation": "Abridge is the exact synonym for foreshorten in literary and artistic compression. The other options imply making something longer or larger."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "Kleptocracy",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Kleptocracy\"?",
+      "options": [
+        "thievery",
+        "democracy",
+        "republic",
+        "meritocracy"
+      ],
+      "correct_answer": "thievery",
+      "accepted_answers": [
+        "thievery"
+      ],
+      "meaning": "A government whose corrupt leaders use political power to expropriate the wealth of the people.",
+      "explanation": "Thievery captures the fundamental corrupt looting behavior inherent in a kleptocracy. Democracy, republic, and meritocracy refer to legitimate governance systems."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "Wavelength",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Wavelength\"?",
+      "options": [
+        "period",
+        "amplitude",
+        "frequency",
+        "velocity"
+      ],
+      "correct_answer": "period",
+      "accepted_answers": [
+        "period"
+      ],
+      "meaning": "The distance between successive crests of a wave, often used metaphorically to denote a shared phase or cyclic cycle.",
+      "explanation": "Period shares a direct measurement relationship with wave dimensions. Amplitude, frequency, and velocity represent different distinct wave properties."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "Refutation",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Refutation\"?",
+      "options": [
+        "Rebuttal",
+        "Reflection",
+        "Reiterative",
+        "Resonance"
+      ],
+      "correct_answer": "Rebuttal",
+      "accepted_answers": [
+        "Rebuttal"
+      ],
+      "meaning": "The act of proving a statement or theory to be wrong or false.",
+      "explanation": "Rebuttal directly signifies a counter-argument or refutation, whereas reflection, reiterative, and resonance deal with mirroring, repetition, and reverberation respectively."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "Nominalism",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Nominalism\"?",
+      "options": [
+        "particularism",
+        "realism",
+        "essentialism",
+        "platonism"
+      ],
+      "correct_answer": "particularism",
+      "accepted_answers": [
+        "particularism"
+      ],
+      "meaning": "The philosophical view that general or abstract terms exist only as names and that only particular objects exist.",
+      "explanation": "Particularism aligns closely with nominalist ontology, whereas realism, essentialism, and platonism postulate independent existence for universal concepts."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "inversion: negative-adverb",
+      "part_of_speech": "Grammar • Inversion",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Seldom she had encountered such a brilliant display of contemporary abstract art.\"",
+      "options": [
+        "Seldom she had",
+        "encountered such",
+        "a brilliant display",
+        "of contemporary abstract art."
+      ],
+      "correct_answer": "Seldom she had",
+      "accepted_answers": [
+        "Seldom she had"
+      ],
+      "meaning": "Corrected: \"Seldom had she encountered such a brilliant display of contemporary abstract art.\"",
+      "explanation": "When a sentence begins with a restrictive negative adverb like 'seldom', subject-auxiliary inversion is required ('had she' instead of 'she had'). The other three segments are completely correct."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: collective-noun-group",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The committee are unanimous in their decision, / having finalized the new workplace policies / after weeks of intense deliberation / and careful review of all available data.\"",
+      "options": [
+        "The committee are unanimous in their decision, ",
+        "having finalized the new workplace policies ",
+        "after weeks of intense deliberation ",
+        "and careful review of all available data."
+      ],
+      "correct_answer": "The committee are unanimous in their decision, ",
+      "accepted_answers": [
+        "The committee are unanimous in their decision, "
+      ],
+      "meaning": "Corrected: The committee is unanimous in its decision, having finalized the new workplace policies after weeks of intense deliberation and careful review of all available data.",
+      "explanation": "When a collective noun acts as a single unit, it takes a singular verb and singular pronoun, even though the members are acting in harmony ('is unanimous in its'). The remaining segments are grammatically sound."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "prepositional-collocation: comply-with-rules",
+      "part_of_speech": "Grammar • Prepositions",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"All legal experts must comply to",
+      "options": [
+        "All legal experts",
+        "must comply to",
+        "the strict ethical standards",
+        "set by the judicial council."
+      ],
+      "correct_answer": "must comply to",
+      "accepted_answers": [
+        "must comply to"
+      ],
+      "meaning": "Corrected: \"All legal experts must comply with the strict ethical standards set by the judicial council.\"",
+      "explanation": "The verb 'comply' invariably takes the preposition 'with', never 'to'. The other segments correctly maintain proper spelling and syntax."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "comparatives-superlatives: less-fewer-amount",
+      "part_of_speech": "Grammar • Determiners",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Because of the strict methodology required, / there were less primary sources / available for the historical analysis / than the researchers initially expected.\"",
+      "options": [
+        "Because of the strict methodology required, ",
+        "there were less primary sources ",
+        "available for the historical analysis ",
+        "than the researchers initially expected."
+      ],
+      "correct_answer": "there were less primary sources ",
+      "accepted_answers": [
+        "there were less primary sources "
+      ],
+      "meaning": "Corrected: Because of the strict methodology required, there were fewer primary sources available for the historical analysis than the researchers initially expected.",
+      "explanation": "'Primary sources' are countable nouns, so the determiner 'fewer' must be used instead of 'less', which is reserved for uncountable quantities."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "modifier: dangling-modifier-and-parallel-structure",
+      "part_of_speech": "Grammar • Modifiers & Parallelism",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Having finalized the quarterly report, the conference room was booked by the team, / and they proceeded to present / their findings to the board / with exceptional clarity.\"",
+      "options": [
+        "Having finalized the quarterly report, the conference room was booked by the team,",
+        "and they proceeded to present",
+        "their findings to the board",
+        "with exceptional clarity."
+      ],
+      "correct_answer": "Having finalized the quarterly report, the conference room was booked by the team,",
+      "accepted_answers": [
+        "Having finalized the quarterly report, the conference room was booked by the team,"
+      ],
+      "meaning": "Corrected: Having finalized the quarterly report, the team booked the conference room, and they proceeded to present their findings to the board with exceptional clarity.",
+      "explanation": "This segment contains a classic dangling modifier: the participial phrase 'Having finalized the quarterly report' incorrectly modifies 'the conference room' rather than the intended doer of the action, the team. The other three segments are grammatically sound."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Binary",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Relating to, composed of, or involving two things or parts.\"",
+      "options": [
+        "Unary",
+        "Binary",
+        "Ternary",
+        "Plural"
+      ],
+      "correct_answer": "Binary",
+      "accepted_answers": [
+        "Binary"
+      ],
+      "meaning": "Relating to or consisting of two parts or divisions.",
+      "explanation": "Binary derives from the Latin 'binarius' meaning two by two, perfectly fitting a dual system. The other options refer to one, three, or many parts respectively."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "Diffusion",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The spreading of something more widely, such as thermal energy or gas particles from a region of higher concentration.\"",
+      "options": [
+        "Osmosis",
+        "Diffusion",
+        "Convection",
+        "Radiation"
+      ],
+      "correct_answer": "Diffusion",
+      "accepted_answers": [
+        "Diffusion"
+      ],
+      "meaning": "The net movement of molecules from a region of higher concentration to a region of lower concentration.",
+      "explanation": "Diffusion describes the widespread dispersal of particles through random motion, whereas osmosis specifically refers to solvent movement across a membrane."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Metaphor",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A figure of speech in which a word or phrase is applied to an object or action to which it is not literally applicable in order to suggest a resemblance.\"",
+      "options": [
+        "Metaphor",
+        "Simile",
+        "Oxymoron",
+        "Hyperbole"
+      ],
+      "correct_answer": "Metaphor",
+      "accepted_answers": [
+        "Metaphor"
+      ],
+      "meaning": "A rhetorical trope making an implicit comparison between two unrelated things.",
+      "explanation": "A metaphor equates two different concepts directly without using comparative words like 'like' or 'as' (which would make it a simile)."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Diorama",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A three-dimensional miniature or full-size scene representing a landscape, historical event, or fictional setting, often built inside a display case.\"",
+      "options": [
+        "Diorama",
+        "Dome",
+        "Drydock",
+        "Depot"
+      ],
+      "correct_answer": "Diorama",
+      "accepted_answers": [
+        "Diorama"
+      ],
+      "meaning": "A model representing a scene with three-dimensional figures.",
+      "explanation": "A diorama specifically denotes a miniature staged scene, whereas a dome is an architectural roof structure, a drydock is a basin for servicing ships, and a depot is a storage facility."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Verification",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The process of establishing the truth, accuracy, or validity of something through rigorous examination or evidence.\"",
+      "options": [
+        "Falsification",
+        "Verification",
+        "Speculation",
+        "Presumption"
+      ],
+      "correct_answer": "Verification",
+      "accepted_answers": [
+        "Verification"
+      ],
+      "meaning": "The action of confirming or substantiating the truth or accuracy of a claim.",
+      "explanation": "Verification anchors abstract reasoning and epistemology by demanding proof, whereas speculation or presumption relies on unverified assumptions."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "Rest on one's laurels",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"Rest on one's laurels\"",
+      "options": [
+        "To sleep deeply after a long journey",
+        "To be satisfied with past successes and stop working hard for future ones",
+        "To decorate a workspace with traditional academic symbols",
+        "To mourn the loss of an important historic victory"
+      ],
+      "correct_answer": "To be satisfied with past successes and stop working hard for future ones",
+      "accepted_answers": [
+        "To be satisfied with past successes and stop working hard for future ones"
+      ],
+      "meaning": "To become complacent due to previous achievements.",
+      "explanation": "Originating from ancient Greek traditions where victors were crowned with laurel wreaths, 'resting on one's laurels' implies living off past glory rather than striving anew. Example: 'Despite winning the championship last year, the team cannot afford to rest on their laurels.'"
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "Tip of the iceberg",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"Tip of the iceberg\"",
+      "options": [
+        "A frozen hazard obstructing sea navigation",
+        "A small, visible part of a much larger, complex problem or situation",
+        "The coldest point experienced during a severe winter storm",
+        "An insignificant detail that can be safely ignored"
+      ],
+      "correct_answer": "A small, visible part of a much larger, complex problem or situation",
+      "accepted_answers": [
+        "A small, visible part of a much larger, complex problem or situation"
+      ],
+      "meaning": "A small clue or aspect revealing a vast underlying reality.",
+      "explanation": "Just as most of an iceberg remains hidden underwater, initial discoveries often represent only a fraction of a deeper issue. Example: 'Finding those minor accounting errors was merely the tip of the iceberg.'"
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "Passing the torch",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"Passing the torch\"",
+      "options": [
+        "Abandoning a difficult project midway through execution",
+        "Handing over responsibility, leadership, or heritage to a successor",
+        "Destroying historical artifacts to prevent their study",
+        "Illuminating a dark path during a midnight ceremony"
+      ],
+      "correct_answer": "Handing over responsibility, leadership, or heritage to a successor",
+      "accepted_answers": [
+        "Handing over responsibility, leadership, or heritage to a successor"
+      ],
+      "meaning": "To transfer authority or control to the next generation.",
+      "explanation": "Drawing from relay races and ancient symbolic flames, passing the torch signifies generational continuity. Example: 'The veteran director decided it was time for passing the torch to a younger filmmaking team.'"
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "critical mass",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"critical mass\"",
+      "options": [
+        "The minimum size or amount required to start or maintain a self-sustaining chain reaction or trend",
+        "The absolute peak weight a scientific structure can physically support before collapse",
+        "An extremely heavy accumulation of data that causes software systems to crash",
+        "The total collective mass of subatomic particles within an unstable nuclear reactor"
+      ],
+      "correct_answer": "The minimum size or amount required to start or maintain a self-sustaining chain reaction or trend",
+      "accepted_answers": [
+        "The minimum size or amount required to start or maintain a self-sustaining chain reaction or trend"
+      ],
+      "meaning": "The threshold point at which a process or system becomes self-sustaining.",
+      "explanation": "Originally stemming from nuclear physics, the idiom is now widely used in social and economic contexts to describe when a movement achieves enough momentum to continue growing on its own."
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "Crossing the Rubicon",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"Crossing the Rubicon\"",
+      "options": [
+        "Navigating a treacherous river during an unexpected seasonal flood",
+        "Making an irrevocable commitment to a risky course of action",
+        "Treating former adversaries with unexpected diplomatic warmth",
+        "Establishing a permanent trade route across national borders"
+      ],
+      "correct_answer": "Making an irrevocable commitment to a risky course of action",
+      "accepted_answers": [
+        "Making an irrevocable commitment to a risky course of action"
+      ],
+      "meaning": "Passing a point of no return with decisive consequence.",
+      "explanation": "Referring to Julius Caesar's march across the Rubicon river in 49 BC, which ignited civil war and left no turning back, the phrase marks a definitive threshold. Example: 'By submitting the lawsuit, the organization was crossing the Rubicon.'"
+    }
+  ]
+}

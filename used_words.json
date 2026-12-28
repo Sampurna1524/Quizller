@@ -449,7 +449,27 @@
     "Vignettist",
     "Interlocution",
     "Brocade",
-    "Hypocaust"
+    "Hypocaust",
+    "Rehabilitation",
+    "Empathy",
+    "Legisprudence",
+    "Monism",
+    "Subjugate",
+    "Hapless",
+    "Bellwether",
+    "Oriel",
+    "Jobber",
+    "Cenotaph",
+    "Foreshorten",
+    "Kleptocracy",
+    "Wavelength",
+    "Refutation",
+    "Nominalism",
+    "Binary",
+    "Diffusion",
+    "Metaphor",
+    "Diorama",
+    "Verification"
   ],
   "used_idioms": [
     "turn the corner",
@@ -521,7 +541,12 @@
     "raise the roof",
     "beat a dead horse",
     "corner the market",
-    "reach a plea bargain"
+    "reach a plea bargain",
+    "Rest on one's laurels",
+    "Tip of the iceberg",
+    "Passing the torch",
+    "critical mass",
+    "Crossing the Rubicon"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -593,6 +618,11 @@
     "prepositional-collocation: look-forward-to",
     "prepositional-collocation: capable-of",
     "modifier: advanced-misplaced-parallel",
-    "compound-noun-plural: editor-in-chief"
+    "compound-noun-plural: editor-in-chief",
+    "inversion: negative-adverb",
+    "subject-verb-agreement: collective-noun-group",
+    "prepositional-collocation: comply-with-rules",
+    "comparatives-superlatives: less-fewer-amount",
+    "modifier: dangling-modifier-and-parallel-structure"
   ]
 }
