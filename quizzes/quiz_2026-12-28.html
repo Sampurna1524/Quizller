@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quizller • 2026-12-28 • 30-Question Daily English Test</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #273449;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-strong: #0284c7;
+      --success: #22c55e;
+      --success-bg: rgba(34, 197, 94, 0.14);
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.14);
+      --warn: #f59e0b;
+      --warn-bg: rgba(245, 158, 11, 0.14);
+      --beginner: #10b981;
+      --intermediate: #3b82f6;
+      --advanced: #a855f7;
+      --expert: #f97316;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: linear-gradient(160deg, #0b1120 0%, #0f172a 55%, #172554 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: rgba(30, 41, 59, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .date-pill {
+      font-size: 13px;
+      color: var(--muted);
+      background: var(--surface-2);
+      padding: 5px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 6px 0 8px;
+      font-size: clamp(22px, 3.2vw, 30px);
+      line-height: 1.25;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .progress-wrap {
+      margin-top: 18px;
+    }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .progress-track {
+      height: 10px;
+      background: #0b1220;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      transition: width 0.25s ease;
+    }
+
+    .question-card {
+      background: rgba(30, 41, 59, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+      transition: border-color 0.2s ease;
+    }
+
+    .question-card.answered {
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .q-num {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--accent);
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .badge-Beginner { color: #6ee7b7; background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.35); }
+    .badge-Intermediate { color: #93c5fd; background: rgba(59, 130, 246, 0.14); border-color: rgba(59, 130, 246, 0.35); }
+    .badge-Advanced { color: #d8b4fe; background: rgba(168, 85, 247, 0.14); border-color: rgba(168, 85, 247, 0.35); }
+    .badge-Expert { color: #fdba74; background: rgba(249, 115, 22, 0.14); border-color: rgba(249, 115, 22, 0.35); }
+    .badge-type { color: #cbd5e1; background: var(--surface-2); border-color: var(--border); }
+    .badge-cat-vocabulary { color: #7dd3fc; background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.35); }
+    .badge-cat-synonym { color: #5eead4; background: rgba(20, 184, 166, 0.14); border-color: rgba(20, 184, 166, 0.35); }
+    .badge-cat-error_spotting { color: #fda4af; background: rgba(244, 63, 94, 0.14); border-color: rgba(244, 63, 94, 0.35); }
+    .badge-cat-one_word { color: #fde047; background: rgba(234, 179, 8, 0.14); border-color: rgba(234, 179, 8, 0.35); }
+    .badge-cat-idiom { color: #c4b5fd; background: rgba(139, 92, 246, 0.14); border-color: rgba(139, 92, 246, 0.35); }
+
+    .section-banner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin: 26px 0 12px;
+      padding: 12px 16px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+    }
+
+    .section-banner:first-child {
+      margin-top: 4px;
+    }
+
+    .section-banner-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .section-banner-sub {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .q-prompt {
+      font-size: 16.5px;
+      font-weight: 500;
+      margin: 0 0 16px;
+      color: var(--text);
+      white-space: pre-line;
+    }
+
+    .options-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .option-label:hover {
+      border-color: var(--accent);
+      background: #2d3d56;
+    }
+
+    .option-label input[type="radio"] {
+      margin-top: 4px;
+      accent-color: var(--accent);
+      transform: scale(1.15);
+      cursor: pointer;
+    }
+
+    .fill-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .meaning-hint {
+      font-size: 13.5px;
+      color: #bae6fd;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 10px;
+      padding: 8px 12px;
+    }
+
+    .fill-input {
+      width: 100%;
+      padding: 12px 14px;
+      font-size: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #0f172a;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .fill-input:focus {
+      border-color: var(--accent);
+    }
+
+    .hint-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(56, 189, 248, 0.12);
+    }
+
+    .hint-text {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .actions-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 22px;
+      padding: 18px 22px;
+      background: rgba(30, 41, 59, 0.95);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      color: #fff;
+      border: none;
+      padding: 13px 26px;
+      border-radius: 12px;
+      font-size: 15.5px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(14, 165, 233, 0.28);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.08);
+    }
+
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .results-section {
+      margin-top: 32px;
+    }
+
+    .score-banner {
+      background: rgba(30, 41, 59, 0.96);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 28px;
+      margin-bottom: 22px;
+    }
+
+    .score-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .score-big {
+      font-size: clamp(30px, 5vw, 44px);
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+    }
+
+    .stat-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .stat-val {
+      font-size: 18px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .section-title {
+      font-size: 21px;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .review-card {
+      background: rgba(30, 41, 59, 0.94);
+      border: 1px solid var(--border);
+      border-left-width: 5px;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+
+    .review-card.status-correct { border-left-color: var(--success); }
+    .review-card.status-incorrect { border-left-color: var(--danger); }
+    .review-card.status-skipped { border-left-color: var(--warn); }
+
+    .status-pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .status-pill.correct { color: #86efac; background: var(--success-bg); }
+    .status-pill.incorrect { color: #fca5a5; background: var(--danger-bg); }
+    .status-pill.skipped { color: #fcd34d; background: var(--warn-bg); }
+
+    .answer-compare {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 12px 0;
+    }
+
+    .compare-box {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .compare-box small {
+      display: block;
+      color: var(--muted);
+      font-size: 11.5px;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .compare-val {
+      font-weight: 600;
+      font-size: 15px;
+      word-break: break-word;
+    }
+
+    .word-meta {
+      font-size: 14px;
+      color: #cbd5e1;
+      background: var(--surface-2);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-top: 8px;
+    }
+
+    .tenses-word-card {
+      background: rgba(30, 41, 59, 0.94);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+    }
+
+    .tenses-word-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+
+    .tenses-word-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 0;
+    }
+
+    .tenses-word-meaning {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .tense-groups {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+    }
+
+    .tense-group {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .tense-group h4 {
+      margin: 0 0 10px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .tense-item {
+      margin-bottom: 10px;
+      font-size: 13.5px;
+    }
+
+    .tense-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .tense-name {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .tense-sentence {
+      color: var(--text);
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        color: #000;
+        padding: 0;
+      }
+      .actions-bar, .hint-row, #quiz-form-wrap, .score-actions {
+        display: none !important;
+      }
+      .hero, .score-banner, .review-card, .tenses-word-card, .tense-group, .compare-box, .stat-box, .word-meta {
+        background: #fff !important;
+        color: #000 !important;
+        border-color: #cbd5e1 !important;
+        box-shadow: none !important;
+      }
+      .tenses-word-title, .score-big, .tense-group h4, .brand {
+        color: #0f172a !important;
+      }
+      .subtitle, .tense-name, .stat-label, .compare-box small, .tenses-word-meaning {
+        color: #475569 !important;
+      }
+      .tense-sentence {
+        color: #000 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="brand">Quizller Daily English</span>
+        <span class="date-pill" id="quiz-date"></span>
+      </div>
+      <h1 id="quiz-title"></h1>
+      <p class="subtitle" id="quiz-subtitle">Solve all MCQs and submit to view your full scorecard and all 12 tenses for vocabulary words.</p>
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="progress-label">0 answered</span>
+          <span id="progress-pct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <div id="quiz-form-wrap">
+      <div id="questions-container"></div>
+      <div class="actions-bar">
+        <span id="submit-note" class="subtitle">Ready when you are — unanswered questions are marked as skipped.</span>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="btn-secondary" id="clear-btn">Clear Answers</button>
+          <button type="button" class="btn-primary" id="submit-btn">Submit Test &amp; View Answers</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="results-section" class="results-section hidden">
+      <div class="score-banner">
+        <div class="score-top">
+          <div>
+            <div class="stat-label">Your Scorecard</div>
+            <div class="score-big" id="score-big">0 / 10 (0%)</div>
+            <div class="subtitle" id="score-summary"></div>
+          </div>
+          <div class="score-actions" style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn-secondary" id="whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" style="text-decoration:none; display:inline-flex; align-items:center;">Share on WhatsApp</a>
+            <button type="button" class="btn-secondary" id="copy-score-btn">Copy Score</button>
+            <button type="button" class="btn-secondary hidden" id="share-btn">Share…</button>
+            <button type="button" class="btn-secondary" id="retake-btn">Retake Quiz</button>
+            <button type="button" class="btn-primary" id="print-btn">Print / Save PDF</button>
+          </div>
+        </div>
+        <div class="breakdown-grid" id="breakdown-grid"></div>
+      </div>
+
+      <h2 class="section-title">Answer Scorecard (Your Answer vs. Correct Answer)</h2>
+      <div id="review-container"></div>
+
+      <h2 class="section-title" id="tenses-heading">All 12 Tenses — Example Sentences for Vocabulary Words</h2>
+      <div id="tenses-container"></div>
+    </section>
+  </div>
+
+  <script>
+    const QUIZ_DATA = {"date": "2026-12-28", "title": "Daily 30-Question English Challenge — 2026-12-28", "questions": [{"id": 1, "category": "vocabulary", "word": "Cogitation", "part_of_speech": "noun", "difficulty": "Intermediate", "type": "mcq", "prompt": "Which of the following terms refers to the action of thinking deeply about something; contemplation or deliberation?", "options": ["Cogitation", "Corroboration", "Calibration", "Collusion"], "correct_answer": "Cogitation", "accepted_answers": ["Cogitation"], "meaning": "The action of thinking deeply about something; contemplation.", "explanation": "Cogitation describes deep, focused mental thought or philosophical reflection, making it the accurate term for abstract reasoning.", "tenses": {"Simple Present": "Deep cogitation often leads to profound philosophical breakthroughs.", "Present Continuous": "The philosopher is engaged in intense cogitation regarding ethics.", "Present Perfect": "His nightly cogitation has produced several brilliant essays.", "Present Perfect Continuous": "She has been maintaining a state of quiet cogitation for hours.", "Simple Past": "Their combined cogitation resolved a complex theoretical puzzle.", "Past Continuous": "He was deep in cogitation when the phone interrupted him.", "Past Perfect": "After hours of cogitation, they had finalized their abstract framework.", "Past Perfect Continuous": "She had been pursuing deep cogitation before the meeting began.", "Simple Future": "Tomorrow's seminar will require rigorous cogitation from all participants.", "Future Continuous": "At this time next week, we will be focusing our cogitation on metaphysics.", "Future Perfect": "By sunset, he will have completed his deep cogitation on the topic.", "Future Perfect Continuous": "By next month, the think tank will have been engaged in this cogitation for a year."}}, {"id": 2, "category": "vocabulary", "word": "Revetment", "part_of_speech": "noun", "difficulty": "Intermediate", "type": "mcq", "prompt": "In architecture and civil engineering, what is a 'revetment'?", "options": ["A retaining wall or facing of masonry built to support a bank or earthwork", "A decorative wooden paneling fixed to the lower part of interior walls", "A central horizontal beam supporting roof rafters", "A vaulted ceiling structure used in classical basilicas"], "correct_answer": "A retaining wall or facing of masonry built to support a bank or earthwork", "accepted_answers": ["A retaining wall or facing of masonry built to support a bank or earthwork"], "meaning": "A retaining wall or supportive facing of stone, concrete, or other materials used to protect an embankment or earthwork from erosion.", "explanation": "A revetment is a structural reinforcement feature widely used in civil engineering and military architecture to stabilize slopes.", "tenses": {"Simple Present": "The stone revetment protects the riverbank from severe erosion.", "Present Continuous": "The construction crew is building a concrete revetment along the coastline.", "Present Perfect": "Engineers have completed the rock revetment ahead of the storm season.", "Present Perfect Continuous": "Workers have been reinforcing the revetment for the past three weeks.", "Simple Past": "The ancient city erected a massive timber revetment to hold back the hillside.", "Past Continuous": "The builders were setting the stones for the revetment when the rain started.", "Past Perfect": "They had secured the slope with a sturdy revetment before the floods hit.", "Past Perfect Continuous": "The contractors had been repairing the stone revetment all morning before inspecting it.", "Simple Future": "The municipality will construct a new stone revetment next spring.", "Future Continuous": "The crew will be assembling the metal revetment panels throughout tomorrow.", "Future Perfect": "By next month, the engineers will have finished the entire coastal revetment.", "Future Perfect Continuous": "By autumn, the workers will have been maintaining the revetment for five straight years."}}, {"id": 3, "category": "vocabulary", "word": "Undercutting", "part_of_speech": "verb", "difficulty": "Intermediate", "type": "mcq", "prompt": "In the context of structural engineering and woodworking, what does 'undercutting' primarily refer to?", "options": ["The process of removing material from beneath an overhang or edge", "The application of decorative paint to a finished surface", "The reinforcement of a beam with steel plating", "The alignment of foundation blocks at a right angle"], "correct_answer": "The process of removing material from beneath an overhang or edge", "accepted_answers": ["The process of removing material from beneath an overhang or edge"], "meaning": "To cut away material from the underside of an object or edge, often to create a recess or decorative relief.", "explanation": "Undercutting is a technique used in craftsmanship and architecture to create depth or functional clearance by removing material from beneath an established surface.", "tenses": {"Simple Present": "The carpenter uses undercutting to create a shadow line.", "Present Continuous": "She is undercutting the molding to allow for thermal expansion.", "Present Perfect": "The mason has finished undercutting the stone archway.", "Present Perfect Continuous": "They have been undercutting the timber joints all morning.", "Simple Past": "The sculptor undercut the marble base to add delicate detail.", "Past Continuous": "He was undercutting the wooden block when the tool slipped.", "Past Perfect": "The craftsman had completed the undercutting before the varnish was applied.", "Past Perfect Continuous": "They had been undercutting the structure for hours before the break.", "Simple Future": "The apprentice will start undercutting the beam tomorrow.", "Future Continuous": "The team will be undercutting the foundation as part of the renovation.", "Future Perfect": "By noon, the builder will have finished undercutting the entire frame.", "Future Perfect Continuous": "By next week, the team will have been undercutting that section for three days."}}, {"id": 4, "category": "vocabulary", "word": "Urbanization", "part_of_speech": "noun", "difficulty": "Advanced", "type": "mcq", "prompt": "Which term describes the societal shift where a growing proportion of a population moves from rural areas to densely populated cities?", "options": ["Urbanization", "Utilitarianism", "Usurpation", "Unification"], "correct_answer": "Urbanization", "accepted_answers": ["Urbanization"], "meaning": "The process by which large numbers of people permanently concentrate in relatively small areas, forming cities.", "explanation": "Urbanization captures the widespread socio-economic transition of populations migrating from agrarian countrysides to metropolitan hubs.", "tenses": {"Simple Present": "Urbanization transforms cultural norms and infrastructure across developing nations.", "Present Continuous": "Rapid urbanization is reshaping the demographic landscape of the region.", "Present Perfect": "Unprecedented urbanization has placed immense pressure on municipal resources.", "Present Perfect Continuous": "Sociologists have been studying how urbanization has been shifting community structures for decades.", "Simple Past": "Industrialization accelerated urbanization throughout the nineteenth century.", "Past Continuous": "Massive urbanization was driving profound social changes while the policy was debated.", "Past Perfect": "Before the new zoning laws passed, unplanned urbanization had already strained public transit.", "Past Perfect Continuous": "Economists noted that continuous urbanization had been altering land value for years prior to the crash.", "Simple Future": "Future urbanization will demand smarter urban planning and sustainable architecture.", "Future Continuous": "Next decade, experts predict that urban expansion will be testing municipal capacities continuously.", "Future Perfect": "By 2050, complete urbanization will have transformed most remaining rural enclaves.", "Future Perfect Continuous": "By the end of the century, planners will have been managing urban growth for generations."}}, {"id": 5, "category": "vocabulary", "word": "Gerrymander", "part_of_speech": "verb", "difficulty": "Advanced", "type": "mcq", "prompt": "Which of the following terms describes the practice of manipulating the boundaries of an electoral constituency so as to favor one party or class?", "options": ["Gerrymander", "Filibuster", "Porkbarrel", "Bicameralism"], "correct_answer": "Gerrymander", "accepted_answers": ["Gerrymander"], "meaning": "To manipulate the boundary lines of an electoral constituency to favor a specific political party or class.", "explanation": "To gerrymander means to unfairly redraw district lines for political advantage. It is a well-known term in legal, ethical, and governance discussions regarding fair democratic representation.", "tenses": {"Simple Present": "Politicians often gerrymander districts to secure permanent majorities.", "Present Continuous": "The committee is currently trying to gerrymander voting zones before the midterms.", "Present Perfect": "Lawmakers have gerrymandered the region for decades to suppress opposing voices.", "Present Perfect Continuous": "Activists have been fighting laws that gerrymander districts unfairly.", "Simple Past": "The state legislature gerrymandered the electoral map last night.", "Past Continuous": "They were actively trying to gerrymander the district when the court intervened.", "Past Perfect": "The party had gerrymandered the boundaries before the new census data arrived.", "Past Perfect Continuous": "By the time the lawsuit was filed, local officials had been gerrymander-ing maps for years.", "Simple Future": "The ruling party will likely gerrymander the upcoming voting precincts.", "Future Continuous": "Next month, the council will be reviewing how officials might gerrymander the new zones.", "Future Perfect": "By next term, they will have gerrymandered every major urban district.", "Future Perfect Continuous": "By the next census, politicians will have been attempting to gerrymander these borders for a generation."}}, {"id": 6, "category": "vocabulary", "word": "Neutralization", "part_of_speech": "noun", "difficulty": "Advanced", "type": "mcq", "prompt": "In the context of international relations, conflict, and diplomacy, what does 'neutralization' typically mean?", "options": ["The complete economic embargo of a hostile nation", "The official designation of a territory as neutral in conflicts through international agreement", "The rapid escalation of military forces along a contested border", "The secret negotiation of a bilateral trade treaty"], "correct_answer": "The official designation of a territory as neutral in conflicts through international agreement", "accepted_answers": ["The official designation of a territory as neutral in conflicts through international agreement"], "meaning": "The act of giving a nation or territory a permanently neutral status by international treaty, prohibiting it from participating in wars.", "explanation": "In diplomatic strategy, neutralization ensures that a buffer state or region remains free from military alliances and armed conflicts.", "tenses": {"Simple Present": "Diplomatic neutralization often prevents regional conflicts from expanding.", "Present Continuous": "The envoys are discussing the neutralization of the disputed border zone.", "Present Perfect": "World leaders have achieved the neutralization of the small buffer state.", "Present Perfect Continuous": "Delegates have been negotiating the neutralization agreement for months.", "Simple Past": "The treaty established the permanent neutralization of the island nation.", "Past Continuous": "The council was considering the neutralization of the territory during the summit.", "Past Perfect": "They had secured the neutralization of the region before hostilities broke out.", "Past Perfect Continuous": "Diplomats had been working toward the neutralization of the zone for years.", "Simple Future": "The upcoming conference will address the neutralization of the contested sector.", "Future Continuous": "Negotiators will be debating the terms of neutralization throughout the week.", "Future Perfect": "By next year, the alliance will have ratified the neutralization pact.", "Future Perfect Continuous": "By the end of the decade, arbiters will have been overseeing the neutralization process for ten years."}}, {"id": 7, "category": "vocabulary", "word": "Noetic", "part_of_speech": "adjective", "difficulty": "Advanced", "type": "mcq", "prompt": "Which of the following best describes something that is 'noetic'?", "options": ["Relating to mental activity or the intellect", "Characterized by chaotic emotional outbursts", "Pertaining to the physical structure of geological strata", "Governed by strictly empirical, measurable data"], "correct_answer": "Relating to mental activity or the intellect", "accepted_answers": ["Relating to mental activity or the intellect"], "meaning": "Relating to or associated with mental activity, intellect, or the process of knowing.", "explanation": "Derived from the Greek word 'noētikos', noetic refers to things pertaining to the mind or the intellect, often used in philosophical discussions about consciousness.", "tenses": {"Simple Present": "This noetic insight transforms his entire worldview.", "Present Continuous": "The professor is analyzing the noetic dimensions of the text.", "Present Perfect": "Researchers have explored the noetic quality of human perception.", "Present Perfect Continuous": "Philosophers have been debating noetic functions for centuries.", "Simple Past": "The essay examined the noetic roots of modern logic.", "Past Continuous": "The scholar was pondering the noetic implications of the theory.", "Past Perfect": "The author had defined the noetic state in his early work.", "Past Perfect Continuous": "They had been discussing noetic theories until the meeting ended.", "Simple Future": "The lecture will cover the noetic aspects of cognition.", "Future Continuous": "The students will be studying noetic frameworks next semester.", "Future Perfect": "By the end of the term, the class will have mastered these noetic concepts.", "Future Perfect Continuous": "By next year, the researchers will have been investigating noetic phenomena for a decade."}}, {"id": 8, "category": "vocabulary", "word": "Haughtiness", "part_of_speech": "noun", "difficulty": "Expert", "type": "mcq", "prompt": "Which character trait refers to an overt display of pride, arrogance, and a disdainful attitude toward others perceived as inferior?", "options": ["Haughtiness", "Hesitancy", "Hostility", "Humility"], "correct_answer": "Haughtiness", "accepted_answers": ["Haughtiness"], "meaning": "The appearance or quality of being arrogantly superior and disdainful.", "explanation": "Haughtiness describes a superior demeanor that looks down upon others with aloofness and conceit.", "tenses": {"Simple Present": "His haughtiness alienates potential allies in the diplomatic corps.", "Present Continuous": "She is displaying unfortunate haughtiness during the negotiations.", "Present Perfect": "Unchecked success has fostered a deep haughtiness in his leadership style.", "Present Perfect Continuous": "Critics have been noting his growing haughtiness throughout the election cycle.", "Simple Past": "Her haughtiness offended everyone attending the royal banquet.", "Past Continuous": "He was exhibiting unnecessary haughtiness while addressing the staff.", "Past Perfect": "Before the scandal broke, his haughtiness had isolated him completely.", "Past Perfect Continuous": "Observers felt he had been cultivating that haughtiness for years.", "Simple Future": "Such overt haughtiness will eventually invite public backlash.", "Future Continuous": "He will be showing his usual haughtiness during tomorrow's debate.", "Future Perfect": "By the time he retires, his haughtiness will have alienated his entire department.", "Future Perfect Continuous": "For years, critics will have been attributing his downfall to his unyielding haughtiness."}}, {"id": 9, "category": "vocabulary", "word": "Fungibility", "part_of_speech": "noun", "difficulty": "Expert", "type": "mcq", "prompt": "In economics and finance, what property describes assets or commodities that are mutually interchangeable and indistinguishable from each other?", "options": ["Fiduciary", "Fragility", "Fungibility", "Feasibility"], "correct_answer": "Fungibility", "accepted_answers": ["Fungibility"], "meaning": "The property of a good or a commodity whose individual units are interchangeable and capable of mutual substitution.", "explanation": "Fungibility ensures that one unit of an asset (such as a barrel of oil or a dollar bill) is worth exactly as much as another unit of the same asset.", "tenses": {"Simple Present": "Fungibility allows standard currency to be exchanged without loss of value.", "Present Continuous": "Market analysts are currently debating the fungibility of digital tokens.", "Present Perfect": "Cryptocurrency adoption has transformed how economists view asset fungibility.", "Present Perfect Continuous": "Regulators have been questioning the fungibility of certain private financial instruments.", "Simple Past": "The unique serial numbers compromised the fungibility of the rare bonds.", "Past Continuous": "Economists were evaluating the fungibility of the gold reserves during the crisis.", "Past Perfect": "Once the commodities were commingled, their fungibility had been established.", "Past Perfect Continuous": "Traders had been debating asset fungibility for hours before the market opened.", "Simple Future": "New regulations will clarify the fungibility requirements for digital assets.", "Future Continuous": "Financial experts will be testing asset fungibility across international exchanges.", "Future Perfect": "By next quarter, the platform will have ensured the complete fungibility of its tokens.", "Future Perfect Continuous": "By the end of the year, auditors will have been verifying asset fungibility across all accounts."}}, {"id": 10, "category": "vocabulary", "word": "Effrontery", "part_of_speech": "noun", "difficulty": "Expert", "type": "mcq", "prompt": "What does the word 'effrontery' most nearly mean?", "options": ["Insolent or impertinent behavior", "Extreme physical exhaustion", "A sudden burst of creativity", "Cautious and secretive planning"], "correct_answer": "Insolent or impertinent behavior", "accepted_answers": ["Insolent or impertinent behavior"], "meaning": "Impertinent or disrespectful boldness; audacity.", "explanation": "Effrontery refers to shameless boldness or brazen disrespect. It describes a character trait or attitude where someone behaves with shocking audacity.", "tenses": {"Simple Present": "He exhibits astonishing effrontery when questioned about his conflicts of interest.", "Present Continuous": "She is displaying unwarranted effrontery during the disciplinary hearing.", "Present Perfect": "The intern has shown remarkable effrontery by talking back to the CEO.", "Present Perfect Continuous": "Management has been enduring his constant effrontery for months.", "Simple Past": "The suspect had the effrontery to mock the judge in open court.", "Past Continuous": "He was showing incredible effrontery while refusing to answer basic questions.", "Past Perfect": "She had demonstrated such effrontery that her colleagues refused to work with her.", "Past Perfect Continuous": "They had been tolerating his effrontery for far too long before firing him.", "Simple Future": "Future whistleblowers will likely face institutional effrontery when reporting misconduct.", "Future Continuous": "The board will be evaluating his effrontery during tomorrow's review.", "Future Perfect": "By the end of the trial, he will have displayed every form of legal effrontery imaginable.", "Future Perfect Continuous": "By next year, critics will have been condemning his corporate effrontery for a decade."}}, {"id": 11, "category": "synonym", "word": "enjoin", "part_of_speech": "verb", "difficulty": "Intermediate", "type": "mcq", "prompt": "Which word in the options is the synonym of \"enjoin\"?", "options": ["direct", "abandon", "disregard", "forgive"], "correct_answer": "direct", "accepted_answers": ["direct"], "meaning": "To instruct or urge (someone) to do something; to order or command.", "explanation": "\"Direct\" is a direct synonym because both involve authoritatively instructing someone. The other options imply ignoring, leaving, or pardoning, which are antonymous or unrelated."}, {"id": 12, "category": "synonym", "word": "cobblestone", "part_of_speech": "noun", "difficulty": "Intermediate", "type": "mcq", "prompt": "Which word in the options is the synonym of \"cobblestone\"?", "options": ["paver", "shingle", "timber", "beam"], "correct_answer": "paver", "accepted_answers": ["paver"], "meaning": "A naturally rounded stone used for paving roads or surfaces.", "explanation": "\"Paver\" shares the architectural purpose of surfacing roads or walkways, making it the closest synonym among the structural materials listed."}, {"id": 13, "category": "synonym", "word": "rationalism", "part_of_speech": "noun", "difficulty": "Advanced", "type": "mcq", "prompt": "Which word in the options is the synonym of \"rationalism\"?", "options": ["intellectualism", "mysticism", "sentimentality", "superstition"], "correct_answer": "intellectualism", "accepted_answers": ["intellectualism"], "meaning": "The practice or principle of basing opinions and actions on reason and knowledge rather than on religious belief or emotional response.", "explanation": "\"Intellectualism\" aligns closely with rationalism by emphasizing mental reasoning. The other options rely on emotion, belief without proof, or irrational ideas."}, {"id": 14, "category": "synonym", "word": "paradigm", "part_of_speech": "noun", "difficulty": "Advanced", "type": "mcq", "prompt": "Which word in the options is the synonym of \"paradigm\"?", "options": ["archetype", "anomaly", "aberration", "discord"], "correct_answer": "archetype", "accepted_answers": ["archetype"], "meaning": "A typical example or pattern of something; a model.", "explanation": "\"Archetype\" means a model or original pattern, acting as a direct synonym for paradigm. Anomaly and aberration represent deviations from a standard."}, {"id": 15, "category": "synonym", "word": "ionosphere", "part_of_speech": "noun", "difficulty": "Expert", "type": "mcq", "prompt": "Which word in the options is the synonym of \"ionosphere\"?", "options": ["thermosphere", "lithosphere", "troposphere", "hydrosphere"], "correct_answer": "thermosphere", "accepted_answers": ["thermosphere"], "meaning": "The layer of the earth's atmosphere that contains a high concentration of ions and free electrons and is able to reflect radio waves.", "explanation": "The ionosphere largely coincides with the thermosphere in terms of atmospheric layers. The other spheres refer to water, solid earth, or the lowest atmospheric layer."}, {"id": 16, "category": "error_spotting", "word": "prepositional-collocation: agree-to", "part_of_speech": "Grammar • Prepositions", "difficulty": "Intermediate", "type": "mcq", "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"She firmly refused to agreeing with the proposed terms of the contract.\"", "options": ["She firmly refused", "to agreeing with", "the proposed terms", "of the contract."], "correct_answer": "to agreeing with", "accepted_answers": ["to agreeing with"], "meaning": "Corrected: She firmly refused to agree with the proposed terms of the contract.", "explanation": "The infinitive verb structure requires the base form after 'to', making 'to agree' correct instead of the gerund 'agreeing'."}, {"id": 17, "category": "error_spotting", "word": "prepositional-collocation: look-forward-to", "part_of_speech": "Grammar • Prepositions", "difficulty": "Intermediate", "type": "mcq", "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"We are looking forward to meet you at the upcoming conference next month.\"", "options": ["We are looking", "forward to meet", "you at the upcoming", "conference next month."], "correct_answer": "forward to meet", "accepted_answers": ["forward to meet"], "meaning": "Corrected: We are looking forward to meeting you at the upcoming conference next month.", "explanation": "The phrasal verb 'look forward to' requires a gerund (-ing form) as its object, so 'to meet' is incorrect and should be 'to meeting'. The other segments are grammatically correct."}, {"id": 18, "category": "error_spotting", "word": "prepositional-collocation: capable-of", "part_of_speech": "Grammar • Prepositions", "difficulty": "Advanced", "type": "mcq", "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"He proved that he was fully capable for managing the complex department.\"", "options": ["He proved that", "he was fully capable", "for managing the", "complex department."], "correct_answer": "for managing the", "accepted_answers": ["for managing the"], "meaning": "Corrected: He proved that he was fully capable of managing the complex department.", "explanation": "The adjective 'capable' is standardly followed by the preposition 'of', not 'for', when paired with a gerund phrase."}, {"id": 19, "category": "error_spotting", "word": "modifier: advanced-misplaced-parallel", "part_of_speech": "Grammar • Modifiers & Parallelism", "difficulty": "Advanced", "type": "mcq", "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Designed with remarkable precision, / the lead architect evaluated the blueprints / and presented the proposal / before the municipal board last night.\"", "options": ["Designed with remarkable precision,", "the lead architect evaluated the blueprints", "and presented the proposal", "before the municipal board last night."], "correct_answer": "Designed with remarkable precision,", "meaning": "Corrected: The lead architect evaluated the blueprints, which were designed with remarkable precision, and presented the proposal before the municipal board last night.", "explanation": "This is a dangling participial modifier error because the modifier 'Designed with remarkable precision' illogically modifies 'the lead architect' instead of the blueprints."}, {"id": 20, "category": "error_spotting", "word": "compound-noun-plural: editor-in-chief", "part_of_speech": "Grammar • Nouns", "difficulty": "Expert", "type": "mcq", "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"All the editor-in-chiefs gathered to discuss the upcoming publication schedule.\"", "options": ["All the", "editor-in-chiefs", "gathered to discuss", "the upcoming publication schedule."], "correct_answer": "editor-in-chiefs", "accepted_answers": ["editor-in-chiefs"], "meaning": "Corrected: All the editors-in-chief gathered to discuss the upcoming publication schedule.", "explanation": "Compound nouns formed with a head noun followed by a prepositional phrase pluralize the primary noun, making 'editors-in-chief' correct."}, {"id": 21, "category": "one_word", "word": "Narration", "part_of_speech": "noun", "difficulty": "Intermediate", "type": "mcq", "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The act or process of telling a story or delivering a formal spoken account in rhetoric or performance.\"", "options": ["Narration", "Notation", "Negation", "Nomination"], "correct_answer": "Narration", "accepted_answers": ["Narration"], "meaning": "The action or process of narrating a story.", "explanation": "Narration specifically denotes the delivery of a spoken or written account. Notation, negation, and nomination refer to marking, denial, and appointment respectively."}, {"id": 22, "category": "one_word", "word": "Vignettist", "part_of_speech": "noun", "difficulty": "Intermediate", "type": "mcq", "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"An artist or author who specializes in crafting short, evocative literary sketches or descriptive scenes.\"", "options": ["Vocalist", "Visionary", "Vignettist", "Vandals"], "correct_answer": "Vignettist", "accepted_answers": ["Vignettist"], "meaning": "A writer or creator of short sketches or scenes.", "explanation": "A vignettist directly relates to literature and art through the creation of vignettes. Vocalist, visionary, and vandals pertain to singing, foresight, or destruction."}, {"id": 23, "category": "one_word", "word": "Interlocution", "part_of_speech": "noun", "difficulty": "Advanced", "type": "mcq", "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"An act of formal conversation, dialogue, or interchange of remarks within rhetorical discourse.\"", "options": ["Interdiction", "Interlocution", "Interpolation", "Interpellation"], "correct_answer": "Interlocution", "accepted_answers": ["Interlocution"], "meaning": "The act of speaking with others; dialogue or conversational exchange.", "explanation": "Interlocution refers specifically to dialogue in rhetoric. Interdiction means a prohibition, interpolation involves inserting text, and interpellation is a formal questioning."}, {"id": 24, "category": "one_word", "word": "Brocade", "part_of_speech": "noun", "difficulty": "Advanced", "type": "mcq", "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A rich, heavy fabric woven with a raised decorative pattern, traditionally associated with historical textiles and luxury culture.\"", "options": ["Battlement", "Balustrade", "Brocade", "Bouillon"], "correct_answer": "Brocade", "accepted_answers": ["Brocade"], "meaning": "A class of richly decorative shuttle-woven fabrics.", "explanation": "Brocade denotes woven textile art in historical craft. Battlement and balustrade pertain to architecture, while bouillon refers to broth or thread."}, {"id": 25, "category": "one_word", "word": "Hypocaust", "part_of_speech": "noun", "difficulty": "Expert", "type": "mcq", "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"An ancient Roman heating system consisting of an underground furnace that piped hot air beneath the floors of buildings.\"", "options": ["Hydraulics", "Hypocaust", "Helipad", "Heliotrope"], "correct_answer": "Hypocaust", "accepted_answers": ["Hypocaust"], "meaning": "An ancient architectural heating system using flues under the floor.", "explanation": "Hypocaust is the specific technical term for this ancient heating technology. Hydraulics, helipad, and heliotrope describe fluid mechanics, aircraft pads, and plants."}, {"id": 26, "category": "idiom", "word": "take the fifth", "part_of_speech": "idiom", "difficulty": "Intermediate", "type": "mcq", "prompt": "Select the option that best expresses the meaning of the idiom: \"take the fifth\"", "options": ["To exercise the constitutional right to refuse to answer questions in order to avoid self-incrimination", "To demand a fifth portion of an estate during litigation", "To request a fifth postponement of a legal hearing", "To appeal to a higher appellate court for the fifth time"], "correct_answer": "To exercise the constitutional right to refuse to answer questions in order to avoid self-incrimination", "accepted_answers": ["To exercise the constitutional right to refuse to answer questions in order to avoid self-incrimination"], "meaning": "To decline to answer a question on the grounds that the answer might self-incriminate.", "explanation": "Rooted in legal governance (the Fifth Amendment), the idiom means refusing to testify against oneself. Example: 'When questioned about the corporate ledger, the witness chose to take the fifth.'"}, {"id": 27, "category": "idiom", "word": "raise the roof", "part_of_speech": "idiom", "difficulty": "Intermediate", "type": "mcq", "prompt": "Select the option that best expresses the meaning of the idiom: \"raise the roof\"", "options": ["To make an extremely loud and enthusiastic noise or celebration", "To structurally elevate a building during restoration work", "To install new timber rafters on a construction project", "To complain formally to a municipal housing authority"], "correct_answer": "To make an extremely loud and enthusiastic noise or celebration", "accepted_answers": ["To make an extremely loud and enthusiastic noise or celebration"], "meaning": "To be extremely noisy, lively, or enthusiastic.", "explanation": "Though using a structural architectural metaphor, it colloquially means creating a tremendous uproar. Example: 'The cheering crowd in the auditorium threatened to raise the roof.'"}, {"id": 28, "category": "idiom", "word": "beat a dead horse", "part_of_speech": "idiom", "difficulty": "Advanced", "type": "mcq", "prompt": "Select the option that best expresses the meaning of the idiom: \"beat a dead horse\"", "options": ["To waste effort on a point or argument that has already been settled", "To argue aggressively against established legal precedents", "To criticize an incompetent public speaker relentlessly", "To rehash obsolete rhetoric during a diplomatic stalemate"], "correct_answer": "To waste effort on a point or argument that has already been settled", "accepted_answers": ["To waste effort on a point or argument that has already been settled"], "meaning": "To waste energy on a hopeless cause or a matter already decided.", "explanation": "In communication, it refers to needlessly continuing an exhausted debate. Example: 'There is no use debating the clause further; we are just beating a dead horse.'"}, {"id": 29, "category": "idiom", "word": "corner the market", "part_of_speech": "idiom", "difficulty": "Advanced", "type": "mcq", "prompt": "Select the option that best expresses the meaning of the idiom: \"corner the market\"", "options": ["To obtain exclusive control over the supply of a commodity or service", "To build retail shops exclusively on street corners", "To manipulate financial ledgers to avoid corporate taxation", "To dominate international trade negotiations through intimidation"], "correct_answer": "To obtain exclusive control over the supply of a commodity or service", "accepted_answers": ["To obtain exclusive control over the supply of a commodity or service"], "meaning": "To secure a monopoly or complete dominance over a specific type of goods or trade.", "explanation": "Used in economics and strategy, it signifies dominating supply. Example: 'By acquiring the rare mineral reserves, the syndicate managed to corner the market.'"}, {"id": 30, "category": "idiom", "word": "reach a plea bargain", "part_of_speech": "idiom", "difficulty": "Expert", "type": "mcq", "prompt": "Select the option that best expresses the meaning of the idiom: \"reach a plea bargain\"", "options": ["To negotiate an agreement where a defendant pleads guilty to a lesser charge in exchange for concessions", "To beg an ethics committee for leniency during a professional disciplinary hearing", "To appeal a judicial ruling through backchannel diplomatic channels", "To settle a civil contract dispute outside formal court arbitration"], "correct_answer": "To negotiate an agreement where a defendant pleads guilty to a lesser charge in exchange for concessions", "accepted_answers": ["To negotiate an agreement where a defendant pleads guilty to a lesser charge in exchange for concessions"], "meaning": "An agreement between a prosecutor and defendant where the defendant pleads guilty to a reduced charge.", "explanation": "In law and ethics, it represents a negotiated settlement in criminal procedure. Example: 'Rather than facing a lengthy trial, the defense counsel worked to reach a plea bargain.'"}]};
+
+    const TENSE_GROUPS = [
+      {
+        label: "Present Tenses",
+        keys: ["Simple Present", "Present Continuous", "Present Perfect", "Present Perfect Continuous"]
+      },
+      {
+        label: "Past Tenses",
+        keys: ["Simple Past", "Past Continuous", "Past Perfect", "Past Perfect Continuous"]
+      },
+      {
+        label: "Future Tenses",
+        keys: ["Simple Future", "Future Continuous", "Future Perfect", "Future Perfect Continuous"]
+      }
+    ];
+
+    const CATEGORY_LABELS = {
+      vocabulary: "Vocabulary",
+      synonym: "Synonym",
+      error_spotting: "Error Spotting",
+      one_word: "One-Word Substitution",
+      idiom: "Idiom & Phrase"
+    };
+
+    const CATEGORY_DESCRIPTIONS = {
+      vocabulary: "Word meanings, context usage & nuanced definitions",
+      synonym: "Choose the option that is a synonym of the given word",
+      error_spotting: "Select the sentence segment that contains a grammatical error",
+      one_word: "Select the single word that best matches the descriptive sentence",
+      idiom: "Choose the most accurate meaning of the idiom"
+    };
+
+    function getCategory(q) {
+      return q.category || "vocabulary";
+    }
+
+    function formatReviewTitle(q, idx) {
+      const cat = getCategory(q);
+      if (cat === "synonym") return `Q${idx + 1} • Synonym of "${q.word}" (${q.part_of_speech})`;
+      if (cat === "error_spotting") return `Q${idx + 1} • Error Spotting (${q.part_of_speech})`;
+      if (cat === "one_word") return `Q${idx + 1} • One-Word: ${q.word} (${q.part_of_speech})`;
+      if (cat === "idiom") return `Q${idx + 1} • Idiom: "${q.word}"`;
+      return `Q${idx + 1} • Word: ${q.word} (${q.part_of_speech})`;
+    }
+
+    function formatShareLabel(q) {
+      const cat = getCategory(q);
+      if (cat === "error_spotting") return "Error Spotting";
+      if (cat === "synonym") return `Synonym: ${q.word}`;
+      if (cat === "one_word") return `One-Word: ${q.word}`;
+      if (cat === "idiom") return `Idiom: "${q.word}"`;
+      return q.word;
+    }
+
+    const state = {
+      answers: {},
+      submitted: false,
+      shareText: ""
+    };
+
+    function el(tag, className, text) {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined && text !== null) node.textContent = text;
+      return node;
+    }
+
+    function normalizeAnswer(val) {
+      return String(val || "")
+        .trim()
+        .replace(/\s+/g, " ")
+        .toLowerCase();
+    }
+
+    function updateProgress() {
+      const total = QUIZ_DATA.questions.length;
+      let answered = 0;
+      for (const q of QUIZ_DATA.questions) {
+        const val = state.answers[q.id];
+        if (val && String(val).trim() !== "") {
+          answered++;
+        }
+        const card = document.getElementById(`q-card-${q.id}`);
+        if (card) {
+          card.classList.toggle("answered", Boolean(val && String(val).trim() !== ""));
+        }
+      }
+      const pct = total ? Math.round((answered / total) * 100) : 0;
+      document.getElementById("progress-label").textContent = `${answered} of ${total} answered`;
+      document.getElementById("progress-pct").textContent = `${pct}%`;
+      document.getElementById("progress-fill").style.width = `${pct}%`;
+    }
+
+    function renderQuiz() {
+      document.getElementById("quiz-date").textContent = QUIZ_DATA.date;
+      document.getElementById("quiz-title").textContent = QUIZ_DATA.title;
+
+      const total = QUIZ_DATA.questions.length;
+      const categoriesPresent = [...new Set(QUIZ_DATA.questions.map(getCategory))];
+      const hasMultiCategories = categoriesPresent.length > 1;
+      const subtitleEl = document.getElementById("quiz-subtitle");
+      if (subtitleEl) {
+        subtitleEl.textContent = hasMultiCategories
+          ? `${total} MCQs across Vocabulary, Synonyms, Error Spotting, One-Word Substitution & Idioms. Submit to view your full scorecard and 12 tenses for vocabulary words.`
+          : `${total} Intermediate to Difficult MCQ vocabulary questions (Intermediate, Advanced & Expert). Submit to view your full scorecard and all 12 tenses for every word.`;
+      }
+
+      const container = document.getElementById("questions-container");
+      container.innerHTML = "";
+
+      const categoryCounts = {};
+      for (const q of QUIZ_DATA.questions) {
+        const c = getCategory(q);
+        categoryCounts[c] = (categoryCounts[c] || 0) + 1;
+      }
+
+      let lastCategory = null;
+      let sectionNum = 0;
+
+      QUIZ_DATA.questions.forEach((q, idx) => {
+        const cat = getCategory(q);
+        if (hasMultiCategories && cat !== lastCategory) {
+          sectionNum++;
+          lastCategory = cat;
+          const banner = el("div", "section-banner");
+          const left = el("div");
+          left.appendChild(el("h2", "section-banner-title", `Section ${sectionNum}: ${CATEGORY_LABELS[cat] || cat} (${categoryCounts[cat]} Questions)`));
+          if (CATEGORY_DESCRIPTIONS[cat]) {
+            left.appendChild(el("div", "section-banner-sub", CATEGORY_DESCRIPTIONS[cat]));
+          }
+          banner.appendChild(left);
+          container.appendChild(banner);
+        }
+
+        const card = el("article", "question-card");
+        card.id = `q-card-${q.id}`;
+
+        const header = el("div", "q-header");
+        const num = el("span", "q-num", `Question ${idx + 1} of ${total}`);
+        const badges = el("div", "badges");
+        badges.appendChild(el("span", `badge badge-cat-${cat}`, CATEGORY_LABELS[cat] || cat));
+        badges.appendChild(el("span", `badge badge-${q.difficulty}`, q.difficulty));
+        badges.appendChild(el("span", "badge badge-type", q.type === "mcq" ? "MCQ" : "Fill in the Blank"));
+        header.appendChild(num);
+        header.appendChild(badges);
+        card.appendChild(header);
+
+        card.appendChild(el("p", "q-prompt", q.prompt));
+
+        if (q.type === "mcq") {
+          const list = el("div", "options-list");
+          q.options.forEach((opt, optIdx) => {
+            const label = el("label", "option-label");
+            const radio = document.createElement("input");
+            radio.type = "radio";
+            radio.name = `question_${q.id}`;
+            radio.value = opt;
+            radio.checked = state.answers[q.id] === opt;
+            radio.addEventListener("change", () => {
+              state.answers[q.id] = opt;
+              updateProgress();
+            });
+            const letter = String.fromCharCode(65 + optIdx);
+            const span = el("span", "", `${letter}. ${opt}`);
+            label.appendChild(radio);
+            label.appendChild(span);
+            list.appendChild(label);
+          });
+          card.appendChild(list);
+        } else {
+          const fillWrap = el("div", "fill-wrap");
+          if (q.meaning) {
+            const meaningHint = el(
+              "div",
+              "meaning-hint",
+              `Hint (${q.part_of_speech}): ${q.meaning}`
+            );
+            fillWrap.appendChild(meaningHint);
+          }
+
+          const input = document.createElement("input");
+          input.type = "text";
+          input.className = "fill-input";
+          input.placeholder = "Type the missing word here...";
+          input.autocomplete = "off";
+          input.spellcheck = false;
+          input.value = state.answers[q.id] || "";
+          input.addEventListener("input", (e) => {
+            state.answers[q.id] = e.target.value;
+            updateProgress();
+          });
+          fillWrap.appendChild(input);
+
+          const hintRow = el("div", "hint-row");
+          const hintBtn = el("button", "btn-ghost", "Show Letter Hint");
+          hintBtn.type = "button";
+          const hintText = el("span", "hint-text hidden");
+          const cleanWord = String(q.correct_answer || "").trim();
+          const firstChar = cleanWord ? cleanWord[0].toUpperCase() : "?";
+          hintText.textContent = `Starts with "${firstChar}" • ${cleanWord.length} letters`;
+          hintBtn.addEventListener("click", () => {
+            const hidden = hintText.classList.toggle("hidden");
+            hintBtn.textContent = hidden ? "Show Letter Hint" : "Hide Letter Hint";
+          });
+          hintRow.appendChild(hintBtn);
+          hintRow.appendChild(hintText);
+          fillWrap.appendChild(hintRow);
+          card.appendChild(fillWrap);
+        }
+
+        container.appendChild(card);
+      });
+
+      updateProgress();
+    }
+
+    function isQuestionCorrect(q, userAnswer) {
+      const normUser = normalizeAnswer(userAnswer);
+      if (!normUser) return { status: "skipped", correct: false };
+      const accepted = (q.accepted_answers && q.accepted_answers.length ? q.accepted_answers : [q.correct_answer])
+        .map(normalizeAnswer);
+      const isCorrect = accepted.includes(normUser);
+      return { status: isCorrect ? "correct" : "incorrect", correct: isCorrect };
+    }
+
+    function buildShareSummary(score, total, pct, skipped, diffStats, catStats, resultsList) {
+      const diffLine = Object.entries(diffStats)
+        .map(([k, v]) => `${k}: ${v.correct}/${v.total}`)
+        .join(" | ");
+      const catEntries = Object.entries(catStats);
+      const catLine = catEntries.length > 1
+        ? `Sections: ${catEntries.map(([k, v]) => `${k}: ${v.correct}/${v.total}`).join(" | ")}`
+        : null;
+      const missed = resultsList.filter((r) => r.status !== "correct");
+      const missedLines = missed.length
+        ? [
+            "",
+            "Missed / Skipped:",
+            ...missed.map((r) =>
+              r.status === "skipped"
+                ? `• Q${r.num} (${r.label}): Skipped (Ans: ${r.correct})`
+                : `• Q${r.num} (${r.label}): Marked "${r.user}" (Ans: ${r.correct})`
+            ),
+          ]
+        : ["", `Perfect score! All ${total} questions correct!`];
+
+      const lines = [
+        `Quizller Score — ${QUIZ_DATA.date}`,
+        `Score: ${score}/${total} (${pct}%)`,
+        `Correct: ${score} | Incorrect: ${total - score - skipped} | Skipped: ${skipped}`,
+        ...(catLine ? [catLine] : []),
+        `Difficulty: ${diffLine}`,
+        ...missedLines,
+      ];
+      if (window.location.protocol.startsWith("http")) {
+        lines.push("", window.location.href);
+      }
+      return lines.join("\n");
+    }
+
+    function renderResults() {
+      const total = QUIZ_DATA.questions.length;
+      let score = 0;
+      let skipped = 0;
+      const diffStats = {};
+      const typeStats = {};
+      const catStats = {};
+      const resultsList = [];
+
+      const reviewContainer = document.getElementById("review-container");
+      reviewContainer.innerHTML = "";
+
+      QUIZ_DATA.questions.forEach((q, idx) => {
+        const cat = getCategory(q);
+        const catLabel = CATEGORY_LABELS[cat] || cat;
+        const rawUser = state.answers[q.id] || "";
+        const trimmedUser = String(rawUser).trim();
+        const res = isQuestionCorrect(q, trimmedUser);
+
+        if (res.correct) score++;
+        if (res.status === "skipped") skipped++;
+        resultsList.push({
+          num: idx + 1,
+          label: formatShareLabel(q),
+          status: res.status,
+          user: trimmedUser,
+          correct: q.correct_answer
+        });
+
+        if (!catStats[catLabel]) catStats[catLabel] = { correct: 0, total: 0 };
+        catStats[catLabel].total++;
+        if (res.correct) catStats[catLabel].correct++;
+
+        if (!diffStats[q.difficulty]) diffStats[q.difficulty] = { correct: 0, total: 0 };
+        diffStats[q.difficulty].total++;
+        if (res.correct) diffStats[q.difficulty].correct++;
+
+        const typeLabel = q.type === "mcq" ? "MCQs" : "Fill in the Blanks";
+        if (!typeStats[typeLabel]) typeStats[typeLabel] = { correct: 0, total: 0 };
+        typeStats[typeLabel].total++;
+        if (res.correct) typeStats[typeLabel].correct++;
+
+        const rCard = el("article", `review-card status-${res.status}`);
+        const header = el("div", "q-header");
+        const title = el("span", "q-num", formatReviewTitle(q, idx));
+        const badges = el("div", "badges");
+        badges.appendChild(el("span", `badge badge-cat-${cat}`, catLabel));
+        badges.appendChild(el("span", `badge badge-${q.difficulty}`, q.difficulty));
+        badges.appendChild(el("span", "badge badge-type", q.type === "mcq" ? "MCQ" : "Fill in the Blank"));
+        const statusLabel = res.status === "correct" ? "Correct" : res.status === "incorrect" ? "Incorrect" : "Skipped";
+        badges.appendChild(el("span", `status-pill ${res.status}`, statusLabel));
+        header.appendChild(title);
+        header.appendChild(badges);
+        rCard.appendChild(header);
+
+        rCard.appendChild(el("p", "q-prompt", q.prompt));
+
+        const compare = el("div", "answer-compare");
+        const userBox = el("div", "compare-box");
+        userBox.appendChild(el("small", "", "What You Marked / Typed"));
+        userBox.appendChild(el("div", "compare-val", trimmedUser || "— (No answer submitted)"));
+
+        const correctBox = el("div", "compare-box");
+        correctBox.appendChild(el("small", "", "Correct Answer"));
+        correctBox.appendChild(el("div", "compare-val", q.correct_answer));
+
+        compare.appendChild(userBox);
+        compare.appendChild(correctBox);
+        rCard.appendChild(compare);
+
+        const meta = el("div", "word-meta");
+        meta.textContent = cat === "error_spotting"
+          ? `Correction: ${q.meaning} — ${q.explanation}`
+          : `Meaning: ${q.meaning} — ${q.explanation}`;
+        rCard.appendChild(meta);
+
+        reviewContainer.appendChild(rCard);
+      });
+
+      const pct = total ? Math.round((score / total) * 100) : 0;
+      document.getElementById("score-big").textContent = `${score} / ${total} (${pct}%)`;
+      document.getElementById("score-summary").textContent =
+        `Correct: ${score} • Incorrect: ${total - score - skipped} • Skipped: ${skipped}`;
+
+      const breakdownGrid = document.getElementById("breakdown-grid");
+      breakdownGrid.innerHTML = "";
+      const breakdownEntries = Object.keys(catStats).length > 1
+        ? [...Object.entries(catStats), ...Object.entries(diffStats)]
+        : [...Object.entries(diffStats), ...Object.entries(typeStats)];
+      for (const [label, st] of breakdownEntries) {
+        const box = el("div", "stat-box");
+        box.appendChild(el("div", "stat-label", label));
+        box.appendChild(el("div", "stat-val", `${st.correct} / ${st.total}`));
+        breakdownGrid.appendChild(box);
+      }
+
+      const tensesHeading = document.getElementById("tenses-heading");
+      const tensesContainer = document.getElementById("tenses-container");
+      tensesContainer.innerHTML = "";
+
+      const tenseQuestions = QUIZ_DATA.questions.filter(
+        (q) => q.tenses && typeof q.tenses === "object" && Object.keys(q.tenses).length > 0
+      );
+      if (tenseQuestions.length === 0) {
+        if (tensesHeading) tensesHeading.classList.add("hidden");
+        tensesContainer.classList.add("hidden");
+      } else {
+        if (tensesHeading) {
+          tensesHeading.classList.remove("hidden");
+          tensesHeading.textContent = `All 12 Tenses — Example Sentences (${tenseQuestions.length} Vocabulary Words)`;
+        }
+        tensesContainer.classList.remove("hidden");
+        tenseQuestions.forEach((q, idx) => {
+          const wCard = el("article", "tenses-word-card");
+          const wHead = el("div", "tenses-word-head");
+          const left = el("div");
+          left.appendChild(el("h3", "tenses-word-title", `${idx + 1}. ${q.word} (${q.part_of_speech})`));
+          left.appendChild(el("div", "tenses-word-meaning", q.meaning));
+          wHead.appendChild(left);
+          wHead.appendChild(el("span", `badge badge-${q.difficulty}`, q.difficulty));
+          wCard.appendChild(wHead);
+
+          const groupsWrap = el("div", "tense-groups");
+          for (const grp of TENSE_GROUPS) {
+            const gBox = el("div", "tense-group");
+            gBox.appendChild(el("h4", "", grp.label));
+            for (const tenseName of grp.keys) {
+              const item = el("div", "tense-item");
+              item.appendChild(el("span", "tense-name", tenseName));
+              item.appendChild(el("div", "tense-sentence", (q.tenses && q.tenses[tenseName]) || "—"));
+              gBox.appendChild(item);
+            }
+            groupsWrap.appendChild(gBox);
+          }
+          wCard.appendChild(groupsWrap);
+          tensesContainer.appendChild(wCard);
+        });
+      }
+
+      state.shareText = buildShareSummary(score, total, pct, skipped, diffStats, catStats, resultsList);
+      const waBtn = document.getElementById("whatsapp-btn");
+      if (waBtn) {
+        waBtn.href = `https://wa.me/?text=${encodeURIComponent(state.shareText)}`;
+      }
+
+      document.getElementById("quiz-form-wrap").classList.add("hidden");
+      const resultsEl = document.getElementById("results-section");
+      resultsEl.classList.remove("hidden");
+      resultsEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    document.getElementById("submit-btn").addEventListener("click", () => {
+      const unanswered = QUIZ_DATA.questions.filter((q) => !String(state.answers[q.id] || "").trim()).length;
+      if (unanswered > 0) {
+        const ok = window.confirm(`You still have ${unanswered} unanswered question(s). Submit test anyway?`);
+        if (!ok) return;
+      }
+      state.submitted = true;
+      renderResults();
+    });
+
+    document.getElementById("clear-btn").addEventListener("click", () => {
+      state.answers = {};
+      renderQuiz();
+    });
+
+    document.getElementById("retake-btn").addEventListener("click", () => {
+      state.answers = {};
+      state.submitted = false;
+      document.getElementById("results-section").classList.add("hidden");
+      document.getElementById("quiz-form-wrap").classList.remove("hidden");
+      renderQuiz();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("print-btn").addEventListener("click", () => {
+      window.print();
+    });
+
+    const copyScoreBtn = document.getElementById("copy-score-btn");
+    copyScoreBtn.addEventListener("click", async () => {
+      if (!state.shareText) return;
+      try {
+        await navigator.clipboard.writeText(state.shareText);
+      } catch (_) {
+        const ta = document.createElement("textarea");
+        ta.value = state.shareText;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+      }
+      copyScoreBtn.textContent = "Copied!";
+      setTimeout(() => {
+        copyScoreBtn.textContent = "Copy Score";
+      }, 2000);
+    });
+
+    const shareBtn = document.getElementById("share-btn");
+    if (typeof navigator.share === "function") {
+      shareBtn.classList.remove("hidden");
+      shareBtn.addEventListener("click", async () => {
+        if (!state.shareText) return;
+        try {
+          await navigator.share({
+            title: `Quizller Score — ${QUIZ_DATA.date}`,
+            text: state.shareText
+          });
+        } catch (_) {}
+      });
+    }
+
+    renderQuiz();
+  </script>
+</body>
+</html>

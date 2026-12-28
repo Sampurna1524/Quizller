@@ -429,7 +429,27 @@
     "unanimity",
     "Whistleblowing",
     "Buttress",
-    "Superconductivity"
+    "Superconductivity",
+    "Cogitation",
+    "Revetment",
+    "Undercutting",
+    "Urbanization",
+    "Gerrymander",
+    "Neutralization",
+    "Noetic",
+    "Haughtiness",
+    "Fungibility",
+    "Effrontery",
+    "enjoin",
+    "cobblestone",
+    "rationalism",
+    "paradigm",
+    "ionosphere",
+    "Narration",
+    "Vignettist",
+    "Interlocution",
+    "Brocade",
+    "Hypocaust"
   ],
   "used_idioms": [
     "turn the corner",
@@ -496,7 +516,12 @@
     "pull rank",
     "a blank slate",
     "A clean bill of health",
-    "canary in the coal mine"
+    "canary in the coal mine",
+    "take the fifth",
+    "raise the roof",
+    "beat a dead horse",
+    "corner the market",
+    "reach a plea bargain"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -563,6 +588,11 @@
     "prepositional-collocation: differ-from",
     "prepositional-collocation: consistent-with",
     "phrasal-verb: result-in-error",
-    "conditional-sentence: mixed-past-present"
+    "conditional-sentence: mixed-past-present",
+    "prepositional-collocation: agree-to",
+    "prepositional-collocation: look-forward-to",
+    "prepositional-collocation: capable-of",
+    "modifier: advanced-misplaced-parallel",
+    "compound-noun-plural: editor-in-chief"
   ]
 }
