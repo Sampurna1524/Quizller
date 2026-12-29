@@ -469,7 +469,27 @@
     "Diffusion",
     "Metaphor",
     "Diorama",
-    "Verification"
+    "Verification",
+    "Neurosis",
+    "Magnetism",
+    "Grievance",
+    "Vasodilation",
+    "Dovetailing",
+    "Pecuniary",
+    "Bifurcate",
+    "Kulturkampf",
+    "Ebullience",
+    "Fustian",
+    "reverberation",
+    "garrison",
+    "fervent",
+    "acumen",
+    "carcinogenesis",
+    "Hagiography",
+    "Treaty",
+    "Writ",
+    "Irredentism",
+    "Cognition"
   ],
   "used_idioms": [
     "turn the corner",
@@ -546,7 +566,12 @@
     "Tip of the iceberg",
     "Passing the torch",
     "critical mass",
-    "Crossing the Rubicon"
+    "Crossing the Rubicon",
+    "grasp at shadows",
+    "the eye of the storm",
+    "a blank page",
+    "throw down the gauntlet",
+    "a house of cards"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -623,6 +648,11 @@
     "subject-verb-agreement: collective-noun-group",
     "prepositional-collocation: comply-with-rules",
     "comparatives-superlatives: less-fewer-amount",
-    "modifier: dangling-modifier-and-parallel-structure"
+    "modifier: dangling-modifier-and-parallel-structure",
+    "modifier: dangling-modifier-sentence",
+    "comparative: little-vs-less",
+    "inversion: negative-adverb-hardly",
+    "prepositional-collocation: abstain-from",
+    "compound-noun-plural: son-in-law"
   ]
 }

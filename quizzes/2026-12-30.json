@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-30",
+  "title": "Daily 30-Question English Challenge — 2026-12-30",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Neurosis",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best describes the psychological state known as a neurosis?",
+      "options": [
+        "A complete loss of contact with reality",
+        "A mild mental disorder characterized by anxiety or depression",
+        "A sudden surge of irrational euphoria",
+        "A permanent structural brain injury"
+      ],
+      "correct_answer": "A mild mental disorder characterized by anxiety or depression",
+      "accepted_answers": [
+        "A mild mental disorder characterized by anxiety or depression"
+      ],
+      "meaning": "A relatively mild mental illness that is not caused by organic disease, involving symptoms of stress, anxiety, or compulsive behavior.",
+      "explanation": "Neurosis refers to a class of functional mental disorders involving distress without delusions or hallucinations.",
+      "tenses": {
+        "Simple Present": "The patient struggles with a mild neurosis.",
+        "Present Continuous": "He is exhibiting signs of a developing neurosis.",
+        "Present Perfect": "The therapist has identified a latent neurosis.",
+        "Present Perfect Continuous": "She has been battling a persistent neurosis for months.",
+        "Simple Past": "The doctor diagnosed a neurosis.",
+        "Past Continuous": "He was suffering from a mild neurosis during that period.",
+        "Past Perfect": "The symptoms had indicated a neurosis before the treatment began.",
+        "Past Perfect Continuous": "He had been masking his neurosis for years.",
+        "Simple Future": "The treatment will address the underlying neurosis.",
+        "Future Continuous": "The counselor will be monitoring his neurosis closely.",
+        "Future Perfect": "By next year, the patient will have overcome his neurosis.",
+        "Future Perfect Continuous": "He will have been managing his neurosis for a decade by then."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Magnetism",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What physical phenomenon describes the attractive or repulsive force between objects?",
+      "options": [
+        "Magnetism",
+        "Viscosity",
+        "Refraction",
+        "Conduction"
+      ],
+      "correct_answer": "Magnetism",
+      "accepted_answers": [
+        "Magnetism"
+      ],
+      "meaning": "A physical phenomenon produced by the motion of electric charge, resulting in attractive and repulsive forces between objects.",
+      "explanation": "Magnetism is a fundamental physical force that governs how certain materials attract or repel one another.",
+      "tenses": {
+        "Simple Present": "Magnetism affects the motion of iron filings.",
+        "Present Continuous": "The scientist is studying the magnetism of these new alloys.",
+        "Present Perfect": "Researchers have discovered new properties of magnetism.",
+        "Present Perfect Continuous": "The team has been measuring the magnetism of the sample.",
+        "Simple Past": "The experiment demonstrated the power of magnetism.",
+        "Past Continuous": "The needle was reacting to the magnetism of the earth.",
+        "Past Perfect": "The field had lost its magnetism before the test.",
+        "Past Perfect Continuous": "They had been investigating the magnetism for hours.",
+        "Simple Future": "The sensor will detect the magnetism.",
+        "Future Continuous": "Students will be observing the magnetism of the magnets.",
+        "Future Perfect": "The device will have measured the magnetism by tomorrow.",
+        "Future Perfect Continuous": "Scientists will have been exploring magnetism for centuries by that date."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Grievance",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In a formal labor or legal context, what does a 'grievance' represent?",
+      "options": [
+        "A financial bonus",
+        "A formal complaint of unfair treatment",
+        "A legislative amendment",
+        "A judicial pardon"
+      ],
+      "correct_answer": "A formal complaint of unfair treatment",
+      "accepted_answers": [
+        "A formal complaint of unfair treatment"
+      ],
+      "meaning": "A real or imagined wrong or other cause for complaint or protest, especially unfair treatment.",
+      "explanation": "A grievance is a specific type of formal complaint often filed within an organizational or legal structure.",
+      "tenses": {
+        "Simple Present": "The employee files a grievance.",
+        "Present Continuous": "The union is reviewing the grievance.",
+        "Present Perfect": "The board has received a formal grievance.",
+        "Present Perfect Continuous": "They have been discussing the grievance all morning.",
+        "Simple Past": "The worker lodged a grievance yesterday.",
+        "Past Continuous": "The committee was debating the grievance.",
+        "Past Perfect": "The manager had ignored the grievance.",
+        "Past Perfect Continuous": "The staff had been preparing the grievance for weeks.",
+        "Simple Future": "The court will hear the grievance.",
+        "Future Continuous": "The legal team will be processing the grievance.",
+        "Future Perfect": "They will have resolved the grievance by Friday.",
+        "Future Perfect Continuous": "The parties will have been negotiating the grievance for months."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Vasodilation",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which biological process involves the widening of blood vessels?",
+      "options": [
+        "Vasoconstriction",
+        "Vasodilation",
+        "Coagulation",
+        "Ossification"
+      ],
+      "correct_answer": "Vasodilation",
+      "accepted_answers": [
+        "Vasodilation"
+      ],
+      "meaning": "The dilatation of blood vessels, which decreases blood pressure.",
+      "explanation": "Vasodilation is the physiological process where smooth muscle in vessel walls relaxes, increasing the diameter of the vessel.",
+      "tenses": {
+        "Simple Present": "Exercise induces vasodilation in active muscles.",
+        "Present Continuous": "The medication is causing vasodilation in the patient.",
+        "Present Perfect": "The drug has promoted significant vasodilation.",
+        "Present Perfect Continuous": "The body has been maintaining vasodilation to cool down.",
+        "Simple Past": "The heat triggered vasodilation.",
+        "Past Continuous": "The tissue was undergoing vasodilation during the test.",
+        "Past Perfect": "Vasodilation had occurred before the fainting spell.",
+        "Past Perfect Continuous": "The system had been managing vasodilation for hours.",
+        "Simple Future": "The treatment will stimulate vasodilation.",
+        "Future Continuous": "The doctors will be monitoring the vasodilation.",
+        "Future Perfect": "The patient will have achieved vasodilation by the end of the therapy.",
+        "Future Perfect Continuous": "Researchers will have been observing the vasodilation process for days."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Dovetailing",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In fine woodworking, what does the technique of 'dovetailing' involve?",
+      "options": [
+        "Cutting interlocking joints",
+        "Applying a protective wax",
+        "Smoothing wood with sand",
+        "Staining the surface dark"
+      ],
+      "correct_answer": "Cutting interlocking joints",
+      "accepted_answers": [
+        "Cutting interlocking joints"
+      ],
+      "meaning": "To join together by means of a joint formed by interlocking wedge-shaped tenons and mortises.",
+      "explanation": "Dovetailing is a classic carpentry technique used to create strong, secure corners in furniture and cabinet making.",
+      "tenses": {
+        "Simple Present": "The carpenter dovetails the corners.",
+        "Present Continuous": "He is dovetailing the drawer sides.",
+        "Present Perfect": "She has finished dovetailing the chest.",
+        "Present Perfect Continuous": "They have been dovetailing joints since dawn.",
+        "Simple Past": "The craftsman dovetailed the frame.",
+        "Past Continuous": "He was dovetailing the box while I watched.",
+        "Past Perfect": "He had dovetailed the boards before gluing them.",
+        "Past Perfect Continuous": "The apprentice had been dovetailing for hours.",
+        "Simple Future": "The master will dovetail the final piece.",
+        "Future Continuous": "The artisan will be dovetailing all afternoon.",
+        "Future Perfect": "He will have dovetailed the entire cabinet by evening.",
+        "Future Perfect Continuous": "The shop will have been dovetailing these units for a week."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Pecuniary",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the term 'pecuniary' in the context of economic strategy?",
+      "options": [
+        "Relating to or consisting of money",
+        "A system of international trade tariffs",
+        "The process of diversifying assets",
+        "A rapid increase in market competition"
+      ],
+      "correct_answer": "Relating to or consisting of money",
+      "accepted_answers": [
+        "Relating to or consisting of money"
+      ],
+      "meaning": "Relating to or consisting of money; involving financial gain or loss.",
+      "explanation": "Pecuniary refers to matters involving money, often used in legal or economic contexts to describe damages or interests that can be measured in monetary value.",
+      "tenses": {
+        "Simple Present": "The firm faces pecuniary challenges every quarter.",
+        "Present Continuous": "The committee is evaluating the pecuniary implications of the merger.",
+        "Present Perfect": "They have suffered significant pecuniary losses recently.",
+        "Present Perfect Continuous": "The board has been analyzing the pecuniary risks for months.",
+        "Simple Past": "The settlement resolved all pecuniary disputes between the parties.",
+        "Past Continuous": "He was weighing the pecuniary benefits while drafting the contract.",
+        "Past Perfect": "The company had settled its pecuniary obligations before the audit.",
+        "Past Perfect Continuous": "They had been ignoring their pecuniary responsibilities for years.",
+        "Simple Future": "This investment will offer substantial pecuniary rewards.",
+        "Future Continuous": "The treasury will be monitoring all pecuniary transactions tomorrow.",
+        "Future Perfect": "By next year, the firm will have finalized the pecuniary arrangements.",
+        "Future Perfect Continuous": "By December, we will have been managing these pecuniary interests for a decade."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Bifurcate",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In philosophical discourse, what does it mean to 'bifurcate' a concept?",
+      "options": [
+        "To combine two opposing ideas into one",
+        "To divide into two distinct branches or parts",
+        "To ignore the nuance of a logical argument",
+        "To expand a theory until it becomes universal"
+      ],
+      "correct_answer": "To divide into two distinct branches or parts",
+      "accepted_answers": [
+        "To divide into two distinct branches or parts"
+      ],
+      "meaning": "To divide into two parts or branches.",
+      "explanation": "Bifurcation is often used in logic and philosophy to describe the act of splitting a single entity or theory into two separate, often conflicting, components.",
+      "tenses": {
+        "Simple Present": "The philosopher bifurcates the argument into ethics and logic.",
+        "Present Continuous": "The researcher is bifurcating the data set for better analysis.",
+        "Present Perfect": "The theory has bifurcated into several competing schools of thought.",
+        "Present Perfect Continuous": "Scholars have been bifurcating these definitions for centuries.",
+        "Simple Past": "The debate bifurcated the room into two camps.",
+        "Past Continuous": "The author was bifurcating the narrative to highlight the contrast.",
+        "Past Perfect": "The movement had bifurcated long before the final declaration.",
+        "Past Perfect Continuous": "They had been bifurcating the issue until a consensus became impossible.",
+        "Simple Future": "The new policy will bifurcate the department into two units.",
+        "Future Continuous": "The team will be bifurcating the project tasks next week.",
+        "Future Perfect": "By June, the organization will have bifurcated its operations.",
+        "Future Perfect Continuous": "By the end of the study, they will have been bifurcating variables for years."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Kulturkampf",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which historical phenomenon is best described by the term 'Kulturkampf'?",
+      "options": [
+        "A conflict between secular and religious authority",
+        "The rapid industrialization of a rural society",
+        "An artistic movement focused on nature",
+        "A diplomatic treaty between two rival states"
+      ],
+      "correct_answer": "A conflict between secular and religious authority",
+      "accepted_answers": [
+        "A conflict between secular and religious authority"
+      ],
+      "meaning": "A conflict between civil government and religious authorities, specifically referring to the 19th-century struggle in Germany.",
+      "explanation": "Kulturkampf translates to 'culture struggle' and historically defines the clash between the German government and the Catholic Church.",
+      "tenses": {
+        "Simple Present": "The term Kulturkampf describes a persistent social struggle.",
+        "Present Continuous": "The historian is documenting the ongoing Kulturkampf within the region.",
+        "Present Perfect": "Scholars have analyzed the Kulturkampf from various perspectives.",
+        "Present Perfect Continuous": "They have been debating the impact of the Kulturkampf for decades.",
+        "Simple Past": "The state initiated a Kulturkampf to limit ecclesiastical power.",
+        "Past Continuous": "Societies were experiencing a Kulturkampf during the modernization period.",
+        "Past Perfect": "The region had endured a bitter Kulturkampf before the reforms.",
+        "Past Perfect Continuous": "The population had been suffering through the Kulturkampf for years.",
+        "Simple Future": "Future historians will study this Kulturkampf as a warning.",
+        "Future Continuous": "Students will be examining the Kulturkampf in their next seminar.",
+        "Future Perfect": "By the end of the term, the class will have studied the Kulturkampf.",
+        "Future Perfect Continuous": "By then, they will have been discussing the Kulturkampf for weeks."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Ebullience",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Identify the emotion or character trait represented by 'ebullience'.",
+      "options": [
+        "A state of deep, quiet sorrow",
+        "Cheerful energy and enthusiasm",
+        "A tendency toward extreme suspicion",
+        "The state of being overly formal"
+      ],
+      "correct_answer": "Cheerful energy and enthusiasm",
+      "accepted_answers": [
+        "Cheerful energy and enthusiasm"
+      ],
+      "meaning": "The quality of being cheerful and full of energy; exuberance.",
+      "explanation": "Ebullience describes a bubbling, effervescent, and highly positive state of mind or behavior.",
+      "tenses": {
+        "Simple Present": "Her ebullience brightens the entire office every morning.",
+        "Present Continuous": "The leader is showing great ebullience regarding the new project.",
+        "Present Perfect": "His ebullience has inspired the whole team.",
+        "Present Perfect Continuous": "She has been maintaining her ebullience despite the setbacks.",
+        "Simple Past": "The crowd's ebullience surprised the organizers.",
+        "Past Continuous": "The speaker was radiating ebullience during the presentation.",
+        "Past Perfect": "His ebullience had faded after the disappointment.",
+        "Past Perfect Continuous": "They had been displaying ebullience throughout the festival.",
+        "Simple Future": "Her ebullience will likely win over the skeptical investors.",
+        "Future Continuous": "The winner will be demonstrating ebullience during the ceremony.",
+        "Future Perfect": "By the end of the night, his ebullience will have lifted everyone's spirits.",
+        "Future Perfect Continuous": "By then, she will have been spreading ebullience for years."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Fustian",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In literary criticism, what does it mean to describe a work as 'fustian'?",
+      "options": [
+        "Pompous, pretentious, or overly wordy",
+        "Highly minimalist and understated",
+        "Structurally innovative and modern",
+        "Authentic and grounded in reality"
+      ],
+      "correct_answer": "Pompous, pretentious, or overly wordy",
+      "accepted_answers": [
+        "Pompous, pretentious, or overly wordy"
+      ],
+      "meaning": "Pompous or pretentious language; also a thick, durable cloth.",
+      "explanation": "Fustian refers to language that is overly ornate, artificial, or high-sounding, usually lacking substance.",
+      "tenses": {
+        "Simple Present": "The critic considers the prose to be entirely fustian.",
+        "Present Continuous": "The author is writing in a style that many call fustian.",
+        "Present Perfect": "The committee has labeled the report as fustian.",
+        "Present Perfect Continuous": "Critics have been complaining about his fustian rhetoric for years.",
+        "Simple Past": "The playwright delivered a fustian monologue to the audience.",
+        "Past Continuous": "He was using fustian language to hide his lack of ideas.",
+        "Past Perfect": "The editor had removed the fustian passages before publication.",
+        "Past Perfect Continuous": "The student had been trying to sound intelligent with fustian phrases.",
+        "Simple Future": "Critics will call the new poem fustian.",
+        "Future Continuous": "The professor will be critiquing the fustian style of the essay.",
+        "Future Perfect": "By next week, the reviewers will have identified the fustian elements.",
+        "Future Perfect Continuous": "By then, the writers will have been avoiding fustian tropes for a season."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "reverberation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"reverberation\"?",
+      "options": [
+        "echo",
+        "silence",
+        "shadow",
+        "spark"
+      ],
+      "correct_answer": "echo",
+      "accepted_answers": [
+        "echo"
+      ],
+      "meaning": "A continuation of a sound after its production has ceased; a resounding effect.",
+      "explanation": "An echo is a direct synonym for reverberation as both describe reflected sound waves. The other options relate to light, absence of sound, or heat rather than acoustic reflection."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "garrison",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"garrison\"?",
+      "options": [
+        "outpost",
+        "parliament",
+        "convoy",
+        "embassy"
+      ],
+      "correct_answer": "outpost",
+      "accepted_answers": [
+        "outpost"
+      ],
+      "meaning": "A body of troops stationed in a fortified place or military post.",
+      "explanation": "An outpost serves as a fortified military station or garrison protecting a border. The other terms refer to legislative bodies, traveling merchant or supply groups, or diplomatic missions."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "fervent",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"fervent\"?",
+      "options": [
+        "passionate",
+        "apathetic",
+        "casual",
+        "frigid"
+      ],
+      "correct_answer": "passionate",
+      "accepted_answers": [
+        "passionate"
+      ],
+      "meaning": "Having or displaying a passionate intensity.",
+      "explanation": "Fervent describes an intense, warm feeling, making passionate its ideal synonym. Apathetic, casual, and frigid all convey indifference or emotional coldness."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "acumen",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"acumen\"?",
+      "options": [
+        "shrewdness",
+        "naivety",
+        "clumsiness",
+        "timidity"
+      ],
+      "correct_answer": "shrewdness",
+      "accepted_answers": [
+        "shrewdness"
+      ],
+      "meaning": "The ability to make good judgments and quick decisions, typically in a particular domain.",
+      "explanation": "Shrewdness captures the sharp mental keenness and insight implied by acumen. The remaining options describe a lack of awareness, physical awkwardness, or shyness."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "carcinogenesis",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"carcinogenesis\"?",
+      "options": [
+        "oncogenesis",
+        "homeostasis",
+        "neurogenesis",
+        "hematopoiesis"
+      ],
+      "correct_answer": "oncogenesis",
+      "accepted_answers": [
+        "oncogenesis"
+      ],
+      "meaning": "The initiation of cancer formation.",
+      "explanation": "Oncogenesis is synonymous with carcinogenesis, as both denote the development and creation of tumors or cancerous growths. The other terms refer to physiological balance, nerve cell creation, or blood cell formation."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "modifier: dangling-modifier-sentence",
+      "part_of_speech": "Grammar • Modifiers",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"While jogging through the park,",
+      "options": [
+        "While jogging through the park,",
+        "a fallen oak branch",
+        "blocked the narrow",
+        "running path."
+      ],
+      "correct_answer": "a fallen oak branch",
+      "accepted_answers": [
+        "a fallen oak branch"
+      ],
+      "meaning": "Corrected: While I was jogging through the park, a fallen oak branch blocked the narrow running path.",
+      "explanation": "This sentence contains a classic dangling modifier error because the introductory participial phrase incorrectly implies that the oak branch was jogging. The other segments contain no standalone structural errors."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "comparative: little-vs-less",
+      "part_of_speech": "Grammar • Determiners",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"There are fewer salt in the soup today than there was during yesterday's dinner service.\"",
+      "options": [
+        "There are",
+        "fewer salt",
+        "in the soup today",
+        "than there was during yesterday's dinner service."
+      ],
+      "correct_answer": "fewer salt",
+      "accepted_answers": [
+        "fewer salt"
+      ],
+      "meaning": "Corrected: There is less salt in the soup...",
+      "explanation": "The word 'salt' is an uncountable noun, so it requires the determiner 'less' rather than 'fewer', which is used for countable items."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "inversion: negative-adverb-hardly",
+      "part_of_speech": "Grammar • Syntax",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Hardly he had arrived at the station when the train departed.\"",
+      "options": [
+        "Hardly he had arrived",
+        "at the station",
+        "when the train",
+        "departed."
+      ],
+      "correct_answer": "Hardly he had arrived",
+      "meaning": "Corrected: Hardly had he arrived at the station when the train departed.",
+      "explanation": "When a sentence begins with a negative adverbial like 'hardly', subject-auxiliary inversion is mandatory; thus, 'had' must precede 'he'."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "prepositional-collocation: abstain-from",
+      "part_of_speech": "Grammar • Prepositions",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The committee decided to abstain for voting until the proposal was revised.\"",
+      "options": [
+        "The committee decided",
+        "to abstain for voting",
+        "until the proposal",
+        "was revised."
+      ],
+      "correct_answer": "to abstain for voting",
+      "accepted_answers": [
+        "to abstain for voting"
+      ],
+      "meaning": "Corrected: The committee decided to abstain from voting until the proposal was revised.",
+      "explanation": "The verb 'abstain' requires the preposition 'from' to indicate refraining from an action, not 'for'. The other three segments are syntactically and grammatically sound."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "compound-noun-plural: son-in-law",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"All of my son-in-laws attended the dinner party last night.\"",
+      "options": [
+        "All of my",
+        "son-in-laws",
+        "attended the dinner party",
+        "last night."
+      ],
+      "correct_answer": "son-in-laws",
+      "meaning": "Corrected: All of my sons-in-law attended the dinner party last night.",
+      "explanation": "For compound nouns formed with a noun plus a prepositional phrase, the principal noun must be pluralized, resulting in 'sons-in-law' rather than adding an 's' to the end."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Hagiography",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A biography that idealizes or idolizes the subject.\"",
+      "options": [
+        "Hagiography",
+        "Hegemony",
+        "Historiography",
+        "Hierarchy"
+      ],
+      "correct_answer": "Hagiography",
+      "accepted_answers": [
+        "Hagiography"
+      ],
+      "meaning": "A biography that treats its subject with excessive reverence.",
+      "explanation": "Hagiography specifically refers to a laudatory account of a person's life, often originally focused on saints. The other terms refer to political dominance, the study of history, and social order."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "Treaty",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A formal agreement between countries.\"",
+      "options": [
+        "Treaty",
+        "Treachery",
+        "Tribunal",
+        "Truce"
+      ],
+      "correct_answer": "Treaty",
+      "accepted_answers": [
+        "Treaty"
+      ],
+      "meaning": "A formally concluded and ratified agreement between states.",
+      "explanation": "A treaty is the standard instrument for international diplomacy, whereas a truce is merely a temporary cessation of hostilities."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Writ",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A formal written order issued by a legal or judicial authority.\"",
+      "options": [
+        "Writ",
+        "Warrant",
+        "Withdrawal",
+        "Witness"
+      ],
+      "correct_answer": "Writ",
+      "accepted_answers": [
+        "Writ"
+      ],
+      "meaning": "A formal document issued by a court that orders a person to perform or cease a specific action.",
+      "explanation": "While a warrant is a specific type of order for arrest or search, a writ is the broader technical term for a court-issued command."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Irredentism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A political movement intended to reclaim territory historically or ethnically associated with a nation.\"",
+      "options": [
+        "Irredentism",
+        "Isolationism",
+        "Imperialism",
+        "Insurrection"
+      ],
+      "correct_answer": "Irredentism",
+      "accepted_answers": [
+        "Irredentism"
+      ],
+      "meaning": "The advocacy of the recovery of territory culturally or historically related to one's nation.",
+      "explanation": "Irredentism specifically targets lost territory, distinguishing it from general expansionist imperialism or internal insurrection."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Cognition",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The mental action or process of acquiring knowledge and understanding through thought, experience, and the senses.\"",
+      "options": [
+        "Cognition",
+        "Conation",
+        "Compulsion",
+        "Conditioning"
+      ],
+      "correct_answer": "Cognition",
+      "accepted_answers": [
+        "Cognition"
+      ],
+      "meaning": "The process of acquiring and processing information.",
+      "explanation": "Cognition refers to knowledge-based mental processes, whereas conation relates to volition and conditioning refers to behavioral training."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "grasp at shadows",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"grasp at shadows\"",
+      "options": [
+        "to pursue a futile or illusory objective",
+        "to physically capture a fleeing creature",
+        "to fear the unknown darkness",
+        "to hide one's true intentions from others"
+      ],
+      "correct_answer": "to pursue a futile or illusory objective",
+      "accepted_answers": [
+        "to pursue a futile or illusory objective"
+      ],
+      "meaning": "To attempt to achieve something that is impossible, intangible, or non-existent.",
+      "explanation": "This idiom is often used in philosophical contexts when discussing the pursuit of vanity or unattainable ideals. For example: 'In his search for absolute certainty, he found he was merely grasping at shadows.'"
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "the eye of the storm",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"the eye of the storm\"",
+      "options": [
+        "A period of intense chaos",
+        "The calm center of a turbulent situation",
+        "The most dangerous part of a hurricane",
+        "A sudden change in weather"
+      ],
+      "correct_answer": "The calm center of a turbulent situation",
+      "meaning": "A state of relative tranquility amidst a larger, more volatile or difficult environment.",
+      "explanation": "Derived from meteorology, the idiom describes someone remaining composed while surrounding events are hectic. Example: 'Despite the office scandal, she remained in the eye of the storm, focusing on her work.'"
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "a blank page",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"a blank page\"",
+      "options": [
+        "a fresh start with unlimited potential",
+        "a document missing critical information",
+        "a writer struggling with creative blockage",
+        "a visual art piece lacking color"
+      ],
+      "correct_answer": "a fresh start with unlimited potential",
+      "accepted_answers": [
+        "a fresh start with unlimited potential"
+      ],
+      "meaning": "The beginning of a new chapter or endeavor where past mistakes do not restrict future possibilities.",
+      "explanation": "Commonly used in literary criticism to describe the freedom inherent in a new work. For instance: 'After the revolution, the government declared the constitution a blank page for the nation to rewrite.'"
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "throw down the gauntlet",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"throw down the gauntlet\"",
+      "options": [
+        "To surrender in a debate",
+        "To issue a challenge or confrontation",
+        "To abandon a negotiation",
+        "To conceal one's true opinion"
+      ],
+      "correct_answer": "To issue a challenge or confrontation",
+      "meaning": "To issue a formal challenge or invite someone to fight or argue.",
+      "explanation": "Historically, throwing a glove (gauntlet) on the ground was a knightly gesture signifying a challenge to combat. Example: 'The senator threw down the gauntlet, demanding a public debate on the new bill.'"
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "a house of cards",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"a house of cards\"",
+      "options": [
+        "a structure or plan that is inherently unstable and easily destroyed",
+        "an architectural marvel built with delicate materials",
+        "a card game played by professional engineers",
+        "a highly complex system with redundant safety measures"
+      ],
+      "correct_answer": "a structure or plan that is inherently unstable and easily destroyed",
+      "accepted_answers": [
+        "a structure or plan that is inherently unstable and easily destroyed"
+      ],
+      "meaning": "A fragile scheme or organization that lacks a solid foundation and will likely collapse at the slightest pressure.",
+      "explanation": "This idiom relates to the structural integrity of complex designs. For example: 'The startup's business model proved to be a house of cards when the market demand shifted suddenly.'"
+    }
+  ]
+}
