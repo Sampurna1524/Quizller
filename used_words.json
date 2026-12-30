@@ -489,7 +489,27 @@
     "Treaty",
     "Writ",
     "Irredentism",
-    "Cognition"
+    "Cognition",
+    "Nebula",
+    "Toxin",
+    "Allegory",
+    "Exonerate",
+    "Umbra",
+    "Foray",
+    "Contango",
+    "Karyotype",
+    "Non-tariff",
+    "Psittacism",
+    "listless",
+    "Secretion",
+    "reticent",
+    "Improvisation",
+    "Brangle",
+    "Kinetic",
+    "Ecosystem",
+    "Hedonism",
+    "Agnosticism",
+    "Value-added"
   ],
   "used_idioms": [
     "turn the corner",
@@ -571,7 +591,12 @@
     "the eye of the storm",
     "a blank page",
     "throw down the gauntlet",
-    "a house of cards"
+    "a house of cards",
+    "play your cards close to your chest",
+    "read someone like an open book",
+    "cut from the same cloth",
+    "race to the bottom",
+    "hold up a mirror to society"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -653,6 +678,11 @@
     "comparative: little-vs-less",
     "inversion: negative-adverb-hardly",
     "prepositional-collocation: abstain-from",
-    "compound-noun-plural: son-in-law"
+    "compound-noun-plural: son-in-law",
+    "pronoun-case: reflexive-pronoun",
+    "inversion: negative-adverbial-scarcely",
+    "subject-verb-agreement: collective-noun-committee",
+    "inversion: negative-adverbial-no-sooner",
+    "compound-noun-plural: head-of-state"
   ]
 }

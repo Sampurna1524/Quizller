@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-31",
+  "title": "Daily 30-Question English Challenge — 2026-12-31",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Nebula",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the astronomical term 'nebula'?",
+      "options": [
+        "A giant cloud of dust and gas in outer space",
+        "The bright central core of a distant galaxy",
+        "A fast-spinning neutron star emitting radio waves",
+        "An icy celestial body that orbits the sun with a tail"
+      ],
+      "correct_answer": "A giant cloud of dust and gas in outer space",
+      "accepted_answers": [
+        "A giant cloud of dust and gas in outer space"
+      ],
+      "meaning": "A vast interstellar cloud of gas and dust, often serving as a stellar nursery.",
+      "explanation": "A nebula is formed from cosmic gas and dust, and many are regions where new stars begin to form due to gravitational collapse.",
+      "tenses": {
+        "Simple Present": "A distant nebula shines faintly in the deep night sky.",
+        "Present Continuous": "Astronomers are photographing a glowing nebula through the large telescope.",
+        "Present Perfect": "The research team has discovered a rare planetary nebula.",
+        "Present Perfect Continuous": "Scientists have been studying the expanding nebula for several months.",
+        "Simple Past": "The astronomer observed a colorful nebula last evening.",
+        "Past Continuous": "The telescope was capturing light from the nebula when the cloud drifted.",
+        "Past Perfect": "Researchers had identified the nebula before the equipment malfunctioned.",
+        "Past Perfect Continuous": "Observers had been tracking the stellar nebula for hours before dawn.",
+        "Simple Future": "The space agency will launch a mission to map the nebula next year.",
+        "Future Continuous": "Satellites will be scanning the nebula throughout the upcoming expedition.",
+        "Future Perfect": "By next decade, researchers will have charted every nearby nebula.",
+        "Future Perfect Continuous": "Astronomers will have been analyzing the nebula for over twenty years by then."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Toxin",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Choose the most accurate definition for the medical and biological term 'toxin'.",
+      "options": [
+        "A poisonous substance produced within living cells or organisms",
+        "A therapeutic compound designed to target bacterial infections",
+        "A nutrient supplement that accelerates metabolic activity",
+        "An artificial enzyme used to synthesize cellular proteins"
+      ],
+      "correct_answer": "A poisonous substance produced within living cells or organisms",
+      "accepted_answers": [
+        "A poisonous substance produced within living cells or organisms"
+      ],
+      "meaning": "An antigenic poison or venom of plant or animal origin, synthesized by living organisms.",
+      "explanation": "A toxin is a biological poison created by living cells, distinguishing it from synthetic or inorganic chemicals.",
+      "tenses": {
+        "Simple Present": "A dangerous toxin affects the nervous system rapidly.",
+        "Present Continuous": "The laboratory technician is isolating the biological toxin from the sample.",
+        "Present Perfect": "Medical researchers have identified the specific toxin responsible for the outbreak.",
+        "Present Perfect Continuous": "Toxicologists have been examining the bacterial toxin for several weeks.",
+        "Simple Past": "The potent toxin caused severe symptoms in the test subjects.",
+        "Past Continuous": "The physician was analyzing how the toxin was spreading through the tissue.",
+        "Past Perfect": "The researchers had neutralized the toxin before contamination occurred.",
+        "Past Perfect Continuous": "Scientists had been testing the plant toxin continuously prior to the announcement.",
+        "Simple Future": "New antidotes will counteract the toxin effectively.",
+        "Future Continuous": "Specialists will be monitoring toxin levels in the water supply tomorrow.",
+        "Future Perfect": "By tomorrow morning, the lab will have processed the toxin samples.",
+        "Future Perfect Continuous": "Researchers will have been studying the toxin for a full year by next month."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Allegory",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What does the literary term 'allegory' signify in art and criticism?",
+      "options": [
+        "A story, poem, or picture that can be interpreted to reveal a hidden moral or political meaning",
+        "A strict metrical pattern used primarily in classical epic poetry",
+        "An exaggerated comparison between two unrelated entities for comedic effect",
+        "A sudden plot twist that resolves the central conflict of a narrative"
+      ],
+      "correct_answer": "A story, poem, or picture that can be interpreted to reveal a hidden moral or political meaning",
+      "accepted_answers": [
+        "A story, poem, or picture that can be interpreted to reveal a hidden moral or political meaning"
+      ],
+      "meaning": "A narrative work with a secondary, symbolic meaning beneath its literal surface.",
+      "explanation": "An allegory uses symbolic figures, events, and settings to convey deeper truths about human nature, morality, or politics.",
+      "tenses": {
+        "Simple Present": "The novel serves as a powerful allegory for political corruption.",
+        "Present Continuous": "The literature professor is explaining the complex allegory within the epic poem.",
+        "Present Perfect": "Critics have praised the author's intricate allegory.",
+        "Present Perfect Continuous": "Scholars have been debating the political allegory of the play for decades.",
+        "Simple Past": "The writer crafted a subtle allegory about industrialization.",
+        "Past Continuous": "Students were discussing the religious allegory while reading the text.",
+        "Past Perfect": "The instructor had assigned the political allegory before the semester ended.",
+        "Past Perfect Continuous": "Critics had been interpreting the allegory in various ways for years.",
+        "Simple Future": "The upcoming lecture will analyze the allegory in modern literature.",
+        "Future Continuous": "The seminar will be exploring the historical allegory throughout the afternoon.",
+        "Future Perfect": "By the end of the course, students will have mastered the concept of literary allegory.",
+        "Future Perfect Continuous": "Scholars will have been analyzing this specific allegory for centuries by then."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Exonerate",
+      "part_of_speech": "verb",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Within the framework of law, ethics, and governance, what does 'exonerate' mean?",
+      "options": [
+        "To absolve someone from blame or fault through official clearance",
+        "To impose a strict financial penalty for regulatory non-compliance",
+        "To delegate administrative authority to a lower judicial body",
+        "To delay the enforcement of a legal ruling pending review"
+      ],
+      "correct_answer": "To absolve someone from blame or fault through official clearance",
+      "accepted_answers": [
+        "To absolve someone from blame or fault through official clearance"
+      ],
+      "meaning": "To officially clear someone of blame, wrongdoing, or criminal responsibility.",
+      "explanation": "To exonerate is to officially find someone blameless or free them from a charge after new evidence emerges.",
+      "tenses": {
+        "Simple Present": "New forensic evidence tends to exonerate falsely accused defendants.",
+        "Present Continuous": "The appellate court is reviewing the case to exonerate the wrongfully convicted man.",
+        "Present Perfect": "DNA testing has exonerated several inmates over the past decade.",
+        "Present Perfect Continuous": "Legal advocates have been working to exonerate the prisoner for years.",
+        "Simple Past": "The committee exonerated the official after a thorough ethics investigation.",
+        "Past Continuous": "The defense attorney was presenting documents to exonerate his client.",
+        "Past Perfect": "The judges had exonerated the suspect before public pressure peaked.",
+        "Past Perfect Continuous": "Investigators had been trying to exonerate the innocent worker for months.",
+        "Simple Future": "The final report will likely exonerate the executive board.",
+        "Future Continuous": "The tribunal will be reviewing transcripts to exonerate the remaining officials.",
+        "Future Perfect": "By tomorrow, the panel will have officially exonerated all the accused employees.",
+        "Future Perfect Continuous": "The legal team will have been fighting to exonerate him for a full decade by next year."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Umbra",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the scientific term 'umbra'?",
+      "options": [
+        "The fully shaded inner region of a shadow cast by an opaque object",
+        "The outermost layer of a star's atmosphere visible during a solar eclipse",
+        "The curved trajectory of a celestial body under gravitational influence",
+        "The faint luminous ring surrounding a planet with active magnetic fields"
+      ],
+      "correct_answer": "The fully shaded inner region of a shadow cast by an opaque object",
+      "accepted_answers": [
+        "The fully shaded inner region of a shadow cast by an opaque object"
+      ],
+      "meaning": "The darkest, central part of a shadow from which light is completely blocked by an intervening body.",
+      "explanation": "In astronomy and optics, the umbra represents the core shadow where a light source is entirely obscured, distinguishing it from the partially lit penumbra.",
+      "tenses": {
+        "Simple Present": "The umbra appears sharply defined during a total solar eclipse.",
+        "Present Continuous": "The moon is currently passing through the deepest part of the umbra.",
+        "Present Perfect": "Scientists have measured the precise dimensions of the umbra.",
+        "Present Perfect Continuous": "Astronomers have been studying how the umbra shifts across the lunar surface.",
+        "Simple Past": "The spacecraft entered the planetary umbra and lost solar power.",
+        "Past Continuous": "The shadow's umbra was expanding rapidly as the angle of incidence changed.",
+        "Past Perfect": "The planet had already crossed the umbra before the sensors malfunctioned.",
+        "Past Perfect Continuous": "Researchers had been monitoring the umbra for hours before visibility dropped.",
+        "Simple Future": "The upcoming eclipse will cast a massive umbra across the continent.",
+        "Future Continuous": "At midnight, the satellite will be traversing the earth's umbra.",
+        "Future Perfect": "By dawn, the shadow's umbra will have moved entirely off the region.",
+        "Future Perfect Continuous": "By next year, the observatory will have been tracking the umbra's seasonal shifts for a decade."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Foray",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What does the diplomatic and strategic term 'foray' typically signify?",
+      "options": [
+        "A sudden attack or incursion into enemy territory, or a brief venture into a new activity",
+        "A formal treaty signed to end long-standing territorial disputes",
+        "A temporary ceasefire arranged to exchange prisoners of war",
+        "A systematic withdrawal of military forces to a heavily fortified position"
+      ],
+      "correct_answer": "A sudden attack or incursion into enemy territory, or a brief venture into a new activity",
+      "accepted_answers": [
+        "A sudden attack or incursion into enemy territory, or a brief venture into a new activity"
+      ],
+      "meaning": "A sudden or brief excursion, raid, or initial attempt into a new field or territory.",
+      "explanation": "A foray can denote a military raid into hostile ground, but in modern diplomatic or leadership contexts, it often describes an adventurous or exploratory first step into an unfamiliar domain.",
+      "tenses": {
+        "Simple Present": "The general launches a tactical foray into contested borderlands.",
+        "Present Continuous": "The diplomats are planning their first tentative foray into peace talks.",
+        "Present Perfect": "The ambassador has made several successful forays into regional politics.",
+        "Present Perfect Continuous": "The coalition has been executing strategic forays to test enemy defenses.",
+        "Simple Past": "The battalion launched a swift foray across the river.",
+        "Past Continuous": "The troops were conducting a risky foray when the fog rolled in.",
+        "Past Perfect": "They had completed their diplomatic foray before hostilities escalated.",
+        "Past Perfect Continuous": "The delegates had been attempting brief forays into compromise before talks collapsed.",
+        "Simple Future": "The leader will announce a new diplomatic foray tomorrow.",
+        "Future Continuous": "Next week, the delegation will be executing a exploratory foray into trade negotiations.",
+        "Future Perfect": "By next month, the forces will have completed their border foray.",
+        "Future Perfect Continuous": "By the end of the summit, they will have been orchestrating diplomatic forays for over a week."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Contango",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In economics and commodity trading, what does the term 'contango' describe?",
+      "options": [
+        "A market condition where the future price of a commodity is higher than the spot price",
+        "An abrupt crash in asset values caused by widespread speculative panic",
+        "A regulatory policy that limits foreign currency exchange rates",
+        "A financial strategy used to hedge against sudden hyperinflation"
+      ],
+      "correct_answer": "A market condition where the future price of a commodity is higher than the spot price",
+      "accepted_answers": [
+        "A market condition where the future price of a commodity is higher than the spot price"
+      ],
+      "meaning": "A situation where the price of a futures contract is higher than the expected spot price at maturity.",
+      "explanation": "Contango reflects a normal upward-sloping forward curve, often incorporating storage costs and interest, contrasting with backwardation.",
+      "tenses": {
+        "Simple Present": "Contango occurs when future delivery prices exceed current spot prices.",
+        "Present Continuous": "The oil market is currently sliding into a deep contango.",
+        "Present Perfect": "Traders have noted that contango has distorted storage economics.",
+        "Present Perfect Continuous": "Economists have been analyzing why contango has persisted in energy markets.",
+        "Simple Past": "Last winter, steep contango rewarded those who stored natural gas.",
+        "Past Continuous": "The futures market was experiencing severe contango during the supply glut.",
+        "Past Perfect": "The commodity had entered contango before the inventory reports were released.",
+        "Past Perfect Continuous": "Investors had been trading within the contango structure for months.",
+        "Simple Future": "Analysts predict the market will enter contango next quarter.",
+        "Future Continuous": "Financial desks will be monitoring the contango curve closely tomorrow.",
+        "Future Perfect": "By harvest time, the grain market will have shifted out of contango.",
+        "Future Perfect Continuous": "By next year, speculators will have been exploiting the contango spread for a full cycle."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Karyotype",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In cytogenetics and molecular biology, what term refers to the complete set of chromosomes of an individual, typically displayed in a photomicrograph organized in a standard sequence?",
+      "options": [
+        "Karyotype",
+        "Kinetic",
+        "Kinetochore",
+        "Karyogamy"
+      ],
+      "correct_answer": "Karyotype",
+      "accepted_answers": [
+        "Karyotype"
+      ],
+      "meaning": "The number and visual appearance of the chromosomes in the cell nuclei of an organism or species.",
+      "explanation": "A karyotype is the specialized profile used by geneticists to examine an individual's chromosomes for numerical or structural abnormalities.",
+      "tenses": {
+        "Simple Present": "The laboratory analyzes the karyotype to detect any chromosomal aberrations.",
+        "Present Continuous": "The researcher is currently examining the patient's karyotype under the microscope.",
+        "Present Perfect": "Geneticists have established a clear karyotype for the newly discovered species.",
+        "Present Perfect Continuous": "The team has been studying this specific karyotype pattern for several months.",
+        "Simple Past": "The physician ordered a karyotype yesterday to confirm the clinical diagnosis.",
+        "Past Continuous": "The technician was mapping the karyotype when the power failure occurred.",
+        "Past Perfect": "They had already completed the karyotype before the patient arrived for the consultation.",
+        "Past Perfect Continuous": "The scientists had been reviewing the karyotype for hours before finding the anomaly.",
+        "Simple Future": "The genetic counselor will explain the karyotype results to the family tomorrow.",
+        "Future Continuous": "The laboratory will be processing a new karyotype batch during the morning shift.",
+        "Future Perfect": "By next week, the specialist will have finalized the karyotype analysis.",
+        "Future Perfect Continuous": "By the end of the study, the team will have been evaluating this karyotype data for over a year."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Non-tariff",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which of the following terms describes trade barriers that restrict imports through quotas, embargoes, sanctions, or restrictive bureaucratic regulations rather than through standard financial duties?",
+      "options": [
+        "Non-tariff",
+        "Neoliberal",
+        "Nationalistic",
+        "Nominal"
+      ],
+      "correct_answer": "Non-tariff",
+      "accepted_answers": [
+        "Non-tariff"
+      ],
+      "meaning": "Pertaining to restrictions on international trade that take forms other than traditional import taxes or duties, such as quotas or strict licensing requirements.",
+      "explanation": "Non-tariff barriers are strategic policy measures used by governments to regulate trade volume without directly imposing monetary tariffs on incoming goods.",
+      "tenses": {
+        "Simple Present": "The administration implements a strict non-tariff framework.",
+        "Present Continuous": "Economists are analyzing the rising non-tariff regulations today.",
+        "Present Perfect": "Governments have introduced various non-tariff measures this year.",
+        "Present Perfect Continuous": "Policy analysts have been evaluating non-tariff policies for months.",
+        "Simple Past": "The ministry enacted a severe non-tariff policy last quarter.",
+        "Past Continuous": "Trade experts were debating the non-tariff barriers during the summit.",
+        "Past Perfect": "Authorities had established several non-tariff quotas before the trade talk.",
+        "Past Perfect Continuous": "Regulators had been tightening non-tariff controls prior to the agreement.",
+        "Simple Future": "The council will announce additional non-tariff restrictions tomorrow.",
+        "Future Continuous": "Officials will be reviewing non-tariff impacts throughout the next fiscal year.",
+        "Future Perfect": "The trade committee will have implemented all non-tariff policies by December.",
+        "Future Perfect Continuous": "Experts will have been monitoring non-tariff barriers for an entire decade by then."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Psittacism",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the context of cognitive psychology and communication, what does the term 'psittacism' describe?",
+      "options": [
+        "The mechanical repetition of words without understanding their meaning",
+        "A heightened state of awareness regarding social hierarchies",
+        "The tendency to project one's own insecurities onto others",
+        "An intense, irrational fear of avian creatures"
+      ],
+      "correct_answer": "The mechanical repetition of words without understanding their meaning",
+      "accepted_answers": [
+        "The mechanical repetition of words without understanding their meaning"
+      ],
+      "meaning": "The act of repeating words or phrases mechanically or parrot-like, without comprehension of their significance.",
+      "explanation": "Derived from the Greek word for parrot, psittacism refers to the behavior of reciting information or speech patterns devoid of genuine cognitive engagement or semantic understanding.",
+      "tenses": {
+        "Simple Present": "He exhibits psittacism whenever he quotes the manual without grasping the underlying logic.",
+        "Present Continuous": "The student is engaging in psittacism by reciting the definitions without analyzing the concepts.",
+        "Present Perfect": "The professor has identified psittacism in the students' rote memorization of the lecture.",
+        "Present Perfect Continuous": "The debater has been relying on psittacism rather than constructing original arguments.",
+        "Simple Past": "The candidate's response displayed clear psittacism during the interview.",
+        "Past Continuous": "He was demonstrating psittacism while he repeated the slogans during the rally.",
+        "Past Perfect": "The audience had realized that the speaker's performance was merely psittacism.",
+        "Past Perfect Continuous": "The critic had been noting the author's tendency toward psittacism throughout the entire manuscript.",
+        "Simple Future": "The examiner will detect psittacism if the candidate simply parrots the textbook.",
+        "Future Continuous": "The students will be lapsing into psittacism if they do not study the actual theory.",
+        "Future Perfect": "By the end of the semester, the teacher will have eliminated psittacism from the class discussions.",
+        "Future Perfect Continuous": "The researchers will have been studying the effects of psittacism on linguistic development for a decade."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "listless",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"listless\"?",
+      "options": [
+        "energetic",
+        "lethargic",
+        "vibrant",
+        "enthusiastic"
+      ],
+      "correct_answer": "lethargic",
+      "accepted_answers": [
+        "lethargic"
+      ],
+      "meaning": "Lacking energy or enthusiasm; sluggish.",
+      "explanation": "\"Lethargic\" shares the exact emotional and behavioral trait of sluggishness and lack of vitality. The other options describe high energy or excitement."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "Secretion",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Secretion\"?",
+      "options": [
+        "discharge",
+        "barrier",
+        "capsule",
+        "vessel"
+      ],
+      "correct_answer": "discharge",
+      "accepted_answers": [
+        "discharge"
+      ],
+      "meaning": "The production and release of a substance from a cell or gland.",
+      "explanation": "Discharge shares the meaning of releasing bodily fluids or substances. Barrier, capsule, and vessel refer to anatomical structures rather than the released product."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "reticent",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"reticent\"?",
+      "options": [
+        "loquacious",
+        "reserved",
+        "boastful",
+        "expressive"
+      ],
+      "correct_answer": "reserved",
+      "accepted_answers": [
+        "reserved"
+      ],
+      "meaning": "Not revealing one's thoughts or feelings readily; taciturn or restrained.",
+      "explanation": "\"Reserved\" accurately captures the restrained and uncommunicative nature of someone who is reticent. Loquacious, boastful, and expressive denote talkativeness or openness."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "Improvisation",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Improvisation\"?",
+      "options": [
+        "Extemporization",
+        "Pasticheur",
+        "Composition",
+        "Recapitulation"
+      ],
+      "correct_answer": "Extemporization",
+      "accepted_answers": [
+        "Extemporization"
+      ],
+      "meaning": "The act of creating or performing something spontaneously without prior preparation.",
+      "explanation": "Extemporization means making something up on the spot, perfectly aligning with improvisation in artistic performance. The other terms denote structured creation, pastiche work, or summing up."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "Brangle",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Brangle\"?",
+      "options": [
+        "dispute",
+        "triumph",
+        "allotment",
+        "protocol"
+      ],
+      "correct_answer": "dispute",
+      "accepted_answers": [
+        "dispute"
+      ],
+      "meaning": "A complex or noisy argument, disagreement, or squabble.",
+      "explanation": "Brangle refers to a contentious dispute. The other options represent success, distribution, or formal procedure, which do not carry the argumentative connotation of the target word."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "pronoun-case: reflexive-pronoun",
+      "part_of_speech": "Grammar • Pronouns",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Both my colleague and myself / attended the conference in Geneva / to present our findings / on renewable energy.\"",
+      "options": [
+        "Both my colleague and myself",
+        "attended the conference in Geneva",
+        "to present our findings",
+        "on renewable energy."
+      ],
+      "correct_answer": "Both my colleague and myself",
+      "accepted_answers": [
+        "Both my colleague and myself"
+      ],
+      "meaning": "Corrected: Both my colleague and I attended the conference in Geneva to present our findings on renewable energy.",
+      "explanation": "A reflexive pronoun ('myself') cannot be used as a simple subject pronoun. The correct subject form is 'I'."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "inversion: negative-adverbial-scarcely",
+      "part_of_speech": "Grammar • Inversion",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Scarcely had she entered the quiet library when she noticed the rare manuscript missing.\"",
+      "options": [
+        "Scarcely had she entered",
+        "the quiet library",
+        "when she noticed",
+        "the rare manuscript missing."
+      ],
+      "correct_answer": "Scarcely had she entered",
+      "accepted_answers": [
+        "Scarcely had she entered"
+      ],
+      "meaning": "Corrected: Scarcely had she entered the quiet library when she noticed the rare manuscript missing.",
+      "explanation": "When a sentence begins with a negative adverbial like 'scarcely', auxiliary-subject inversion is correctly applied ('had she entered'), making this segment grammatically sound alongside all other parts."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: collective-noun-committee",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The committee are divided in their opinions regarding the new proposal.\"",
+      "options": [
+        "The committee",
+        "are divided",
+        "in their opinions",
+        "regarding the new proposal."
+      ],
+      "correct_answer": "are divided",
+      "accepted_answers": [
+        "are divided"
+      ],
+      "meaning": "Corrected: The committee is divided in its opinion regarding the new proposal.",
+      "explanation": "When a collective noun acts as a single unit, it requires a singular verb. Since 'committee' is treated as a unified entity here, 'is' is preferred over 'are', making the plural verb the erroneous choice."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "inversion: negative-adverbial-no-sooner",
+      "part_of_speech": "Grammar • Inversion",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"No sooner the diplomat arrived than the negotiations were abruptly cancelled.\"",
+      "options": [
+        "No sooner",
+        "the diplomat arrived",
+        "than the negotiations",
+        "were abruptly cancelled."
+      ],
+      "correct_answer": "the diplomat arrived",
+      "accepted_answers": [
+        "the diplomat arrived"
+      ],
+      "meaning": "Corrected: No sooner had the diplomat arrived than the negotiations were abruptly cancelled.",
+      "explanation": "Negative adverbials like 'No sooner' require subject-auxiliary inversion. The correct structure must be 'had the diplomat arrived' to satisfy the formal inverted syntax."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "compound-noun-plural: head-of-state",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"During the international summit, several",
+      "options": [
+        "During the international summit, several",
+        "heads-of-state gathered to negotiate",
+        "new environmental treaties",
+        "and trade agreements."
+      ],
+      "correct_answer": "heads-of-state gathered to negotiate",
+      "accepted_answers": [
+        "heads-of-state gathered to negotiate"
+      ],
+      "meaning": "Corrected: During the international summit, several head of states gathered to negotiate new environmental treaties and trade agreements. / Alternatively: heads of state.",
+      "explanation": "In compound noun phrases like 'head of state', the plural inflection attaches to the primary noun head ('heads of state'), making hyphenated 'heads-of-state' unidiomatic in standard formal prose."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Kinetic",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Relating to or resulting from motion.\"",
+      "options": [
+        "Kinetic",
+        "Known",
+        "Kantian",
+        "Kindled"
+      ],
+      "correct_answer": "Kinetic",
+      "accepted_answers": [
+        "Kinetic"
+      ],
+      "meaning": "Pertaining to motion or active movement.",
+      "explanation": "Kinetic directly originates from the study of forces and movement, setting it apart from Kantian (philosophical), known, or kindled."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "Ecosystem",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A biological community of interacting organisms and their physical environment functioning as a unit.\"",
+      "options": [
+        "Ecosphere",
+        "Ecosystem",
+        "Ecotone",
+        "Eclogue"
+      ],
+      "correct_answer": "Ecosystem",
+      "accepted_answers": [
+        "Ecosystem"
+      ],
+      "meaning": "A community of living organisms interacting with one another and with their non-living physical environment.",
+      "explanation": "Ecosystem specifically refers to the interaction between living and non-living components in a defined area, whereas ecosphere denotes the global sum of all ecosystems, and ecotone is a transition zone between two different communities."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Hedonism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The ethical theory that pleasure is the highest good and proper aim of human life.\"",
+      "options": [
+        "Hermeticism",
+        "Holism",
+        "Hedonism",
+        "Humanism"
+      ],
+      "correct_answer": "Hedonism",
+      "accepted_answers": [
+        "Hedonism"
+      ],
+      "meaning": "The pursuit of pleasure as the primary or highest value.",
+      "explanation": "Hedonism specifically targets the philosophical elevation of pleasure. Hermeticism refers to esoteric traditions, holism to systems theory, and humanism focuses on human agency."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Agnosticism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The philosophical view that the existence of God, the divine, or the supernatural is unknown or unknowable.\"",
+      "options": [
+        "Absurdism",
+        "Agnosticism",
+        "Atomism",
+        "Animism"
+      ],
+      "correct_answer": "Agnosticism",
+      "accepted_answers": [
+        "Agnosticism"
+      ],
+      "meaning": "A stance of uncertainty regarding ultimate spiritual or divine truths.",
+      "explanation": "Agnosticism centers on the unknowability of ultimate realities. Absurdism deals with the conflict between humans and meaningless universes, atomism with indivisible building blocks, and animism with spiritual essence in objects."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Value-added",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Having features or services added to a product or service that go beyond the basic standard, thereby increasing its market worth.\"",
+      "options": [
+        "Vertically-integrated",
+        "Venture-backed",
+        "Vouchsafed",
+        "Value-added"
+      ],
+      "correct_answer": "Value-added",
+      "accepted_answers": [
+        "Value-added"
+      ],
+      "meaning": "Enhancing a product's utility or market value through supplemental improvements.",
+      "explanation": "Value-added captures the economic enrichment of baseline goods. Vertically-integrated, venture-backed, and vouchsafed refer to supply chain control, funding, and formal granting, respectively."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "play your cards close to your chest",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"play your cards close to your chest\"",
+      "options": [
+        "To conceal one's intentions, plans, or resources from others",
+        "To hold fragile items securely against the body",
+        "To gamble all financial capital on a single risky venture",
+        "To reveal business strategies openly to build market trust"
+      ],
+      "correct_answer": "To conceal one's intentions, plans, or resources from others",
+      "accepted_answers": [
+        "To conceal one's intentions, plans, or resources from others"
+      ],
+      "meaning": "To act secretively or cautiously regarding one's strategic position.",
+      "explanation": "Derived from card games where players hide their hands from opponents, it means keeping tactics confidential in trade or negotiation."
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "read someone like an open book",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"read someone like an open book\"",
+      "options": [
+        "To easily understand someone's thoughts, feelings, or motives",
+        "To read long psychological texts out loud to patients",
+        "To misinterpret a person's behavior due to lack of empathy",
+        "To study literary critiques of human personality disorders"
+      ],
+      "correct_answer": "To easily understand someone's thoughts, feelings, or motives",
+      "accepted_answers": [
+        "To easily understand someone's thoughts, feelings, or motives"
+      ],
+      "meaning": "To perceive another person's inner state with complete clarity.",
+      "explanation": "When someone's expressions and actions are transparent, you can read them as effortlessly as reading easily accessible text."
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "cut from the same cloth",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"cut from the same cloth\"",
+      "options": [
+        "Having very similar traits, characteristics, or origins",
+        "Tailored using identical fabric for uniform construction",
+        "Fabricated through faulty manufacturing techniques",
+        "Divided into separate sections during architectural planning"
+      ],
+      "correct_answer": "Having very similar traits, characteristics, or origins",
+      "accepted_answers": [
+        "Having very similar traits, characteristics, or origins"
+      ],
+      "meaning": "Sharing fundamental qualities or behavioral patterns due to a common background.",
+      "explanation": "Drawing from the tailoring trade, garments cut from the same bolt of fabric share identical texture and pattern, mirroring human resemblances."
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "race to the bottom",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"race to the bottom\"",
+      "options": [
+        "A competitive situation where companies or governments lower standards, wages, or regulations to gain an advantage",
+        "An economic model focused entirely on maximizing corporate profit margins through automation",
+        "A sudden drop in market prices due to excessive surplus inventory across global shipping routes",
+        "A government strategy of providing heavy subsidies to struggling domestic industries"
+      ],
+      "correct_answer": "A competitive situation where companies or governments lower standards, wages, or regulations to gain an advantage",
+      "accepted_answers": [
+        "A competitive situation where companies or governments lower standards, wages, or regulations to gain an advantage"
+      ],
+      "meaning": "A socio-economic phrase describing a situation where deregulation or reduction of standards is used to attract business or trade.",
+      "explanation": "The idiom 'race to the bottom' highlights how ruthless economic competition can degrade safety, labor, or environmental standards. For example, 'Deregulation among neighboring districts resulted in a destructive race to the bottom.'."
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "hold up a mirror to society",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"hold up a mirror to society\"",
+      "options": [
+        "To reflect cultural truths, flaws, and realities candidly through artistic expression",
+        "To manufacture reflective architectural glass for urban skyscrapers",
+        "To study optical physics in relation to public behavior",
+        "To enforce strict censorship laws on theatrical and literary productions"
+      ],
+      "correct_answer": "To reflect cultural truths, flaws, and realities candidly through artistic expression",
+      "accepted_answers": [
+        "To reflect cultural truths, flaws, and realities candidly through artistic expression"
+      ],
+      "meaning": "To portray human nature and societal conditions accurately in literature or art.",
+      "explanation": "In artistic criticism, a work that holds up a mirror to society forces audiences to confront unvarnished cultural realities and moral questions."
+    }
+  ]
+}
