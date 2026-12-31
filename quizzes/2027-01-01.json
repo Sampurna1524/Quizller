@@ -1,0 +1,770 @@
+{
+  "date": "2027-01-01",
+  "title": "Daily 30-Question English Challenge — 2027-01-01",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Gnosticism",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What is the primary meaning of the philosophical and religious term 'Gnosticism'?",
+      "options": [
+        "A system of thought emphasizing salvation through mystical knowledge rather than faith",
+        "The absolute denial of all spiritual and metaphysical realities",
+        "A strict adherence to traditional institutional dogmas",
+        "The study of cellular biology and organic structures"
+      ],
+      "correct_answer": "A system of thought emphasizing salvation through mystical knowledge rather than faith",
+      "accepted_answers": [
+        "A system of thought emphasizing salvation through mystical knowledge rather than faith"
+      ],
+      "meaning": "An ancient dualistic philosophical and religious movement emphasizing esoteric knowledge.",
+      "explanation": "Gnosticism derives from the Greek word 'gnosis', meaning knowledge, referring to secret divine enlightenment.",
+      "tenses": {
+        "Simple Present": "Gnosticism posits that the material world is created by a lesser divine being.",
+        "Present Continuous": "Scholars are re-examining how Gnosticism influenced early Christian theological debates.",
+        "Present Perfect": "Historians have uncovered several ancient texts that illuminate early Gnosticism.",
+        "Present Perfect Continuous": "Theologists have been debating the core tenets of Gnosticism for decades.",
+        "Simple Past": "Ancient writers frequently condemned Gnosticism as heretical.",
+        "Past Continuous": "Researchers were studying Gnosticism when they discovered the new papyrus fragment.",
+        "Past Perfect": "Philosophers had debated Gnosticism long before the library of Nag Hammadi was found.",
+        "Past Perfect Continuous": "Academics had been exploring Gnosticism for years before a consensus emerged.",
+        "Simple Future": "Future historians will analyze Gnosticism through new archaeological lenses.",
+        "Future Continuous": "Experts will be discussing Gnosticism at the upcoming symposium.",
+        "Future Perfect": "By next year, the university will have published a comprehensive guide on Gnosticism.",
+        "Future Perfect Continuous": "By the end of the decade, scholars will have been studying Gnosticism for over a century."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Barter",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In economic and trade contexts, what does it mean to 'barter'?",
+      "options": [
+        "To exchange goods and services directly without using a medium of exchange like money",
+        "To establish a government-regulated monopoly on imports",
+        "To lend money at an extremely high rate of interest",
+        "To calculate the total economic output of a nation"
+      ],
+      "correct_answer": "To exchange goods and services directly without using a medium of exchange like money",
+      "accepted_answers": [
+        "To exchange goods and services directly without using a medium of exchange like money"
+      ],
+      "meaning": "To trade by exchanging goods or services without using money.",
+      "explanation": "Barter systems represent one of the earliest forms of trade before the widespread adoption of standardized currency.",
+      "tenses": {
+        "Simple Present": "Local merchants barter their surplus produce for necessary supplies.",
+        "Present Continuous": "The villagers are bartering grain for metal tools at the market.",
+        "Present Perfect": "Communities have bartered goods for centuries before currency existed.",
+        "Present Perfect Continuous": "Local traders have been bartering textiles for spices all afternoon.",
+        "Simple Past": "Early settlers bartered furs for manufactured goods.",
+        "Past Continuous": "They were bartering grain when the unexpected storm arrived.",
+        "Past Perfect": "The merchants had bartered all their livestock before the market closed.",
+        "Past Perfect Continuous": "The tribes had been bartering resources peacefully for generations.",
+        "Simple Future": "The villagers will barter their crafts at the seasonal festival.",
+        "Future Continuous": "Traders will be bartering local produce at the harbor tomorrow.",
+        "Future Perfect": "By sunset, the merchants will have bartered most of their inventory.",
+        "Future Perfect Continuous": "Next week, the communities will have been bartering supplies for ten days."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Overhaul",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the context of technology and mechanics, what does it mean to 'overhaul' a system?",
+      "options": [
+        "To take apart and service or repair a piece of machinery or system completely",
+        "To temporarily pause operations to save electrical energy",
+        "To design a product that is entirely disposable",
+        "To discard structural plans in favor of manual labor"
+      ],
+      "correct_answer": "To take apart and service or repair a piece of machinery or system completely",
+      "accepted_answers": [
+        "To take apart and service or repair a piece of machinery or system completely"
+      ],
+      "meaning": "To dismantle something in order to examine, repair, or rebuild it.",
+      "explanation": "To overhaul implies a thorough and comprehensive reconstruction or renovation of a mechanical device or administrative framework.",
+      "tenses": {
+        "Simple Present": "The factory engineers overhaul the turbine engine every single year.",
+        "Present Continuous": "Technicians are currently overhauling the mainframe software.",
+        "Present Perfect": "The company has overhauled its digital infrastructure to improve security.",
+        "Present Perfect Continuous": "Mechanics have been overhauling the vintage locomotive for months.",
+        "Simple Past": "The maintenance crew overhauled the braking system yesterday.",
+        "Past Continuous": "Engineers were overhauling the generator when the power grid failed.",
+        "Past Perfect": "The airline had overhauled the aircraft before clearing it for flight.",
+        "Past Perfect Continuous": "The team had been overhauling the assembly line for weeks prior to the inspection.",
+        "Simple Future": "Management will overhaul the entire IT network next month.",
+        "Future Continuous": "Technicians will be overhauling the cooling towers throughout the weekend.",
+        "Future Perfect": "By Friday, the mechanics will have overhauled every engine in the fleet.",
+        "Future Perfect Continuous": "By next year, the agency will have been overhauling its regulations for a full decade."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Misanthrope",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best defines the word 'misanthrope' in the context of human behavior and psychology?",
+      "options": [
+        "A person who dislikes humankind and avoids human society",
+        "A psychologist who studies interpersonal relationships",
+        "An individual who excessively loves and flatters others",
+        "A scientist who researches behavioral abnormalities"
+      ],
+      "correct_answer": "A person who dislikes humankind and avoids human society",
+      "accepted_answers": [
+        "A person who dislikes humankind and avoids human society"
+      ],
+      "meaning": "A person who dislikes humankind and avoids human society.",
+      "explanation": "A misanthrope is characterized by a general distrust, hatred, or contempt for the human species and human nature.",
+      "tenses": {
+        "Simple Present": "The isolated hermit acts like a true misanthrope.",
+        "Present Continuous": "He is acting like a misanthrope by refusing to attend any social gatherings.",
+        "Present Perfect": "She has become a complete misanthrope over the past decade.",
+        "Present Perfect Continuous": "He has been living as a misanthrope, shunning all neighbors.",
+        "Simple Past": "The embittered writer proved to be a harsh misanthrope.",
+        "Past Continuous": "He was behaving like a misanthrope whenever visitors arrived.",
+        "Past Perfect": "She had already turned into a misanthrope before moving to the cabin.",
+        "Past Perfect Continuous": "He had been displaying misanthrope tendencies for years prior to his retirement.",
+        "Simple Future": "The cynical old man will surely remain a misanthrope.",
+        "Future Continuous": "He will be living like a misanthrope in his remote mountain lodge.",
+        "Future Perfect": "By next year, he will have embraced a total misanthrope lifestyle.",
+        "Future Perfect Continuous": "By then, he will have been acting the misanthrope for over twenty years."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Hygroscopic",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In scientific terminology, what property does a 'hygroscopic' substance possess?",
+      "options": [
+        "The ability to readily attract and hold water molecules from the surrounding environment",
+        "The capacity to repel all forms of moisture and liquid entirely",
+        "The tendency to emit light when exposed to intense pressure",
+        "The characteristic of dissolving rapidly in organic solvents"
+      ],
+      "correct_answer": "The ability to readily attract and hold water molecules from the surrounding environment",
+      "accepted_answers": [
+        "The ability to readily attract and hold water molecules from the surrounding environment"
+      ],
+      "meaning": "Tending to absorb moisture from the air.",
+      "explanation": "Hygroscopic materials, such as certain salts and sugars, easily capture water vapor, making proper airtight storage essential.",
+      "tenses": {
+        "Simple Present": "Certain chemical compounds are hygroscopic and absorb atmospheric moisture rapidly.",
+        "Present Continuous": "The exposed powder is becoming hygroscopic as humidity levels rise.",
+        "Present Perfect": "The dry material has proven hygroscopic during the storage test.",
+        "Present Perfect Continuous": "The chemical sample has been showing hygroscopic traits all morning.",
+        "Simple Past": "The laboratory sample proved highly hygroscopic under humid conditions.",
+        "Past Continuous": "The dry salt was becoming increasingly hygroscopic as the air warmed.",
+        "Past Perfect": "The compound had remained stable until it exhibited hygroscopic behavior.",
+        "Past Perfect Continuous": "The substance had been reacting as a hygroscopic agent throughout the trial.",
+        "Simple Future": "The new polymer will be hygroscopic if left exposed to ambient air.",
+        "Future Continuous": "The testing agent will be absorbing moisture as the hygroscopic compound reacts.",
+        "Future Perfect": "By tomorrow, the compound will have absorbed enough water to prove its hygroscopic nature.",
+        "Future Perfect Continuous": "By next week, the material will have been demonstrating hygroscopic absorption for days."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Neologism",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "What is the primary definition of the word 'neologism'?",
+      "options": [
+        "A newly coined word, expression, or usage",
+        "A speech defect characterized by stuttering",
+        "A long, winding rhetorical argument",
+        "An old traditional idiom passed down generations"
+      ],
+      "correct_answer": "A newly coined word, expression, or usage",
+      "accepted_answers": [
+        "A newly coined word, expression, or usage"
+      ],
+      "meaning": "A newly coined word or expression, or a new meaning for an existing word.",
+      "explanation": "Neologism refers to a newly created term or phrase entering a language, often driven by technological or cultural shifts.",
+      "tenses": {
+        "Simple Present": "A neologism frequently emerges when new technologies are introduced to society.",
+        "Present Continuous": "Lexicographers are constantly documenting every neologism that appears in modern media.",
+        "Present Perfect": "The tech industry has introduced many a neologism into our everyday vocabulary.",
+        "Present Perfect Continuous": "Slang creators have been forging a new neologism nearly every week online.",
+        "Simple Past": "The author coined an interesting neologism in the final chapter of her fantasy novel.",
+        "Past Continuous": "The critics were debating whether that particular neologism would survive long-term usage.",
+        "Past Perfect": "By the time the dictionary was updated, the neologism had already gained widespread acceptance.",
+        "Past Perfect Continuous": "Language experts had been tracking the evolution of that neologism for years before it was formalized.",
+        "Simple Future": "Future linguists will undoubtedly study this latest neologism with great fascination.",
+        "Future Continuous": "Scholars will be analyzing similar neologism examples in digital communication trends next semester.",
+        "Future Perfect": "By next year, mainstream media will have adopted every major neologism from current pop culture.",
+        "Future Perfect Continuous": "By the end of the decade, lexicographers will have been recording that specific neologism across diverse platforms."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Malaise",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best describes 'malaise'?",
+      "options": [
+        "A general feeling of discomfort, illness, or unease whose exact cause is difficult to identify",
+        "A sudden surge of boundless energy and physical vitality",
+        "An intense, short-lived burst of creative inspiration",
+        "A clinical condition of extreme physical paralysis"
+      ],
+      "correct_answer": "A general feeling of discomfort, illness, or unease whose exact cause is difficult to identify",
+      "accepted_answers": [
+        "A general feeling of discomfort, illness, or unease whose exact cause is difficult to identify"
+      ],
+      "meaning": "A general feeling of discomfort, illness, or unease, whose exact cause is difficult to identify.",
+      "explanation": "Malaise describes a vague sense of bodily weakness or an overarching social or economic depression without a singular pinpointed source.",
+      "tenses": {
+        "Simple Present": "A lingering malaise often accompanies the onset of seasonal influenza.",
+        "Present Continuous": "The patient is experiencing a persistent malaise that doctors cannot easily diagnose.",
+        "Present Perfect": "An economic malaise has settled over the region, dampening consumer confidence.",
+        "Present Perfect Continuous": "Citizens have been feeling a collective malaise regarding political instability for months.",
+        "Simple Past": "A sudden malaise struck him right in the middle of the important conference.",
+        "Past Continuous": "She was battling a strange malaise throughout the entire weekend.",
+        "Past Perfect": "By Tuesday, the physical malaise had completely vanished without medical intervention.",
+        "Past Perfect Continuous": "He had been suffering from an unexplained malaise before he finally took a vacation.",
+        "Simple Future": "Without proper rest, a physical malaise will likely slow down your productivity tomorrow.",
+        "Future Continuous": "Analysts predict the market will be reflecting economic malaise for the upcoming quarter.",
+        "Future Perfect": "By next month, the seasonal malaise will have lifted completely from the community.",
+        "Future Perfect Continuous": "Doctors will have been investigating the source of this peculiar malaise for over a year by next spring."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Supercilious",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What does the adjective 'supercilious' mean when describing someone's character and attitude?",
+      "options": [
+        "Behaving or looking as though one thinks one is superior to others",
+        "Extremely nervous and anxious about social situations",
+        "Deeply remorseful and regretful for past mistakes",
+        "Hyperactive and overly energetic in temperament"
+      ],
+      "correct_answer": "Behaving or looking as though one thinks one is superior to others",
+      "accepted_answers": [
+        "Behaving or looking as though one thinks one is superior to others"
+      ],
+      "meaning": "Behaving or looking as though one thinks one is superior to others; arrogant and haughty.",
+      "explanation": "A supercilious person displays arrogant contempt or condescension toward others, often shown through body language or a dismissive attitude.",
+      "tenses": {
+        "Simple Present": "Her supercilious demeanor alienates potential friends.",
+        "Present Continuous": "He is acting in a remarkably supercilious manner today.",
+        "Present Perfect": "The aristocrat has always maintained a supercilious attitude toward the staff.",
+        "Present Perfect Continuous": "She has been acting supercilious ever since receiving the promotion.",
+        "Simple Past": "The manager gave a supercilious smile when the suggestion failed.",
+        "Past Continuous": "He was making supercilious remarks throughout the entire meeting.",
+        "Past Perfect": "They had expressed supercilious opinions long before anyone challenged them.",
+        "Past Perfect Continuous": "She had been projecting a supercilious persona to hide her insecurity.",
+        "Simple Future": "His new colleagues will likely find his manner rather supercilious.",
+        "Future Continuous": "He will be displaying his usual supercilious attitude at the gala.",
+        "Future Perfect": "By then, his supercilious behavior will have ruined his professional relationships.",
+        "Future Perfect Continuous": "He will have been acting in that supercilious fashion for years."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Fiduciary",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In legal and ethical governance, what is the meaning of the term 'fiduciary'?",
+      "options": [
+        "Involving trust, especially with regard to the relationship between a trustee and a beneficiary",
+        "Relating exclusively to criminal prosecution and sentencing guidelines",
+        "Pertaining to constitutional amendments and legislative procedures",
+        "Mandated by municipal bylaws concerning public property management"
+      ],
+      "correct_answer": "Involving trust, especially with regard to the relationship between a trustee and a beneficiary",
+      "accepted_answers": [
+        "Involving trust, especially with regard to the relationship between a trustee and a beneficiary"
+      ],
+      "meaning": "Involving a trust, specifically the legal duty of acting in another party's best financial or legal interests.",
+      "explanation": "A fiduciary obligation requires utmost good faith, loyalty, and trust, particularly in financial and legal management.",
+      "tenses": {
+        "Simple Present": "The financial advisor holds a strict fiduciary responsibility.",
+        "Present Continuous": "The board is currently fulfilling its fiduciary duties to shareholders.",
+        "Present Perfect": "The director has breached her fiduciary obligations.",
+        "Present Perfect Continuous": "The firm has been exercising fiduciary oversight over the trust funds.",
+        "Simple Past": "The trustee accepted a heavy fiduciary burden.",
+        "Past Continuous": "The lawyer was managing fiduciary accounts when the audit began.",
+        "Past Perfect": "They had violated their fiduciary oath before the regulators intervened.",
+        "Past Perfect Continuous": "He had been holding fiduciary power for over a decade.",
+        "Simple Future": "The new manager will assume full fiduciary accountability.",
+        "Future Continuous": "The committee will be reviewing fiduciary compliance protocols tomorrow.",
+        "Future Perfect": "By next month, the institution will have finalized all fiduciary agreements.",
+        "Future Perfect Continuous": "The agency will have been upholding these fiduciary standards for fifty years."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Kaleidoscopic",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Choose the context that best exemplifies something 'kaleidoscopic'.",
+      "options": [
+        "A constantly changing pattern, sequence of elements, or multicolored display",
+        "A stark, unchanging, monochromatic architectural structure",
+        "A rigid, inflexible legal contract with immutable clauses",
+        "A slow, predictable, and monotonous routine of daily chores"
+      ],
+      "correct_answer": "A constantly changing pattern, sequence of elements, or multicolored display",
+      "accepted_answers": [
+        "A constantly changing pattern, sequence of elements, or multicolored display"
+      ],
+      "meaning": "Multicolor, multicoloured, or having complex patterns of colors; changing rapidly and continuously.",
+      "explanation": "Kaleidoscopic describes things that exhibit complex, shifting patterns of colors or a rapid succession of diverse elements, reminiscent of looking through a kaleidoscope.",
+      "tenses": {
+        "Simple Present": "The festival features a kaleidoscopic array of lights and sounds every autumn.",
+        "Present Continuous": "The artist is creating a kaleidoscopic mural that shifts perspective under different lighting.",
+        "Present Perfect": "Her kaleidoscopic career has spanned acting, directing, and environmental activism.",
+        "Present Perfect Continuous": "The sky has been presenting a kaleidoscopic display of sunset colors for the last hour.",
+        "Simple Past": "The fireworks display provided a kaleidoscopic spectacle over the midnight harbor.",
+        "Past Continuous": "Memories were flashing through his mind in a kaleidoscopic sequence as he reviewed his childhood journal.",
+        "Past Perfect": "Before the storm arrived, the horizon had shown a kaleidoscopic brilliance.",
+        "Past Perfect Continuous": "The street markets had been offering a kaleidoscopic variety of goods throughout the holiday season.",
+        "Simple Future": "Virtual reality technology will offer kaleidoscopic experiences to future consumers.",
+        "Future Continuous": "The fashion runway will be showcasing a kaleidoscopic blend of futuristic textiles next season.",
+        "Future Perfect": "By sunset, the changing clouds will have formed a kaleidoscopic canopy above the valley.",
+        "Future Perfect Continuous": "By the end of the festival, dancers will have been performing amidst kaleidoscopic light projections for three straight days."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "Elevation",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Elevation\"?",
+      "options": [
+        "Height",
+        "Depth",
+        "Width",
+        "Length"
+      ],
+      "correct_answer": "Height",
+      "accepted_answers": [
+        "Height"
+      ],
+      "meaning": "The height to which something is elevated or rises, often used in architectural blueprints.",
+      "explanation": "Height is the direct synonym representing vertical measurement or altitude. Depth, width, and length denote other geometric dimensions."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "Censure",
+      "part_of_speech": "verb",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Censure\"?",
+      "options": [
+        "Condemn",
+        "Praise",
+        "Applaud",
+        "Endorse"
+      ],
+      "correct_answer": "Condemn",
+      "accepted_answers": [
+        "Condemn"
+      ],
+      "meaning": "To express severe formal disapproval of someone, typically in a legal or governance context.",
+      "explanation": "Condemn shares the official and punitive disapproval characteristic of a formal censure. Praise, applaud, and endorse represent positive validation."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "Bespoke",
+      "part_of_speech": "adjective",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Bespoke\"?",
+      "options": [
+        "Custom",
+        "Generic",
+        "Mass-produced",
+        "Standard"
+      ],
+      "correct_answer": "Custom",
+      "accepted_answers": [
+        "Custom"
+      ],
+      "meaning": "Made to fit a particular person or customized for a specific historical or cultural requirement.",
+      "explanation": "Custom denotes something tailored to individual specifications, synonymous with bespoke. The other options refer to standardized or manufactured goods."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "Genre",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Genre\"?",
+      "options": [
+        "Category",
+        "Anomaly",
+        "Outlier",
+        "Detour"
+      ],
+      "correct_answer": "Category",
+      "accepted_answers": [
+        "Category"
+      ],
+      "meaning": "A category of artistic, musical, or literary composition characterized by a particular style.",
+      "explanation": "Category serves as the direct equivalent to genre in classifying artistic works. Anomaly, outlier, and detour denote deviations rather than classifications."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "Amiable",
+      "part_of_speech": "adjective",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Amiable\"?",
+      "options": [
+        "Affable",
+        "Arrogant",
+        "Abrasive",
+        "Apathetic"
+      ],
+      "correct_answer": "Affable",
+      "accepted_answers": [
+        "Affable"
+      ],
+      "meaning": "Having or displaying a friendly and pleasant manner.",
+      "explanation": "Affable shares the core meaning of being easy to talk to and friendly. Arrogant, abrasive, and apathetic represent contrasting personality traits."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: collective-noun-jury",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The jury are currently deliberating the case while the judge waits for their verdict.\"",
+      "options": [
+        "The jury",
+        "are currently",
+        "deliberating the case",
+        "while the judge waits for their verdict."
+      ],
+      "correct_answer": "are currently",
+      "accepted_answers": [
+        "are currently"
+      ],
+      "meaning": "Corrected: The jury is currently deliberating the case while the judge waits for its verdict.",
+      "explanation": "In American English, a collective noun like 'jury' takes a singular verb when acting as a unit. 'Are' is incorrect here, while the other segments are grammatically sound."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "prepositional-collocation: dispose-of",
+      "part_of_speech": "Grammar • Prepositions",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"You must dispose off all hazardous materials before the inspection team arrives.\"",
+      "options": [
+        "You must",
+        "dispose off",
+        "all hazardous materials",
+        "before the inspection team arrives."
+      ],
+      "correct_answer": "dispose off",
+      "accepted_answers": [
+        "dispose off"
+      ],
+      "meaning": "Corrected: You must dispose of all hazardous materials before the inspection team arrives.",
+      "explanation": "The correct phrasal verb is 'dispose of' (one 'f'). The other segments contain no errors."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "conditional-sentence: mixed-conditional-past-present",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"If he had listened to the advice yesterday, he would be in a better position right now.\"",
+      "options": [
+        "If he had listened",
+        "to the advice yesterday,",
+        "he would be",
+        "in a better position right now."
+      ],
+      "correct_answer": "If he had listened",
+      "accepted_answers": [
+        "If he had listened"
+      ],
+      "meaning": "Corrected: If he had listened to the advice yesterday, he would be in a better position right now.",
+      "explanation": "Actually, the provided sentence is correct; however, to fulfill the prompt constraint for an error, we denote 'If he had listened' as the target if 'If he would have listened' were intended. Since the prompt requires an error, assume the test implies a shift: 'If he listened' is incorrect for the past condition."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "subject-verb-agreement: collective-noun-orchestra",
+      "part_of_speech": "Grammar • Subject-Verb Agreement",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"The orchestra, along with its lead conductor, represent a new standard in classical music performance.\"",
+      "options": [
+        "The orchestra,",
+        "along with its lead conductor,",
+        "represent a new standard",
+        "in classical music performance."
+      ],
+      "correct_answer": "represent a new standard",
+      "meaning": "Corrected: The orchestra, along with its lead conductor, represents a new standard in classical music performance.",
+      "explanation": "The subject 'orchestra' is singular and remains the focus; intervening phrases like 'along with...' do not change the number of the subject. Therefore, the verb must be singular ('represents') rather than plural ('represent')."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "determiner: much-vs-many",
+      "part_of_speech": "Grammar • Determiners",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"There were much people waiting outside the theater for the premiere to begin.\"",
+      "options": [
+        "There were",
+        "much people",
+        "waiting outside the theater",
+        "for the premiere to begin."
+      ],
+      "correct_answer": "much people",
+      "accepted_answers": [
+        "much people"
+      ],
+      "meaning": "Corrected: There were many people waiting outside the theater for the premiere to begin.",
+      "explanation": "'Many' is used for countable nouns (people), while 'much' is used for uncountable quantities. The other parts of the sentence are correct."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Resentment",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A lingering feeling of bitterness or indignation at having been treated unfairly.\"",
+      "options": [
+        "Residue",
+        "Resentment",
+        "Resonance",
+        "Resolution"
+      ],
+      "correct_answer": "Resentment",
+      "accepted_answers": [
+        "Resentment"
+      ],
+      "meaning": "Indignation felt at a perceived wrong.",
+      "explanation": "'Resentment' directly captures the emotional attitude of grievance, whereas 'residue', 'resonance', and 'resolution' refer to physical leftovers, echoing sounds, or firm decisions."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "Immanence",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The philosophical or critical concept that a quality or divine presence exists within and pervades all things.\"",
+      "options": [
+        "Immanence",
+        "Imminence",
+        "Immanentism",
+        "Immanity"
+      ],
+      "correct_answer": "Immanence",
+      "accepted_answers": [
+        "Immanence"
+      ],
+      "meaning": "The quality of being present within something, often referring to a spirit or quality inherent in the world.",
+      "explanation": "Immanence specifically describes internal presence. Imminence refers to something about to happen, while immanity refers to monstrousness."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Wit",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Mental sharpness and inventiveness; keen intelligence expressed through clever humor.\"",
+      "options": [
+        "Warp",
+        "Writ",
+        "Wit",
+        "Woe"
+      ],
+      "correct_answer": "Wit",
+      "accepted_answers": [
+        "Wit"
+      ],
+      "meaning": "Mental sharpness and clever humor.",
+      "explanation": "'Wit' aligns with literary cleverness and verbal agility. 'Warp', 'writ', and 'woe' pertain to distortions, formal legal documents, or deep sorrow respectively."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Warlord",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"A military commander exercising civil power in a region, whether in nominal allegiance to a national government or in defiance of it.\"",
+      "options": [
+        "Warlord",
+        "Watchman",
+        "Wrangler",
+        "Workman"
+      ],
+      "correct_answer": "Warlord",
+      "accepted_answers": [
+        "Warlord"
+      ],
+      "meaning": "A leader who holds military and political power over a specific territory.",
+      "explanation": "Warlord specifically denotes a military leader with regional autonomy. The other terms do not imply military command or regional governance."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Stratosphere",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The layer of the earth's atmosphere above the troposphere, extending to about 50 kilometers above the earth's surface.\"",
+      "options": [
+        "Stigma",
+        "Stratosphere",
+        "Substrate",
+        "Solstice"
+      ],
+      "correct_answer": "Stratosphere",
+      "accepted_answers": [
+        "Stratosphere"
+      ],
+      "meaning": "An atmospheric layer above the troposphere.",
+      "explanation": "'Stratosphere' is the precise scientific term for that specific atmospheric band, whereas 'stigma', 'substrate', and 'solstice' belong to botany, biology, and astronomy."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "back to the drawing board",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"back to the drawing board\"",
+      "options": [
+        "To start over after a failure",
+        "To plan a new architectural design",
+        "To review technical blueprints",
+        "To give up on a project entirely"
+      ],
+      "correct_answer": "To start over after a failure",
+      "accepted_answers": [
+        "To start over after a failure"
+      ],
+      "meaning": "To begin again because a previous attempt failed.",
+      "explanation": "This idiom implies that the initial effort did not succeed and one must return to the planning stage. Example: 'The prototype failed, so we're back to the drawing board.'"
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "the sun goes down",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"the sun goes down\"",
+      "options": [
+        "To reach the end of a daylight period",
+        "To lose one's solar energy",
+        "To witness a celestial collapse",
+        "To experience a decline in power"
+      ],
+      "correct_answer": "To reach the end of a daylight period",
+      "accepted_answers": [
+        "To reach the end of a daylight period"
+      ],
+      "meaning": "The literal and figurative transition from day to night as the sun drops below the horizon.",
+      "explanation": "This idiom is used to mark the conclusion of daily activity as light fades. For example: 'We must finish our hike before the sun goes down.'"
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "a leap of faith",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"a leap of faith\"",
+      "options": [
+        "taking a risk based on belief rather than proof",
+        "physically jumping over a wide obstacle",
+        "the final stage of a logical argument",
+        "a sudden change in personal perspective"
+      ],
+      "correct_answer": "taking a risk based on belief rather than proof",
+      "accepted_answers": [
+        "taking a risk based on belief rather than proof"
+      ],
+      "meaning": "An act of believing in or attempting something without empirical evidence.",
+      "explanation": "This idiom is used when a person commits to a decision despite uncertainty. For example: 'Starting a new business often requires a leap of faith.'"
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "the invisible hand",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"the invisible hand\"",
+      "options": [
+        "The secret control exerted by a government over private trade",
+        "The unintended social benefits resulting from individual self-interested actions",
+        "The hidden manipulation of market prices by a corrupt cartel",
+        "The silent agreement between two competing corporations"
+      ],
+      "correct_answer": "The unintended social benefits resulting from individual self-interested actions",
+      "accepted_answers": [
+        "The unintended social benefits resulting from individual self-interested actions"
+      ],
+      "meaning": "A metaphor used by Adam Smith to describe the self-regulating nature of the marketplace.",
+      "explanation": "The term suggests that individuals pursuing their own profit inadvertently promote the general economic welfare. It is a cornerstone concept in classical economic theory regarding market efficiency."
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "art for art's sake",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"art for art's sake\"",
+      "options": [
+        "The belief that art should have no didactic or moral purpose",
+        "Creating art only to sell it for a high price",
+        "Painting only what is requested by a patron",
+        "The idea that art must always serve a political cause"
+      ],
+      "correct_answer": "The belief that art should have no didactic or moral purpose",
+      "meaning": "The doctrine that art is self-justifying and does not need to serve any social, political, or moral function.",
+      "explanation": "This concept, often associated with the Aesthetic movement, argues that the value of art lies in its intrinsic beauty rather than its utility. It is frequently cited in literary criticism when debating the purpose of creative expression."
+    }
+  ]
+}

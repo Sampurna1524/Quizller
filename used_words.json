@@ -509,7 +509,27 @@
     "Ecosystem",
     "Hedonism",
     "Agnosticism",
-    "Value-added"
+    "Value-added",
+    "Gnosticism",
+    "Barter",
+    "Overhaul",
+    "Misanthrope",
+    "Hygroscopic",
+    "Neologism",
+    "Malaise",
+    "Supercilious",
+    "Fiduciary",
+    "Kaleidoscopic",
+    "Elevation",
+    "Censure",
+    "Bespoke",
+    "Genre",
+    "Amiable",
+    "Resentment",
+    "Immanence",
+    "Wit",
+    "Warlord",
+    "Stratosphere"
   ],
   "used_idioms": [
     "turn the corner",
@@ -596,7 +616,12 @@
     "read someone like an open book",
     "cut from the same cloth",
     "race to the bottom",
-    "hold up a mirror to society"
+    "hold up a mirror to society",
+    "back to the drawing board",
+    "the sun goes down",
+    "a leap of faith",
+    "the invisible hand",
+    "art for art's sake"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -683,6 +708,11 @@
     "inversion: negative-adverbial-scarcely",
     "subject-verb-agreement: collective-noun-committee",
     "inversion: negative-adverbial-no-sooner",
-    "compound-noun-plural: head-of-state"
+    "compound-noun-plural: head-of-state",
+    "subject-verb-agreement: collective-noun-jury",
+    "prepositional-collocation: dispose-of",
+    "conditional-sentence: mixed-conditional-past-present",
+    "subject-verb-agreement: collective-noun-orchestra",
+    "determiner: much-vs-many"
   ]
 }
