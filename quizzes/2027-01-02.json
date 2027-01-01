@@ -1,0 +1,767 @@
+{
+  "date": "2027-01-02",
+  "title": "Daily 30-Question English Challenge — 2027-01-02",
+  "questions": [
+    {
+      "id": 1,
+      "category": "vocabulary",
+      "word": "Somatization",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What is the psychological term for the production of physical symptoms—such as pain, fatigue, or nausea—in the absence of a known organic pathology, often driven by underlying emotional distress?",
+      "options": [
+        "Somatization",
+        "Sublimation",
+        "Segmentation",
+        "Symbiosis"
+      ],
+      "correct_answer": "Somatization",
+      "accepted_answers": [
+        "Somatization"
+      ],
+      "meaning": "The expression of psychological distress through physical symptoms.",
+      "explanation": "Somatization refers to the process where mental or emotional stress manifests as bodily complaints without an underlying physical cause.",
+      "tenses": {
+        "Simple Present": "Somatization occurs when emotional distress manifests as bodily pain.",
+        "Present Continuous": "The patient is experiencing somatization right now due to chronic work stress.",
+        "Present Perfect": "Medical professionals have studied somatization extensively in behavioral clinics.",
+        "Present Perfect Continuous": "Researchers have been investigating somatization for several decades.",
+        "Simple Past": "Her severe headache reflected somatization after the traumatic event.",
+        "Past Continuous": "The therapist was addressing somatization during the consultation.",
+        "Past Perfect": "He had recognized somatization only after all physical tests returned normal.",
+        "Past Perfect Continuous": "She had been showing signs of somatization long before seeking professional help.",
+        "Simple Future": "The upcoming workshop will explore somatization in clinical psychology.",
+        "Future Continuous": "Clinicians will be monitoring somatization patterns throughout the trial.",
+        "Future Perfect": "By next year, the team will have mapped various forms of somatization.",
+        "Future Perfect Continuous": "They will have been analyzing somatization trends for five years by graduation."
+      }
+    },
+    {
+      "id": 2,
+      "category": "vocabulary",
+      "word": "Bacteriophage",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which of the following biological entities refers specifically to a virus that parasitizes and destroys bacterial cells?",
+      "options": [
+        "Bacteriophage",
+        "Biomarker",
+        "Blastocyst",
+        "Biosphere"
+      ],
+      "correct_answer": "Bacteriophage",
+      "accepted_answers": [
+        "Bacteriophage"
+      ],
+      "meaning": "A virus that infects and replicates within bacteria.",
+      "explanation": "A bacteriophage (often simply called a phage) is a specialized virus targeting bacterial pathogens, offering promising alternatives to conventional antibiotics.",
+      "tenses": {
+        "Simple Present": "A bacteriophage attacks harmful bacteria with high specificity.",
+        "Present Continuous": "The laboratory is isolating a novel bacteriophage from the water sample.",
+        "Present Perfect": "Scientists have utilized bacteriophages to treat resistant infections.",
+        "Present Perfect Continuous": "Researchers have been testing bacteriophages against hospital pathogens.",
+        "Simple Past": "Microbiologists discovered a unique bacteriophage in the soil last summer.",
+        "Past Continuous": "The microscope was capturing how a bacteriophage infected its host.",
+        "Past Perfect": "The culture had already produced a viable bacteriophage before contamination occurred.",
+        "Past Perfect Continuous": "The team had been cultivating the bacteriophage for weeks prior to sequencing.",
+        "Simple Future": "Medical staff will apply a bacteriophage spray to sterilize surfaces.",
+        "Future Continuous": "The automated incubator will be growing bacteriophage colonies tomorrow.",
+        "Future Perfect": "By next month, the lab will have identified the target bacteriophage.",
+        "Future Perfect Continuous": "They will have been studying bacteriophage dynamics for over a decade."
+      }
+    },
+    {
+      "id": 3,
+      "category": "vocabulary",
+      "word": "Lamination",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "What building and manufacturing technique involves bonding multiple thin layers of material together to increase strength and durability?",
+      "options": [
+        "Lamination",
+        "Leaching",
+        "Lathework",
+        "Leverage"
+      ],
+      "correct_answer": "Lamination",
+      "accepted_answers": [
+        "Lamination"
+      ],
+      "meaning": "The technique of manufacturing a material in multiple layers, so that the composite material achieves improved strength, stability, or sound insulation.",
+      "explanation": "Lamination is widely used in architecture and carpentry—such as in engineered wood beams or safety glass—to enhance structural resilience.",
+      "tenses": {
+        "Simple Present": "Lamination provides exceptional strength to modern wooden beams.",
+        "Present Continuous": "The workshop is performing lamination on the countertop panels.",
+        "Present Perfect": "Engineers have perfected lamination methods for aerospace components.",
+        "Present Perfect Continuous": "The factory has been refining its lamination process all morning.",
+        "Simple Past": "The carpenter completed the lamination of the tabletop yesterday.",
+        "Past Continuous": "Workers were applying heat during the lamination phase.",
+        "Past Perfect": "The adhesive had failed before the lamination procedure finished.",
+        "Past Perfect Continuous": "They had been testing the lamination durability for hours before the failure.",
+        "Simple Future": "The manufacturer will introduce a new lamination technique next month.",
+        "Future Continuous": "The machine will be executing lamination tasks throughout the shift.",
+        "Future Perfect": "By tomorrow, the crew will have finished the lamination of all panels.",
+        "Future Perfect Continuous": "The facility will have been operating the lamination line for twenty years."
+      }
+    },
+    {
+      "id": 4,
+      "category": "vocabulary",
+      "word": "Heterodoxy",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which term describes any opinions, doctrines, or practices that depart from an established official consensus, religious creed, or traditional norm?",
+      "options": [
+        "Heterodoxy",
+        "Hegemony",
+        "Hierarchy",
+        "Homogeneity"
+      ],
+      "correct_answer": "Heterodoxy",
+      "accepted_answers": [
+        "Heterodoxy"
+      ],
+      "meaning": "Departure from accepted beliefs or standards, especially in religion or philosophy.",
+      "explanation": "Heterodoxy denotes beliefs or practices that diverge from orthodox standards without necessarily breaking away completely into outright heresy.",
+      "tenses": {
+        "Simple Present": "Intellectual heterodoxy often challenges stagnant political structures.",
+        "Present Continuous": "Historians are examining how cultural heterodoxy influenced the revolution.",
+        "Present Perfect": "The academic community has embraced minor forms of heterodoxy recently.",
+        "Present Perfect Continuous": "Scholars have been debating philosophical heterodoxy for generations.",
+        "Simple Past": "The essay defended religious heterodoxy against fierce institutional criticism.",
+        "Past Continuous": "The intellectual circles were discussing theological heterodoxy during the summit.",
+        "Past Perfect": "The institution had suppressed any intellectual heterodoxy prior to the reform.",
+        "Past Perfect Continuous": "The clerics had been monitoring local heterodoxy for months before acting.",
+        "Simple Future": "Future historians will document today's emerging political heterodoxy.",
+        "Future Continuous": "Critics will be analyzing ideological heterodoxy at the upcoming conference.",
+        "Future Perfect": "By next year, the monograph will have detailed every instance of regional heterodoxy.",
+        "Future Perfect Continuous": "Researchers will have been tracking sociological heterodoxy across Europe for decades."
+      }
+    },
+    {
+      "id": 5,
+      "category": "vocabulary",
+      "word": "Deontology",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In normative ethics, what philosophical framework evaluates the morality of an action based on rules, duties, or obligations rather than on the consequences of the action?",
+      "options": [
+        "Deontology",
+        "Dialectic",
+        "Determinism",
+        "Dualism"
+      ],
+      "correct_answer": "Deontology",
+      "accepted_answers": [
+        "Deontology"
+      ],
+      "meaning": "The normative ethical theory that the morality of an action should be based on whether that action itself is right or wrong under a series of rules and duties, rather than based on the consequences of the actions.",
+      "explanation": "Deontology (associated famously with Kantian ethics) emphasizes adherence to moral duties and rules, contrasting directly with consequentialism.",
+      "tenses": {
+        "Simple Present": "Deontology emphasizes duty and moral rules above all else.",
+        "Present Continuous": "The philosophy department is exploring deontology in contemporary bioethics.",
+        "Present Perfect": "Ethicists have applied deontology to medical decision-making for years.",
+        "Present Perfect Continuous": "Professors have been teaching deontology to law students all semester.",
+        "Simple Past": "Immanuel Kant shaped deontology during the eighteenth century.",
+        "Past Continuous": "The lecturer was comparing deontology with utilitarianism during the seminar.",
+        "Past Perfect": "Philosophers had debated duty-based ethics before deontology gained formal recognition.",
+        "Past Perfect Continuous": "Scholars had been analyzing deontology extensively prior to the modern utilitarian shift.",
+        "Simple Future": "The textbook will introduce deontology in the upcoming ethics chapter.",
+        "Future Continuous": "Students will be discussing deontology during tomorrow's tutorial.",
+        "Future Perfect": "By graduation, the candidates will have mastered deontology principles.",
+        "Future Perfect Continuous": "The research group will have been studying deontology applications for three years."
+      }
+    },
+    {
+      "id": 6,
+      "category": "vocabulary",
+      "word": "Equilibrium",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which of the following best defines 'equilibrium' in an economic and market context?",
+      "options": [
+        "A state of dynamic balance where supply equals demand",
+        "A sudden economic collapse caused by hyperinflation",
+        "The complete deregulation of all international tariffs",
+        "An absolute monopoly controlled by a single enterprise"
+      ],
+      "correct_answer": "A state of dynamic balance where supply equals demand",
+      "accepted_answers": [
+        "A state of dynamic balance where supply equals demand"
+      ],
+      "meaning": "A state in which economic forces such as supply and demand are balanced.",
+      "explanation": "In economics, market equilibrium occurs when the quantity demanded equals the quantity supplied, resulting in stable prices.",
+      "tenses": {
+        "Simple Present": "Market equilibrium ensures stable prices for consumers.",
+        "Present Continuous": "The financial analysts are calculating when market equilibrium is approaching.",
+        "Present Perfect": "The trading floor has achieved equilibrium after hours of volatility.",
+        "Present Perfect Continuous": "Economists have been monitoring how long the market has been maintaining equilibrium.",
+        "Simple Past": "The central bank maintained equilibrium throughout the fiscal quarter.",
+        "Past Continuous": "The economy was seeking equilibrium while tariffs were shifting.",
+        "Past Perfect": "The market had reached equilibrium before the unexpected supply shock occurred.",
+        "Past Perfect Continuous": "The region had been approaching economic equilibrium for months prior to the embargo.",
+        "Simple Future": "The new trade policy will restore market equilibrium next year.",
+        "Future Continuous": "Analysts will be evaluating market equilibrium during tomorrow's trading session.",
+        "Future Perfect": "By next quarter, the industry will have regained its financial equilibrium.",
+        "Future Perfect Continuous": "By the end of the fiscal year, regulators will have been striving for equilibrium for over a decade."
+      }
+    },
+    {
+      "id": 7,
+      "category": "vocabulary",
+      "word": "Formication",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which medical term describes the hallucinatory sensation that insects are crawling on or under the skin?",
+      "options": [
+        "Formication",
+        "Fasciculation",
+        "Flaccidity",
+        "Furunculosis"
+      ],
+      "correct_answer": "Formication",
+      "accepted_answers": [
+        "Formication"
+      ],
+      "meaning": "A tactile hallucination involving the sensation of insects crawling on or under the skin.",
+      "explanation": "Formication is a type of paresthesia often associated with neurological conditions, substance withdrawal, or certain medical toxicities, deriving its root from the Latin word for ant.",
+      "tenses": {
+        "Simple Present": "Formication is a distressing symptom reported by some patients undergoing severe neurological evaluations.",
+        "Present Continuous": "The patient is experiencing intense formication along her arms and legs.",
+        "Present Perfect": "He has suffered from chronic formication ever since the new medication was introduced.",
+        "Present Perfect Continuous": "Medical researchers have been studying why certain individuals have been experiencing formication during withdrawal.",
+        "Simple Past": "The clinical trial participant reported formication after taking the experimental drug.",
+        "Past Continuous": "She was reporting frequent episodes of formication while the physician examined her chart.",
+        "Past Perfect": "By the time the neurologist arrived, the patient had already experienced severe formication.",
+        "Past Perfect Continuous": "He had been battling intermittent formication for weeks prior to his formal diagnosis.",
+        "Simple Future": "The toxicologist predicts that formication will subside once the offending substance leaves the body.",
+        "Future Continuous": "The medical team will be monitoring whether the patient will be experiencing formication overnight.",
+        "Future Perfect": "By next week, the specialists will have determined the exact cause of the formication.",
+        "Future Perfect Continuous": "In a few days, the clinical staff will have been observing the patient's formication patterns for over a week."
+      }
+    },
+    {
+      "id": 8,
+      "category": "vocabulary",
+      "word": "Redundancy",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In rhetorical and communicative analysis, what does 'redundancy' typically signify?",
+      "options": [
+        "The unnecessary repetition of ideas or words that adds no new information",
+        "A powerful rhetorical device used to invoke deep emotional pathos",
+        "The complete omission of logical premises in an argument",
+        "A deliberate contradiction intended to reveal a deeper truth"
+      ],
+      "correct_answer": "The unnecessary repetition of ideas or words that adds no new information",
+      "accepted_answers": [
+        "The unnecessary repetition of ideas or words that adds no new information"
+      ],
+      "meaning": "The inclusion of extra components or repetition in expression that is technically unnecessary.",
+      "explanation": "While sometimes used for emphasis, rhetorical redundancy often weakens clarity by repeating concepts without advancing the argument.",
+      "tenses": {
+        "Simple Present": "Unnecessary redundancy weakens the clarity of a formal speech.",
+        "Present Continuous": "The editor is eliminating stylistic redundancy from the manuscript.",
+        "Present Perfect": "The speaker has removed every instance of redundancy from her presentation.",
+        "Present Perfect Continuous": "The committee has been auditing the report for structural redundancy all morning.",
+        "Simple Past": "The speechwriter avoided all unnecessary redundancy in the draft.",
+        "Past Continuous": "The critic was pointing out verbal redundancy during the book review.",
+        "Past Perfect": "He had eliminated the redundancy before submitting the final essay.",
+        "Past Perfect Continuous": "The editorial team had been tackling lexical redundancy for hours.",
+        "Simple Future": "Clearer guidelines will prevent grammatical redundancy in future publications.",
+        "Future Continuous": "The panel will be reviewing the document for potential redundancy tomorrow.",
+        "Future Perfect": "By noon, the copyeditor will have cleared all redundancy from the text.",
+        "Future Perfect Continuous": "By the end of the day, the staff will have been checking the text for redundancy for eight hours."
+      }
+    },
+    {
+      "id": 9,
+      "category": "vocabulary",
+      "word": "Prorogation",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which of the following definitions accurately captures the legal and governmental meaning of 'prorogation'?",
+      "options": [
+        "The formal discontinuation or suspension of a parliamentary session without dissolving it",
+        "The complete and permanent abolition of a legislative assembly",
+        "An emergency judicial decree enacted during wartime",
+        "The formal ratification of a constitutional treaty between nations"
+      ],
+      "correct_answer": "The formal discontinuation or suspension of a parliamentary session without dissolving it",
+      "accepted_answers": [
+        "The formal discontinuation or suspension of a parliamentary session without dissolving it"
+      ],
+      "meaning": "The action of discontinuing a session of a parliament or other legislative body without dissolving it.",
+      "explanation": "Prorogation terminates a session of parliament, bringing to an end all unfinished business before the house until a new session begins.",
+      "tenses": {
+        "Simple Present": "Constitutional law defines the exact protocol for legislative prorogation.",
+        "Present Continuous": "Legal experts are debating the political implications of the current prorogation.",
+        "Present Perfect": "The monarch has announced the prorogation of parliament.",
+        "Present Perfect Continuous": "Opposing politicians have been protesting the impending prorogation all week.",
+        "Simple Past": "The prime minister requested the prorogation of the assembly last month.",
+        "Past Continuous": "Lawmakers were discussing the rules of prorogation when the session adjourned.",
+        "Past Perfect": "The government had finalized the prorogation before the opposition could table a motion.",
+        "Past Perfect Continuous": "Constitutional scholars had been analyzing the legality of prorogation for days.",
+        "Simple Future": "The upcoming prorogation will suspend all pending bills until autumn.",
+        "Future Continuous": "Legal analysts will be scrutinizing the effects of the prorogation next week.",
+        "Future Perfect": "By next month, the parliament will have undergone its scheduled prorogation.",
+        "Future Perfect Continuous": "By the end of the term, critics will have been debating the constitutional limits of prorogation for years."
+      }
+    },
+    {
+      "id": 10,
+      "category": "vocabulary",
+      "word": "Geopolitics",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "What is the primary focus of 'geopolitics' in international relations and leadership strategy?",
+      "options": [
+        "The influence of geography, economics, and demography on politics and international relations",
+        "The study of rock formations and seismic activity in disputed territories",
+        "The internal administrative structure of municipal city councils",
+        "The implementation of green energy policies within a single domestic economy"
+      ],
+      "correct_answer": "The influence of geography, economics, and demography on politics and international relations",
+      "accepted_answers": [
+        "The influence of geography, economics, and demography on politics and international relations"
+      ],
+      "meaning": "Politics, especially international relations, as influenced by geographical factors.",
+      "explanation": "Geopolitics examines how physical geography and territorial assets shape state power, foreign policy, and global conflict.",
+      "tenses": {
+        "Simple Present": "Modern geopolitics shapes trade agreements and alliance systems worldwide.",
+        "Present Continuous": "Foreign ministers are navigating complex geopolitics during the summit.",
+        "Present Perfect": "Global conflicts have redefined contemporary geopolitics over the past decade.",
+        "Present Perfect Continuous": "Strategic institutes have been studying shifting geopolitics across the region.",
+        "Simple Past": "The Cold War fundamentally altered the landscape of global geopolitics.",
+        "Past Continuous": "Diplomats were assessing shifting geopolitics as the border dispute escalated.",
+        "Past Perfect": "World War II had permanently transformed international geopolitics before the era of globalization.",
+        "Past Perfect Continuous": "Academics had been analyzing regional geopolitics for decades prior to the treaty.",
+        "Simple Future": "Emerging technologies will dictate the future of international geopolitics.",
+        "Future Continuous": "Global leaders will be addressing tense geopolitics at the upcoming conference.",
+        "Future Perfect": "By 2030, new economic superpowers will have reshaped global geopolitics.",
+        "Future Perfect Continuous": "By the end of the century, historians will have been evaluating these geopolitical shifts for ages."
+      }
+    },
+    {
+      "id": 11,
+      "category": "synonym",
+      "word": "igneous",
+      "part_of_speech": "adjective",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"igneous\"?",
+      "options": [
+        "volcanic",
+        "sedimentary",
+        "aqueous",
+        "plastic"
+      ],
+      "correct_answer": "volcanic",
+      "accepted_answers": [
+        "volcanic"
+      ],
+      "meaning": "Having been formed from molten magma or lava.",
+      "explanation": "\"Volcanic\" relates to fire and molten rock, making it synonymous with igneous rocks formed through intense heat. Sedimentary and aqueous refer to water- or deposition-based origins."
+    },
+    {
+      "id": 12,
+      "category": "synonym",
+      "word": "Exegesis",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Exegesis\"?",
+      "options": [
+        "Interpretation",
+        "Summarization",
+        "Fabrication",
+        "Omission"
+      ],
+      "correct_answer": "Interpretation",
+      "accepted_answers": [
+        "Interpretation"
+      ],
+      "meaning": "Critical explanation or interpretation of a text or literary work.",
+      "explanation": "Exegesis specifically denotes the detailed analysis or interpretation of written material, making 'Interpretation' the direct synonym. The other options refer to summarizing, inventing, or leaving out text."
+    },
+    {
+      "id": 13,
+      "category": "synonym",
+      "word": "fiefdom",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"fiefdom\"?",
+      "options": [
+        "dominion",
+        "commonwealth",
+        "metropolis",
+        "republic"
+      ],
+      "correct_answer": "dominion",
+      "accepted_answers": [
+        "dominion"
+      ],
+      "meaning": "An estate or territory held on condition of feudal service, or metaphorically any controlled territory.",
+      "explanation": "\"Dominion\" captures the concept of territory under control or rule, matching the historical context of a fiefdom. Commonwealths and republics imply different shared governance structures."
+    },
+    {
+      "id": 14,
+      "category": "synonym",
+      "word": "Dissemblance",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Dissemblance\"?",
+      "options": [
+        "Deception",
+        "Hostility",
+        "Surrender",
+        "Acquiescence"
+      ],
+      "correct_answer": "Deception",
+      "accepted_answers": [
+        "Deception"
+      ],
+      "meaning": "The act of concealing one's true motives, feelings, or beliefs; hypocrisy or dissimulation.",
+      "explanation": "Dissemblance involves putting on a false appearance or hiding the truth, which aligns with 'Deception'. Hostility, surrender, and acquiescence address conflict and agreement rather than deceitful masking."
+    },
+    {
+      "id": 15,
+      "category": "synonym",
+      "word": "Abrogation",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Which word in the options is the synonym of \"Abrogation\"?",
+      "options": [
+        "Revocation",
+        "Delegation",
+        "Promulgation",
+        "Ratification"
+      ],
+      "correct_answer": "Revocation",
+      "accepted_answers": [
+        "Revocation"
+      ],
+      "meaning": "The formal repeal or abolition of a law, right, or agreement.",
+      "explanation": "Abrogation refers to the official annulling or revoking of a statute, making 'Revocation' its exact synonym. Promulgation and ratification relate to establishing or approving laws, while delegation involves assigning authority."
+    },
+    {
+      "id": 16,
+      "category": "error_spotting",
+      "word": "conditional-sentence: past-hypothetical",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"If she had studied harder last semester, / she would pass / the final examination / with flying colors.\"",
+      "options": [
+        "If she had studied harder last semester, ",
+        "she would pass ",
+        "the final examination ",
+        "with flying colors."
+      ],
+      "correct_answer": "she would pass ",
+      "meaning": "Corrected: If she had studied harder last semester, she would have passed the final examination with flying colors.",
+      "explanation": "This is a third conditional sentence expressing a hypothetical past situation; thus, the main clause requires 'would have passed' instead of 'would pass'."
+    },
+    {
+      "id": 17,
+      "category": "error_spotting",
+      "word": "compound-noun-plural: major-general",
+      "part_of_speech": "Grammar • Nouns",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"During the annual military conference, / several major-generals / discussed defense strategies / with the foreign delegates.\"",
+      "options": [
+        "During the annual military conference, ",
+        "several major-generals ",
+        "discussed defense strategies ",
+        "with the foreign delegates."
+      ],
+      "correct_answer": "several major-generals ",
+      "meaning": "Corrected: During the annual military conference, several majors-general discussed defense strategies with the foreign delegates.",
+      "explanation": "For compound nouns consisting of an adjective and a noun where both can be pluralized or the head is medial, 'major-general' pluralizes as 'majors-general'."
+    },
+    {
+      "id": 18,
+      "category": "error_spotting",
+      "word": "inversion: negative-adverbial-not-only",
+      "part_of_speech": "Grammar • Inversion",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Not only the board of directors rejected the proposal, but they also refused to review the accompanying financial models.\"",
+      "options": [
+        "Not only the board of directors rejected",
+        "the proposal,",
+        "but they also refused",
+        "to review the accompanying financial models."
+      ],
+      "correct_answer": "Not only the board of directors rejected",
+      "accepted_answers": [
+        "Not only the board of directors rejected"
+      ],
+      "meaning": "Corrected: Not only did the board of directors reject the proposal, but they also refused to review the accompanying financial models.",
+      "explanation": "When a sentence begins with a negative adverbial phrase like 'Not only', subject-auxiliary inversion is mandatory ('did the board reject' instead of 'the board rejected'). The remaining segments are grammatically sound."
+    },
+    {
+      "id": 19,
+      "category": "error_spotting",
+      "word": "conditional-sentence: third-conditional-error",
+      "part_of_speech": "Grammar • Conditionals",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"If the regional manager would have anticipated the supply chain disruption, she could have secured alternative vendors in advance.\"",
+      "options": [
+        "If the regional manager would have anticipated",
+        "the supply chain disruption,",
+        "she could have secured",
+        "alternative vendors in advance."
+      ],
+      "correct_answer": "If the regional manager would have anticipated",
+      "accepted_answers": [
+        "If the regional manager would have anticipated"
+      ],
+      "meaning": "Corrected: If the regional manager had anticipated the supply chain disruption, she could have secured alternative vendors in advance.",
+      "explanation": "In a standard third-conditional 'if' clause, the past perfect tense ('had anticipated') must be used rather than the modal construction ('would have anticipated'). The other segments correctly reflect the past modal result clause."
+    },
+    {
+      "id": 20,
+      "category": "error_spotting",
+      "word": "comparatives-superlatives: fewer-less",
+      "part_of_speech": "Grammar • Determiners",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Parts of the following sentence have been given as options. Select the option that contains an error:\n\"Due to budget cuts this quarter, / the department was allocated / less resources / than it had requested.\"",
+      "options": [
+        "Due to budget cuts this quarter, ",
+        "the department was allocated ",
+        "less resources ",
+        "than it had requested."
+      ],
+      "correct_answer": "less resources ",
+      "meaning": "Corrected: Due to budget cuts this quarter, the department was allocated fewer resources than it had requested.",
+      "explanation": "Because 'resources' is a countable plural noun, the correct comparative determiner is 'fewer' rather than 'less'."
+    },
+    {
+      "id": 21,
+      "category": "one_word",
+      "word": "Juxtaposition",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The act or an instance of placing two or more things side by side or close together, especially for comparison or contrast.\"",
+      "options": [
+        "Juxtaposition",
+        "Jurisprudence",
+        "Justification",
+        "Jubilation"
+      ],
+      "correct_answer": "Juxtaposition",
+      "accepted_answers": [
+        "Juxtaposition"
+      ],
+      "meaning": "The placement of two things close together for contrasting effect.",
+      "explanation": "Juxtaposition describes placing elements side by side to highlight differences. Distractors like jurisprudence, justification, and jubilation pertain to law, validation, and joy respectively."
+    },
+    {
+      "id": 22,
+      "category": "one_word",
+      "word": "Umbrage",
+      "part_of_speech": "noun",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"Offence or annoyance, typically felt when one feels slighted or disregarded.\"",
+      "options": [
+        "Utopia",
+        "Unison",
+        "Umbrage",
+        "Urgency"
+      ],
+      "correct_answer": "Umbrage",
+      "accepted_answers": [
+        "Umbrage"
+      ],
+      "meaning": "Offense or annoyance.",
+      "explanation": "Umbrage refers specifically to taking offense. Utopia, unison, and urgency refer to ideal places, harmony, and pressing necessity."
+    },
+    {
+      "id": 23,
+      "category": "one_word",
+      "word": "Resilience",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The capacity to recover quickly from difficulties, stress, or psychological adversity.\"",
+      "options": [
+        "Remorse",
+        "Resilience",
+        "Reticence",
+        "Rupture"
+      ],
+      "correct_answer": "Resilience",
+      "accepted_answers": [
+        "Resilience"
+      ],
+      "meaning": "The ability to bounce back from adversity.",
+      "explanation": "Resilience denotes psychological and physical toughness. Remorse, reticence, and rupture mean guilt, reserve, and breaking."
+    },
+    {
+      "id": 24,
+      "category": "one_word",
+      "word": "Willfulness",
+      "part_of_speech": "noun",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"The tendency to persist in one's own desires or actions despite external opposition or logical argument.\"",
+      "options": [
+        "Willfulness",
+        "Willingness",
+        "Wistfulness",
+        "Wontedness"
+      ],
+      "correct_answer": "Willfulness",
+      "accepted_answers": [
+        "Willfulness"
+      ],
+      "meaning": "The quality of being headstrong or determined to have one's own way.",
+      "explanation": "Willfulness refers to a stubborn persistence in one's own behavior, often linked to psychological autonomy. It is distinct from willingness (a readiness to act) or wistfulness (a feeling of vague longing)."
+    },
+    {
+      "id": 25,
+      "category": "one_word",
+      "word": "Narthex",
+      "part_of_speech": "noun",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "In the following question, out of the four alternatives, the descriptive sentence is aptly described by just one word. Select the choice which gives the meaning the most appropriately:\n\"An architectural portico or entrance hall of an early Christian church, situated before the nave.\"",
+      "options": [
+        "Nadir",
+        "Narthex",
+        "Niche",
+        "Nave"
+      ],
+      "correct_answer": "Narthex",
+      "accepted_answers": [
+        "Narthex"
+      ],
+      "meaning": "An enclosing entrance porch or lobby in an ancient church.",
+      "explanation": "Narthex precisely denotes this specific church entryway. Nadir is the lowest point, niche is a recessed space, and nave is the central part of the church interior."
+    },
+    {
+      "id": 26,
+      "category": "idiom",
+      "word": "bring down the house",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"bring down the house\"",
+      "options": [
+        "To cause physical damage to a building structure during construction",
+        "To elicit overwhelming applause and enthusiastic approval from an audience",
+        "To successfully demolish an old residential property",
+        "To fail completely in a theatrical performance"
+      ],
+      "correct_answer": "To elicit overwhelming applause and enthusiastic approval from an audience",
+      "accepted_answers": [
+        "To elicit overwhelming applause and enthusiastic approval from an audience"
+      ],
+      "meaning": "To receive thunderous applause from the crowd.",
+      "explanation": "In architectural and theatrical contexts, bringing down the house means performing so well that the audience goes wild with cheers. Example: 'The lead actor's final monologue brought down the house.'"
+    },
+    {
+      "id": 27,
+      "category": "idiom",
+      "word": "paint the town red",
+      "part_of_speech": "idiom",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"paint the town red\"",
+      "options": [
+        "To engage in a lively, boisterous night out partying or celebrating",
+        "To redecorate public municipal buildings with bright colors",
+        "To protest against local government policies in the streets",
+        "To warn citizens of an impending political rebellion"
+      ],
+      "correct_answer": "To engage in a lively, boisterous night out partying or celebrating",
+      "accepted_answers": [
+        "To engage in a lively, boisterous night out partying or celebrating"
+      ],
+      "meaning": "To go out and enjoy oneself exuberantly.",
+      "explanation": "This cultural idiom stems from rowdy celebrations where people would carouse through city streets. Example: 'After finishing their exams, the students went out to paint the town red.'"
+    },
+    {
+      "id": 28,
+      "category": "idiom",
+      "word": "beyond the pale",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"beyond the pale\"",
+      "options": [
+        "Outside the official jurisdiction of a regional magistrate",
+        "Unacceptable, improper, or exceeding ethical and social boundaries",
+        "Beyond the physical boundaries of a fenced estate",
+        "Exempt from statutory tax regulations and legal codes"
+      ],
+      "correct_answer": "Unacceptable, improper, or exceeding ethical and social boundaries",
+      "accepted_answers": [
+        "Unacceptable, improper, or exceeding ethical and social boundaries"
+      ],
+      "meaning": "Outside the bounds of acceptable behavior or morality.",
+      "explanation": "Rooted in historical governance and societal limits ('pale'), it describes behavior that is entirely intolerable. Example: 'His racist remarks at the board meeting were completely beyond the pale.'"
+    },
+    {
+      "id": 29,
+      "category": "idiom",
+      "word": "a shot in the arm",
+      "part_of_speech": "idiom",
+      "difficulty": "Advanced",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"a shot in the arm\"",
+      "options": [
+        "A medical vaccination required for foreign travel",
+        "A sudden injection of much-needed encouragement, energy, or revitalization",
+        "An unexpected physical injury sustained during a workout",
+        "A therapeutic procedure used to lower blood pressure"
+      ],
+      "correct_answer": "A sudden injection of much-needed encouragement, energy, or revitalization",
+      "accepted_answers": [
+        "A sudden injection of much-needed encouragement, energy, or revitalization"
+      ],
+      "meaning": "Something that revitalizes or stimulates flagging morale or performance.",
+      "explanation": "Drawing on medical imagery of stimulants or restorative treatments, it refers to a vital boost. Example: 'The unexpected financial grant was a real shot in the arm for the laboratory research team.'"
+    },
+    {
+      "id": 30,
+      "category": "idiom",
+      "word": "spark plug",
+      "part_of_speech": "idiom",
+      "difficulty": "Expert",
+      "type": "mcq",
+      "prompt": "Select the option that best expresses the meaning of the idiom: \"spark plug\"",
+      "options": [
+        "An electronic ignition component used in internal combustion engines",
+        "A dynamic person who initiates action, energizes a team, and drives momentum",
+        "A volatile chemical catalyst that triggers violent chain reactions",
+        "A sudden electrical power surge in a laboratory experiment"
+      ],
+      "correct_answer": "A dynamic person who initiates action, energizes a team, and drives momentum",
+      "accepted_answers": [
+        "A dynamic person who initiates action, energizes a team, and drives momentum"
+      ],
+      "meaning": "An energetic catalyst or driving force behind an initiative or group.",
+      "explanation": "Borrowing from automotive engineering where a spark plug ignites fuel to create power, this idiom describes an energetic individual who gets things moving. Example: 'Sarah was the spark plug of the project, motivating everyone to meet the tight deadline.'"
+    }
+  ]
+}

@@ -529,7 +529,27 @@
     "Immanence",
     "Wit",
     "Warlord",
-    "Stratosphere"
+    "Stratosphere",
+    "Somatization",
+    "Bacteriophage",
+    "Lamination",
+    "Heterodoxy",
+    "Deontology",
+    "Equilibrium",
+    "Formication",
+    "Redundancy",
+    "Prorogation",
+    "Geopolitics",
+    "igneous",
+    "Exegesis",
+    "fiefdom",
+    "Dissemblance",
+    "Abrogation",
+    "Juxtaposition",
+    "Umbrage",
+    "Resilience",
+    "Willfulness",
+    "Narthex"
   ],
   "used_idioms": [
     "turn the corner",
@@ -621,7 +641,12 @@
     "the sun goes down",
     "a leap of faith",
     "the invisible hand",
-    "art for art's sake"
+    "art for art's sake",
+    "bring down the house",
+    "paint the town red",
+    "beyond the pale",
+    "a shot in the arm",
+    "spark plug"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -713,6 +738,11 @@
     "prepositional-collocation: dispose-of",
     "conditional-sentence: mixed-conditional-past-present",
     "subject-verb-agreement: collective-noun-orchestra",
-    "determiner: much-vs-many"
+    "determiner: much-vs-many",
+    "conditional-sentence: past-hypothetical",
+    "compound-noun-plural: major-general",
+    "inversion: negative-adverbial-not-only",
+    "conditional-sentence: third-conditional-error",
+    "comparatives-superlatives: fewer-less"
   ]
 }
