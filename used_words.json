@@ -549,7 +549,27 @@
     "Umbrage",
     "Resilience",
     "Willfulness",
-    "Narthex"
+    "Narthex",
+    "Blame-shifting",
+    "Defiant",
+    "Nutrient",
+    "Fibrosis",
+    "Vindictive",
+    "Windfall",
+    "Reperfusion",
+    "Acroterion",
+    "Weltschmerz",
+    "Fait accompli",
+    "expatiate",
+    "Epistemology",
+    "keratomalacia",
+    "Stratification",
+    "angioneurosis",
+    "Unvarnished",
+    "Antibiotic",
+    "Inlay",
+    "Ulceration",
+    "Dystopia"
   ],
   "used_idioms": [
     "turn the corner",
@@ -646,7 +666,12 @@
     "paint the town red",
     "beyond the pale",
     "a shot in the arm",
-    "spark plug"
+    "spark plug",
+    "on high horses",
+    "buy time",
+    "see the light",
+    "a blank canvas",
+    "cornerstone of the structure"
   ],
   "used_error_spotting": [
     "subject-verb-agreement: collective-nouns",
@@ -743,6 +768,11 @@
     "compound-noun-plural: major-general",
     "inversion: negative-adverbial-not-only",
     "conditional-sentence: third-conditional-error",
-    "comparatives-superlatives: fewer-less"
+    "comparatives-superlatives: fewer-less",
+    "prepositional-collocation: insist-upon",
+    "prepositional-collocation: cater-to",
+    "inversion: negative-adverbial-hardly",
+    "prepositional-collocation: object-to",
+    "determiner: much-vs-many-error"
   ]
 }
